@@ -1,7 +1,27 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "source": "https://www.profession.hu/allaskeresesi-tanacsok",
  "articles": [
+  {
+   "url": "https://www.profession.hu/cikk/tizbol-negy-ceg-letszambovitest-tervez-2027-re",
+   "title": "Tízből négy cég létszámbővítést tervez 2027-re",
+   "rovat": "Álláskeresés",
+   "tags": [
+    "álláskeresés",
+    "trend",
+    "váltás"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/egesz-nap-fazol-a-meloban-ezt-teheted-ellene",
+   "title": "Egész nap fázol a melóban? Ezt teheted ellene!",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "elégedettség",
+    "munkajog"
+   ]
+  },
   {
    "url": "https://www.profession.hu/cikk/kedvesnek-tunik-megis-keresztbe-tesz-5-jel-hogy-nem-oszinte-a-kollegad",
    "title": "Kedvesnek tűnik, mégis keresztbe tesz? 5 jel, hogy nem őszinte a kollégád",
@@ -702,7 +722,7 @@
    ]
   },
   {
-   "url": "https://www.profession.hu/cikk/ne-hagyd-otthon-ezeket-ha-dolgozni-fogsz-a-nyararalason",
+   "url": "https://www.profession.hu/cikk/ne-hagyd-otthon-ezeket-ha-dolgozni-fogsz-a-nyaralason",
    "title": "Ne hagyd otthon ezeket, ha dolgozni fogsz a nyaraláson",
    "rovat": "Karrierépítés",
    "tags": [
