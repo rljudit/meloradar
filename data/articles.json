@@ -1,6 +1,123 @@
 {
-  "updated": "2026-11-28T07:04",
+  "updated": "2026-11-29T07:15",
   "articles": [
+    {
+      "id": "2026-11-27-nemet-foglalkoztatottak-oktober-destatis",
+      "day": "2026-11-29",
+      "published": "2026-11-27",
+      "source": "finanzmarktwelt.de (Destatis-adatok)",
+      "url": "https://finanzmarktwelt.de/arbeitsmarkt-erwerbstaetigkeit-412373/",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "trending-down",
+      "featured": true,
+      "title": "Egy év alatt 227 ezerrel kevesebben dolgoznak Németországban, főleg az iparban",
+      "lead": "A német statisztikai hivatal szerint októberben 45,84 millióan dolgoztak, 227 ezerrel kevesebben, mint egy évvel korábban. A legtöbb munkahely az iparban szűnt meg. Szeptemberben ott nagyjából 160 ezerrel kevesebben dolgoztak, mint egy éve.",
+      "hu": "Ha német hátterű gyárban dolgozol, vagy kint keresnél ipari munkát, egy-egy helyre most több jelentkezővel kell számolnod. Nézd át, milyen gépeket és rendszereket ismersz, és ezeket konkrétan írd bele az önéletrajzodba.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-11-28-man-2030-allasbiztositas-kollektiv-szerzodes",
+      "day": "2026-11-29",
+      "published": "2026-11-28",
+      "source": "HASEPOST (dts hírügynökség)",
+      "url": "https://hasepost.de/man-sichert-jobs-trotz-stellenabbau-zu-782875/",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "truck",
+      "stat": {
+        "value": "kb. 2000",
+        "label": "állás szűnik meg hosszabb távon a MAN németországi üzemeiben, főleg nyugdíjazással"
+      },
+      "title": "Kb. 2000 állás szűnik meg a MAN német gyáraiban, de a mostani dolgozók maradhatnak",
+      "lead": "A teherautó- és buszgyártó MAN kollektív szerződésben rögzíti az állásbiztosítási tervét. Németországban hosszabb távon kb. 15 ezerről 13 ezerre csökken a létszám, főleg nyugdíjazással és a távozók pótlásának elmaradásával. A cég a kínai gyártók versenyével indokolja, közben lengyel és szlovák üzemeit bővíti.",
+      "hu": "Ha autóipari cégnél dolgozol, jó tudni, hogy a létszámcsökkentés sokszor nem elbocsátást jelent, hanem azt, hogy a távozók helyére nem vesznek fel újat. Kérdezd meg a munkahelyeden, van-e állásbiztosítási megállapodás, és kire vonatkozik.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-11-27-uk-titoktartas-zaklatas-tilalom-2027-januar",
+      "day": "2026-11-29",
+      "published": "2026-11-27",
+      "source": "People Management",
+      "url": "https://www.peoplemanagement.co.uk/article/1976330/ban-misuse-ndas-brought-forward-january-2027",
+      "region": "Egyesült Királyság",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 2,
+      "icon": "shield",
+      "title": "2027 januárjától a brit titoktartási szerződések nem tilthatják a zaklatás jelentését",
+      "lead": "A brit kormány előrehozta a szabályt: 2027 januárjától érvénytelen minden titoktartási kikötés, amely megtiltja a zaklatás vagy a hátrányos megkülönböztetés jelentését. Eredetileg 2027 szeptemberében indult volna. Az üzleti titkokat védő megállapodásokra a szabály nem vonatkozik.",
+      "hu": "Ha Nagy-Britanniában dolgozol vagy ott tervezel munkát, egy kilépési megállapodás sem veheti el a jogod, hogy jelentsd a zaklatást. Bármit írsz alá távozáskor, olvasd el a titoktartási részt, és kérdezz rá, mire vonatkozik pontosan.",
+      "related": [
+        "https://www.profession.hu/cikk/a-fonok-kedvence-ismerd-fel-a-kivetelezest",
+        "https://www.profession.hu/cikk/minden-amit-a-bertranszparenciarol-munkavallalokent-tudni-erdemes"
+      ]
+    },
+    {
+      "id": "2026-11-28-visszahivas-mi-leepites-utan-jobassist",
+      "day": "2026-11-29",
+      "published": "2026-11-28",
+      "source": "Fast Company (JobAssist-felmérés)",
+      "url": "https://www.fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai",
+      "region": "Globális",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "stat": {
+        "value": "64 százalék",
+        "label": "a megkérdezett dolgozóknak alkura használná, ha visszahívnák oda, ahol az MI miatt szűnt meg az állása"
+      },
+      "title": "Ha visszahívnak oda, ahol az MI miatt szűnt meg az állásod: a többség alkudna",
+      "lead": "Egy álláskereső platform 5700 amerikai, brit, kanadai és ausztrál dolgozót kérdezett, visszamennének-e oda, ahol az MI miatt szűnt meg az állásuk. 64 százalékuk alkura használná az ajánlatot, a visszatérni hajlandók 71 százaléka magasabb fizetést kérne. Minden második írásos állásgaranciát is szeretne.",
+      "hu": "Ha egyszer visszahívnak egy korábbi munkahelyedre, jobb alkupozícióban vagy, mint egy sima jelentkezésnél, mert ott már tudják, mit érsz. Mielőtt igent mondasz, írd össze, milyen fizetést és feltételeket kérnél.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot"
+      ]
+    },
+    {
+      "id": "2026-11-28-nordea-heti-ot-nap-iroda-2027",
+      "day": "2026-11-29",
+      "published": "2026-11-28",
+      "source": "ERR News",
+      "url": "https://news.err.ee/1610209888/nordea-employees-suspect-return-to-office-mandate-is-aimed-at-cutting-staff",
+      "region": "Európa",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "coffee",
+      "title": "A skandináv Nordea bank 2027 májusától heti öt nap irodai jelenlétet kér",
+      "lead": "A Nordea bank dolgozóinak 2027. május 1-jétől minden munkanapon az irodában kell dolgozniuk. Eddig hetente legfeljebb két napot dolgozhattak otthonról. A bank észtországi HR-vezetője szerint a döntésnek nem a létszámcsökkentés a célja.",
+      "hu": "Ha most hibrid rendben dolgozol, a pénzügyi szektorban is számíthatsz rá, hogy újra több irodai napot kérnek. Számold ki, mennyi időbe és pénzbe kerül neked a bejárás, és vedd figyelembe a következő jelentkezésnél.",
+      "related": [
+        "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni",
+        "https://www.profession.hu/cikk/home-office-allast-keresel-minden-tizedik-allashirdetes-kinalja-ezt-a-lehetoseget"
+      ]
+    },
+    {
+      "id": "2026-11-28-siemens-ipari-projektek-szakmunkasok-amerika",
+      "day": "2026-11-29",
+      "published": "2026-11-28",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
+      "region": "USA",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "factory",
+      "title": "30 ezer új ipari projekt indul Amerikában, a gyárak szakmunkásokért versenyeznek",
+      "lead": "A Siemens amerikai automatizálási vezetője szerint a következő három évben kb. 30 ezer ipari projekt indul az amerikai kontinensen. A cég 2030-ig 200 ezer villanyszerelőt és gyári dolgozót képezne ki az Egyesült Államokban. Egyik új texasi üzemében minden negyedik dolgozó korábban nem dolgozott iparban.",
+      "hu": "Ha pályát váltanál, jó hír, hogy az ipar sokszor gyakorlat nélküli embereket is felvesz és betanít. Nézd meg, milyen rövid szakmai képzés vagy betanított munka érhető el a környékeden.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/minden-masodik-munkavallalo-valtott-mar-palyat-es-tobb-mint-a-feluk-maradt-volna-magasabb-fizetesert"
+      ]
+    },
     {
       "id": "2026-11-27-nemet-munkaeropiac-november-ba",
       "day": "2026-11-28",
@@ -11,7 +128,6 @@
       "topic": "Munkaerőpiaci adatok",
       "hu_score": 3,
       "icon": "chart",
-      "featured": true,
       "title": "Majdnem hárommillióan vannak munka nélkül Németországban, de több az üres állás is",
       "lead": "A német munkaügyi hivatal szerint novemberben 2 936 000 ember volt munka nélkül, 51 ezerrel több, mint egy éve. Közben a meghirdetett állások száma 646 ezerre nőtt, ez 23 ezerrel több a tavalyinál. Összességében viszont kevesebben dolgoznak, mint egy évvel korábban.",
       "hu": "Ha Németországba készülsz dolgozni, van mire jelentkezni, de több jelentkezővel kell versenyezned ugyanazért a helyért. Szabd az önéletrajzod minden hirdetésre külön, és emeld ki benne a németnyelv-tudásod szintjét.",
