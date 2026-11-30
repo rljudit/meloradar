@@ -1,6 +1,109 @@
 {
-  "updated": "2026-11-29T07:15",
+  "updated": "2026-11-30T07:07",
   "articles": [
+    {
+      "id": "2026-11-27-norveg-munkanelkuliseg-november-nav",
+      "day": "2026-11-30",
+      "published": "2026-11-27",
+      "source": "NAV (norvég munkaügyi hivatal)",
+      "url": "https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/nyheter/litt-faerre-arbeidsledige-i-november",
+      "region": "Norvégia",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "plane",
+      "featured": true,
+      "title": "Norvégiában csak minden ötvenedik ember nincs munkában, az egészségügy keres a legtöbbet",
+      "lead": "A norvég munkaügyi hivatal szerint novemberben a dolgozni tudók 2,0 százaléka volt teljesen munka nélkül, alig változott októberhez képest. Egy hónap alatt 32 ezer állást hirdettek meg. A legtöbbet az egészségügyben és az ápolásban, utána a kereskedelemben és a mérnöki, informatikai területen.",
+      "hu": "Ha ápolóként, gondozóként vagy mérnökként külföldi munkán gondolkodsz, Norvégiában ezeken a területeken most is sok az állás. Nézd meg a friss hirdetéseket, és az önéletrajzodban pontosan írd le a végzettséged és a nyelvtudásod szintjét.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-11-27-uk-nulla-oras-szerzodes-garantalt-orak",
+      "day": "2026-11-30",
+      "published": "2026-11-27",
+      "source": "Personnel Today",
+      "url": "https://www.personneltoday.com/hr/tuc-warns-ministers-not-to-dilute-zero-hours-working-plans/",
+      "region": "Egyesült Királyság",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "clock",
+      "stat": {
+        "value": "1,2 millió",
+        "label": "ember dolgozik nulla órás szerződéssel a fő munkahelyén Nagy-Britanniában"
+      },
+      "title": "Nulla órás szerződéssel dolgozol Angliában? Garantált munkaórák jöhetnek",
+      "lead": "Nagy-Britanniában törvény készül arról, hogy a nulla órás szerződéssel dolgozók garantált munkaórákat kaphassanak. Valószínűleg járna nekik időben értesítés a műszakokról és fizetés a rövid határidővel lemondott műszakokért. Még nem dőlt el, heti hány óra legyen a határ, és mikortól érvényes a szabály.",
+      "hu": "Ha Nagy-Britanniában vendéglátásban, boltban vagy raktárban dolgozol, téged is érinthet, hány órát kapsz biztosan hetente. Nézd meg a szerződésedben, van-e garantált óraszám, és vezesd, mennyit dolgozol ténylegesen hétről hétre.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-11-30-uk-egyenlosegi-akcioterv-berkulonbseg",
+      "day": "2026-11-30",
+      "published": "2026-11-30",
+      "source": "Personnel Today",
+      "url": "https://www.personneltoday.com/hr/hr-can-now-prepare-for-gender-equality-action-plans/",
+      "region": "Egyesült Királyság",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 2,
+      "icon": "scale",
+      "title": "A nagy brit cégeknek tervet kell közölniük a nemek közti bérkülönbség csökkentésére",
+      "lead": "Nagy-Britanniában a legalább 250 fős munkáltatóknak a bérkülönbségi adataik mellé cselekvési tervet is közzé kell tenniük. A tervnek ki kell térnie a nemek közti bérkülönbségre és a változókorban lévő dolgozók támogatására. A versenyszférában az első határidő 2028. április 4.",
+      "hu": "Ha brit nagyvállalatnál dolgozol vagy oda jelentkeznél, hamarosan nyilvánosan megnézheted, mit vállal a cég a bérkülönbségek ügyében. Az EU bértranszparencia-irányelve itthon is hasonló irányba visz, ezért érdemes már most tudnod, mennyit fizetnek a munkakörödben.",
+      "related": [
+        "https://www.profession.hu/cikk/minden-amit-a-bertranszparenciarol-munkavallalokent-tudni-erdemes",
+        "https://www.profession.hu/cikk/jonnek-az-atlathato-fizetesek-mit-jelent-ez-a-gyakorlatban"
+      ]
+    },
+    {
+      "id": "2026-11-27-svajc-dolgozok-allasfeltes-travailsuisse",
+      "day": "2026-11-30",
+      "published": "2026-11-27",
+      "source": "Tages-Anzeiger (Head Topics)",
+      "url": "https://ch.headtopics.com/news/schweizer-arbeitnehmer-machen-sich-mehr-sorgen-um-ihren-job-90232046",
+      "region": "Svájc",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "heart",
+      "stat": {
+        "value": "28,6 százalék",
+        "label": "a svájci dolgozóknak gyakran a szabadidejében is dolgozik, hogy utolérje magát"
+      },
+      "title": "Svájcban már a dolgozók több mint fele aggódik az állásáért",
+      "lead": "Egy svájci munkavállalói szövetség és egy berni főiskola 1419 dolgozót kérdezett meg. Több mint 54 százalékuk aggódik az állása miatt, egy éve még 49 százalék volt ez az arány. Tízből négyen gyakran stresszesnek érzik magukat munka közben.",
+      "hu": "Ha Svájcban dolgozol vagy oda készülsz, jó tudni, hogy a magas bérek mellett ott is nő a bizonytalanság és a stressz. Ha te is egyre többet dolgozol a szabadidődben, beszéld meg a vezetőddel, melyik feladatod a legfontosabb.",
+      "related": [
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+        "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+      ]
+    },
+    {
+      "id": "2026-11-27-nemet-fogyatekossaggal-elok-munkanelkulisege-rekord",
+      "day": "2026-11-30",
+      "published": "2026-11-27",
+      "source": "t-online (Aktion Mensch-felmérés)",
+      "url": "https://t-online.de/nachrichten/deutschland/gesellschaft/id_101550466/arbeitslosigkeit-bei-menschen-mit-behinderung-auf-rekord-tausende-ohne-job.html",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 2,
+      "icon": "users",
+      "stat": {
+        "value": "192 770",
+        "label": "fogyatékossággal élő ember volt munka nélkül Németországban októberben, 4 százalékkal több, mint egy éve"
+      },
+      "title": "Rekordszámú fogyatékossággal élő ember keres munkát Németországban",
+      "lead": "Egy friss német felmérés szerint 2025-ben átlagosan 184 720 fogyatékossággal élő ember volt munka nélkül. Ez a legtöbb 2013, a felmérés indulása óta. A készítők szerint a bizonytalan gazdasági helyzet visszavetette a befogadó foglalkoztatást.",
+      "hu": "Ha megváltozott munkaképességgel keresel munkát, egy nehezebb piacon még többet számít, hogy jól megmutasd, mire vagy képes. Az önéletrajzodban a konkrét eredményeidet és készségeidet tedd előre, és az interjún kérdezz rá, milyen támogatást ad a munkahely.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
     {
       "id": "2026-11-27-nemet-foglalkoztatottak-oktober-destatis",
       "day": "2026-11-29",
@@ -11,7 +114,6 @@
       "topic": "Munkaerőpiaci adatok",
       "hu_score": 3,
       "icon": "trending-down",
-      "featured": true,
       "title": "Egy év alatt 227 ezerrel kevesebben dolgoznak Németországban, főleg az iparban",
       "lead": "A német statisztikai hivatal szerint októberben 45,84 millióan dolgoztak, 227 ezerrel kevesebben, mint egy évvel korábban. A legtöbb munkahely az iparban szűnt meg. Szeptemberben ott nagyjából 160 ezerrel kevesebben dolgoztak, mint egy éve.",
       "hu": "Ha német hátterű gyárban dolgozol, vagy kint keresnél ipari munkát, egy-egy helyre most több jelentkezővel kell számolnod. Nézd át, milyen gépeket és rendszereket ismersz, és ezeket konkrétan írd bele az önéletrajzodba.",
