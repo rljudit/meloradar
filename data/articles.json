@@ -1,6 +1,145 @@
 {
-  "updated": "2026-11-30T07:07",
+  "updated": "2026-12-01T07:10",
   "articles": [
+    {
+      "id": "2026-11-30-osztrak-kereskedelem-bertargyalas-2027",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "ORF",
+      "url": "https://orf.at/stories/3449711/",
+      "region": "Ausztria",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 3,
+      "icon": "coins",
+      "featured": true,
+      "title": "420 ezer osztrák bolti dolgozó vár béremelésre, de elakadtak a tárgyalások",
+      "lead": "Ausztriában a kereskedelmi alkalmazottak jövő évi béréről szóló tárgyalás hétfőn megállapodás nélkül ért véget. A munkáltatók 2,5 százalékos emelést és egyszeri 250 eurót ajánlanak, a szakszervezet 3,5 százalékot kér. A szakszervezet ezen a héten több órás figyelmeztető sztrájkokat tervez az üzletekben.",
+      "hu": "Ha Ausztriában boltban dolgozol, ezen a tárgyaláson dől el, mennyivel nő jövőre a fizetésed. Nézd meg a bérpapírodon, melyik besorolásban vagy, és kérdezd meg a vezetődet, milyen beosztásra számíthatsz a következő hetekben.",
+      "related": [
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
+    {
+      "id": "2026-11-30-eu-platformmunka-iranyelv-hatarido",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections",
+      "region": "Európa",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "scale",
+      "title": "Appon keresztül dolgozol? December 2-án lejár az EU-s határidő az új jogaidra",
+      "lead": "Az uniós országoknak december 2-ig kell átvenniük saját jogukba a platformmunkáról szóló irányelvet. Eszerint alkalmazottnak kell tekinteni azt, akinek a munkáját egy app irányítja és ellenőrzi. Algoritmus egyedül nem dönthet elbocsátásról, és az EU-ban becslések szerint 43 millióan dolgoznak ilyen platformokon.",
+      "hu": "Ha futárként, sofőrként vagy egy appon keresztül vállalsz munkát, a besorolásod dönti el, jár-e neked fizetett szabadság és minimálbér. Nézd meg, vállalkozóként vagy alkalmazottként dolgozol-e, és kövesd, mikor kerül be az új szabály a magyar jogba.",
+      "related": [
+        "https://www.profession.hu/cikk/megbizasi-szerzodes-szabalyok-adozas-kockazatok",
+        "https://www.profession.hu/cikk/munkaviszony-lekerdezese-ugyfelkapun"
+      ]
+    },
+    {
+      "id": "2026-11-30-nemet-beszallito-gyar-marad-2031-allasbiztositas",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "Wochenblatt-Reporter",
+      "url": "https://www.wochenblatt-reporter.de/speyer/c-wirtschaft-handel/mann+hummel-werk-in-speyer-bleibt-mindestens-330-arbeitsplaetze-gesichert_a957767",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "factory",
+      "title": "Marad egy német beszállító gyára, 2031-ig nem lesz kényszerű elbocsátás",
+      "lead": "A Mann+Hummel szűrőgyártó tavasszal jelentette be, hogy 2028-ig bezárja speyeri gyárát. A cég a magas energia- és bérköltségekkel indokolta a döntést. Most megállapodtak a dolgozók képviselőivel: a gyár legalább 330 munkahellyel marad, és 2031 végéig nem lesz kényszerű elbocsátás.",
+      "hu": "Ha német hátterű beszállítónál dolgozol, jó tudni, hogy átszervezéskor gyakran megállapodás születik az állások egy részének megtartásáról. Kérdezd meg, van-e a munkahelyeden üzemi tanács, és nézd meg, mi járna neked végkielégítésként.",
+      "related": [
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-11-30-usa-cegek-mi-miatt-bovitenek-ziprecruiter",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "HR Dive (ZipRecruiter-felmérés)",
+      "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+      "region": "USA",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "stat": {
+        "value": "30 százalék",
+        "label": "az amerikai cégek közül ennyien mondják, hogy jövőre főleg az MI miatt nő a létszámuk; egy éve 19 százalék"
+      },
+      "title": "Tízből három amerikai cég az MI miatt venne fel több embert jövőre",
+      "lead": "Egy amerikai állásportál 1500 cég toborzásért felelős vezetőjét kérdezte meg. 30 százalékuk szerint 2027-ben az MI lesz a fő oka, hogy nő a létszámuk, egy éve még 19 százalékuk mondta ezt. Már majdnem minden második cég készségteszttel is szűri a jelentkezőket.",
+      "hu": "Ha most keresel munkát, egyre valószínűbb, hogy nem csak a CV-d, hanem egy feladat vagy teszt alapján is döntenek rólad. Írd bele az önéletrajzodba, mire használsz MI-eszközöket, és készülj gyakorlati feladatra az interjún.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allasinterju-kisokos-1"
+      ]
+    },
+    {
+      "id": "2026-12-01-eurofound-mi-nincs-tomeges-leepites-palyakezdok",
+      "day": "2026-12-01",
+      "published": "2026-12-01",
+      "source": "RTÉ (Eurofound-kutatás)",
+      "url": "https://www.rte.ie/news/2026/1201/1601211-ai-employment/",
+      "region": "Európa",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "users",
+      "title": "Az EU-ban még nincs tömeges MI-s leépítés, de a kezdőknek nehezebb lehet",
+      "lead": "Az EU munkakörülményekkel foglalkozó ügynöksége szerint uniós szinten nincs jele annak, hogy az MI tömegesen szüntetne meg munkahelyeket. Egyes adatok szerint viszont az MI-nek jobban kitett munkakörökben kevesebb kezdőt vesznek fel. Az építőiparban, főleg a felújításban és a megújuló energiában, nőhet a kereslet.",
+      "hu": "Ha pályakezdő vagy, az első állásodnál sokat számíthat, hogy jól tudod-e használni az MI-eszközöket a munkádban. Az önéletrajzodban egy konkrét példával mutasd meg, mire és hogyan használtad már őket.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-11-30-usa-kiegest-57-szazalek-eagle-hill",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "PR Newswire (Eagle Hill Consulting–Ipsos-felmérés)",
+      "url": "https://www.prnewswire.com/news-releases/us-worker-burnout-climbs-to-57-percent-new-eagle-hill-consulting-research-finds-302952972.html",
+      "region": "USA",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "battery_low",
+      "stat": {
+        "value": "57 százalék",
+        "label": "az amerikai teljes munkaidős dolgozók közül ennyien érzik kiégettnek magukat; egy éve 55 százalék volt"
+      },
+      "title": "A fiatalabb dolgozók majdnem kétharmada kiégett egy friss amerikai felmérés szerint",
+      "lead": "Egy amerikai tanácsadó cég novemberi felmérésében 1300 teljes munkaidős dolgozó 57 százaléka érezte magát kiégettnek. A Z generáció és a millenniumiak körében ez 64 százalék, majdnem kétharmad. A legtöbben magát a munkát és a nehézkes folyamatokat nevezték meg fő okként.",
+      "hu": "Ha az év végére te is fáradtnak és üresnek érzed magad, nem vagy egyedül, és a kiégés könnyen a felmondás felé lök. Mielőtt döntesz, írd össze, melyik feladat viszi el a legtöbb energiád, és beszéld meg a vezetőddel, mit lehetne egyszerűsíteni.",
+      "related": [
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+        "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+      ]
+    },
+    {
+      "id": "2026-11-30-usa-munkahelyen-toltott-ido-4-1-ev",
+      "day": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "PR Newswire (MyPerfectResume-elemzés, BLS-adatok)",
+      "url": "https://www.prnewswire.com/news-releases/us-job-tenure-rises-to-4-1-years-the-first-increase-since-2012--302953135.html",
+      "region": "USA",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 2,
+      "icon": "anchor",
+      "stat": {
+        "value": "4,1 év",
+        "label": "ennyi időt tölt jellemzően egy amerikai dolgozó a munkahelyén 2026 elején, 2012 óta először több"
+      },
+      "title": "Az amerikaiak 2012 óta először maradnak tovább egy munkahelyen",
+      "lead": "Egy amerikai karrieroldal hivatalos adatokból készült elemzése szerint a dolgozók jellemzően 4,1 évet töltenek egy munkahelyen. Két éve ez még 3,9 év volt, a 25–34 éveseknél pedig 2,7 évről 3 évre nőtt. Az adatokból nem derül ki, hogy saját döntésből maradnak-e, vagy mert kevés a lehetőség.",
+      "hu": "Ha te is inkább maradsz a mostani helyeden, mert bizonytalannak érzed a piacot, sok kortársad is így van ezzel. Maradás közben is frissítsd az önéletrajzod, és állíts be állásértesítőt, hogy lásd, mennyit érsz a piacon.",
+      "related": [
+        "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot",
+        "https://www.profession.hu/cikk/allast-keresel-munka-kozben-igy-csinald-hogy-ne-tudja-meg-az-egesz-iroda"
+      ]
+    },
     {
       "id": "2026-11-27-norveg-munkanelkuliseg-november-nav",
       "day": "2026-11-30",
@@ -11,7 +150,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "plane",
-      "featured": true,
       "title": "Norvégiában csak minden ötvenedik ember nincs munkában, az egészségügy keres a legtöbbet",
       "lead": "A norvég munkaügyi hivatal szerint novemberben a dolgozni tudók 2,0 százaléka volt teljesen munka nélkül, alig változott októberhez képest. Egy hónap alatt 32 ezer állást hirdettek meg. A legtöbbet az egészségügyben és az ápolásban, utána a kereskedelemben és a mérnöki, informatikai területen.",
       "hu": "Ha ápolóként, gondozóként vagy mérnökként külföldi munkán gondolkodsz, Norvégiában ezeken a területeken most is sok az állás. Nézd meg a friss hirdetéseket, és az önéletrajzodban pontosan írd le a végzettséged és a nyelvtudásod szintjét.",
