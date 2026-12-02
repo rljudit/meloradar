@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-01T07:10",
+  "updated": "2026-12-02T07:05",
   "articles": [
+    {
+      "id": "2026-12-01-ausztria-munkanelkuliseg-november-ams",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "oe24",
+      "url": "https://www.oe24.at/a/403543-menschen-ohne-job-arbeitslosigkeit-steigt-weiter-900137997",
+      "region": "Ausztria",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "plane",
+      "featured": true,
+      "title": "Ausztriában 403 ezren vannak munka nélkül, de több új állást hirdetnek",
+      "lead": "Novemberben 403 543 ember volt munka nélkül vagy átképzésen Ausztriában, 1,1 százalékkal több, mint egy éve. A munkanélküliségi ráta 7,6 százalék. Közben a cégek 13,7 százalékkal több új állást jelentettek be a munkaügyi központnak, mint tavaly novemberben.",
+      "hu": "Ha Ausztriában keresel munkát, nehezebb a piac, de folyamatosan jönnek új hirdetések. Frissítsd a német nyelvű önéletrajzod, és állíts be állásértesítőt a szakmádra.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra"
+      ]
+    },
+    {
+      "id": "2026-12-01-ifo-palyakezdok-mi-felelem-nemetorszag",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "Retail-News (ifo–Stepstone-felmérés)",
+      "url": "https://retail-news.de/berufseinstieg-deutschland-personalbedarf-ki/",
+      "region": "Németország",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "graduation",
+      "stat": {
+        "value": "46 százalék",
+        "label": "a német pályakezdők közül ennyien tartanak attól, hogy az MI miatt feleslegessé válnak; tavasszal még 42 százalék"
+      },
+      "title": "Tízből három német cég most nem vesz fel pályakezdőt, és nem az MI a fő ok",
+      "lead": "Egy német gazdaságkutató intézet és egy állásportál közös felmérése szerint majdnem tízből három cég most nem vesz fel pályakezdőt. Ezek a cégek főleg azt mondják, hogy nincs szükségük új emberre, vagy túl nagy a költségnyomás. Csak 4 százalékuk nevezte meg okként az MI-t.",
+      "hu": "Ha most kezded a pályád, a lassuló felvétel nagyobb gond lehet, mint az MI. Írd bele az önéletrajzodba a gyakorlati tapasztalataidat, és jelentkezz bátran olyan helyre is, ahol egy-két év tapasztalatot kérnek.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/ehhez-keves-vagyok-biztos-igy-olvasd-az-allashirdetesek-elvarasait"
+      ]
+    },
+    {
+      "id": "2026-12-01-usa-allashelyek-oktober-jolts",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "US Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+      "region": "USA",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 2,
+      "icon": "chart",
+      "stat": {
+        "value": "7,7 millió",
+        "label": "betöltetlen állás volt októberben az Egyesült Államokban, majdnem 570 ezerrel több, mint egy éve"
+      },
+      "title": "7,7 millió üres állás Amerikában: kevesebb az elbocsátás, mint egy éve",
+      "lead": "Októberben 7,7 millió betöltetlen állás volt az Egyesült Államokban, többet hirdettek, mint egy éve. Az elbocsátások száma egy év alatt 324 ezerrel csökkent. Közben 320 ezerrel többen mondtak fel maguktól, vagyis bátrabban váltanak.",
+      "hu": "Ha amerikai hátterű cégnél dolgozol, az élénkülő anyavállalati piac itthon is hozhat új pozíciókat. Nézd meg, a te területeden milyen új állásokat hirdetnek mostanában.",
+      "related": [
+        "https://www.profession.hu/cikk/tizbol-negy-ceg-letszambovitest-tervez-2027-re",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-11-30-leepites-utan-allaskereses-zety",
+      "day": "2026-12-02",
+      "published": "2026-11-30",
+      "source": "PR Newswire (Zety-felmérés)",
+      "url": "https://www.prnewswire.com/news-releases/nearly-1-in-3-workers-laid-off-within-the-past-two-years-are-still-job-hunting-302952662.html",
+      "region": "USA",
+      "topic": "Állások és toborzás",
+      "hu_score": 2,
+      "icon": "search",
+      "stat": {
+        "value": "29 százalék",
+        "label": "az elmúlt két évben elbocsátott amerikai dolgozók közül ennyien keresnek még mindig munkát"
+      },
+      "title": "Leépítés után tízből három amerikai még mindig állást keres",
+      "lead": "Egy önéletrajzkészítő oldal 1000 olyan amerikait kérdezett meg, akinek az elmúlt két évben megszűnt az állása. Felük három hónapon belül talált új munkát, 29 százalékuk viszont még mindig keres. Majdnem minden harmadik 50–150 jelentkezést küldött el, mire sikerült.",
+      "hu": "Ha a cégednél átszervezésről beszélnek, egy jó előre átnézett önéletrajz heteket spórolhat neked. Már most írd össze az eredményeidet, és nézd meg, mi járna neked végkielégítésként.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+      ]
+    },
+    {
+      "id": "2026-12-01-mi-ugynokok-iranyitasa-uj-feladat-jobassist",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "HR Dive (JobAssist-felmérés)",
+      "url": "https://hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977",
+      "region": "Globális",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "title": "Már MI-eszközöket irányítasz? Tízből hat dolgozónál ez rejtett új feladat",
+      "lead": "Egy felmérés majdnem 5000 olyan dolgozót kérdezett meg négy angol nyelvű országban, aki hetente használ MI-t. A több MI-eszközzel dolgozók 59 százaléka szerint a feladatok kiosztása és ellenőrzése már komoly része a munkájának. Csak 24 százalékuknál szerepel ez a munkaköri leírásban vagy a céljaik között.",
+      "hu": "Ha te is egész nap MI-eszközöknek adsz feladatot és ellenőrzöd őket, ez valódi vezetői készség. Írd be az önéletrajzodba, és hozd szóba az éves értékelésen vagy a bértárgyaláson.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/szeptemberi-karrier-glow-up-4-apro-valtoztatas-amitol-elorebb-juthatsz"
+      ]
+    },
+    {
+      "id": "2026-12-01-uk-50-feletti-nok-kiesnek-munkaeropiacrol",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "Personnel Today (Centre for Ageing Better-kutatás)",
+      "url": "https://www.personneltoday.com/hr/women-over-50-are-falling-out-of-the-workforce-more-than-men/",
+      "region": "Egyesült Királyság",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "users",
+      "title": "Az 50 feletti brit nők közül minden negyedik nem dolgozik, és még nyugdíjas sem",
+      "lead": "Egy brit kutatóintézet szerint az 50 év feletti, még nem nyugdíjas nők 24 százaléka nem dolgozik, nem tanul és nem is nyugdíjas. A férfiaknál ez 17 százalék. A nőknél a fő ok a hozzátartozók gondozása, pedig egyre többen szeretnének közülük újra dolgozni.",
+      "hu": "Ha szülőt vagy más családtagot gondozol, gyakran a rugalmasság dönti el, meg tudod-e tartani az állásod. Kérdezd meg a munkahelyeden, van-e lehetőség részmunkaidőre vagy otthoni munkára, mielőtt felmondanál.",
+      "related": [
+        "https://www.profession.hu/cikk/home-office-allast-keresel-minden-tizedik-allashirdetes-kinalja-ezt-a-lehetoseget",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "kind": "trend",
+      "id": "2026-12-01-trend-presenteeism",
+      "day": "2026-12-02",
+      "published": "2026-12-01",
+      "source": "Inc. (Vitality-kutatás)",
+      "url": "https://www.inc.com/bruce-crumley/sick-days-arent-the-biggest-drain-on-productivity-a-new-study-reveals-what-is/91444446",
+      "region": "Globális",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "heart",
+      "term": "Presenteeism",
+      "term_hu": "betegen is munkában",
+      "title": "Lázasan is bejelentkezel a gépre? Ez a betegen is munkában jelenség",
+      "what": "Akkor beszélünk róla, ha betegen, kimerülten vagy rosszul alva is dolgozol, de közben messze nem megy úgy a munka, mint máskor. Kívülről úgy tűnik, minden rendben, csak épp fél gőzzel haladsz.",
+      "data": "Egy friss kutatás szerint a dolgozók évente átlagosan majdnem 55 munkanapnyi teljesítményt veszítenek. Ebből csak 8,5 nap a betegszabadság, a többi, vagyis majdnem kilenctized, a betegen végzett munka (Vitality, több mint 9000 dolgozó öt országban, köztük Németországban és az Egyesült Királyságban).",
+      "hu": "Ha te is inkább betegen dolgozol, mint hogy kivedd a betegszabadságot, valószínűleg többet veszítesz vele, mint amennyit nyersz. Ha nem érzed jól magad, szólj időben a vezetődnek, és beszéljétek meg, mi várhat pár napot.",
+      "related": [
+        "https://www.profession.hu/cikk/igy-uszd-meg-az-oszi-betegseghullamot-az-irodaban",
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod"
+      ]
+    },
     {
       "id": "2026-11-30-osztrak-kereskedelem-bertargyalas-2027",
       "day": "2026-12-01",
@@ -11,7 +154,6 @@
       "topic": "Fizetés és juttatások",
       "hu_score": 3,
       "icon": "coins",
-      "featured": true,
       "title": "420 ezer osztrák bolti dolgozó vár béremelésre, de elakadtak a tárgyalások",
       "lead": "Ausztriában a kereskedelmi alkalmazottak jövő évi béréről szóló tárgyalás hétfőn megállapodás nélkül ért véget. A munkáltatók 2,5 százalékos emelést és egyszeri 250 eurót ajánlanak, a szakszervezet 3,5 százalékot kér. A szakszervezet ezen a héten több órás figyelmeztető sztrájkokat tervez az üzletekben.",
       "hu": "Ha Ausztriában boltban dolgozol, ezen a tárgyaláson dől el, mennyivel nő jövőre a fizetésed. Nézd meg a bérpapírodon, melyik besorolásban vagy, és kérdezd meg a vezetődet, milyen beosztásra számíthatsz a következő hetekben.",
