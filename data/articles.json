@@ -1,6 +1,123 @@
 {
-  "updated": "2026-12-02T07:05",
+  "updated": "2026-12-03T06:59",
   "articles": [
+    {
+      "id": "2026-12-02-nemet-autoipar-havi-4000-allas-iab",
+      "day": "2026-12-03",
+      "published": "2026-12-02",
+      "source": "Automobil Produktion (dpa, IAB)",
+      "url": "https://www.automobil-produktion.de/news/autobranche-verliert-monatlich-4000-jobs/2777650",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "car",
+      "featured": true,
+      "title": "Havonta 4000 állás tűnik el a német autóiparban, főleg mert kevesebb új embert vesznek fel",
+      "lead": "Egy német munkaerőpiaci kutató szerint az autóipar a beszállítókkal együtt havonta nagyjából 4000 állást veszít. A legtöbb nem elbocsátás miatt tűnik el: a cégek kevesebb új embert vesznek fel, mint korábban. Az ágazatban 2019-ben még 950 ezren, idén áprilisban 814 ezren dolgoztak.",
+      "hu": "Ha magyarországi beszállítónál vagy német autóipari cégnél dolgozol, a lassuló felvételek itthon is érezhetők lehetnek. Írd össze, melyik tudásod vihető át más iparágba, például a gépgyártásba vagy az energetikába.",
+      "related": [
+        "https://www.profession.hu/cikk/minden-masodik-munkavallalo-valtott-mar-palyat-es-tobb-mint-a-feluk-maradt-volna-magasabb-fizetesert",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-03-uk-jogtalan-elbocsatas-hat-honap",
+      "day": "2026-12-03",
+      "published": "2026-12-03",
+      "source": "Personnel Today",
+      "url": "https://www.personneltoday.com/hr/unfair-dismissal-are-employers-ready-for-the-new-rules/",
+      "region": "Egyesült Királyság",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "scale",
+      "title": "Nagy-Britanniában 2027-től hat hónap után védett leszel a jogtalan elbocsátás ellen",
+      "lead": "Január 1-jétől az Egyesült Királyságban két év helyett már hat hónap munkaviszony után lehet jogtalan elbocsátás miatt bírósághoz fordulni. A kártérítés eddigi felső határa is megszűnik. Aki 2026. július 1. óta dolgozik egy cégnél, az első naptól védett lesz.",
+      "hu": "Ha az Egyesült Királyságban dolgozol vagy ott vállalnál munkát, az új szabály miatt kevésbé lesz kockázatos munkahelyet váltani. Nézd meg a szerződésedben, mióta dolgozol a cégnél, mert hat hónap után írásban kérheted az elbocsátás okát.",
+      "related": [
+        "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot",
+        "https://www.profession.hu/cikk/allast-keresel-munka-kozben-igy-csinald-hogy-ne-tudja-meg-az-egesz-iroda"
+      ]
+    },
+    {
+      "id": "2026-12-02-euroovezet-munkanelkuliseg-oktober",
+      "day": "2026-12-03",
+      "published": "2026-12-02",
+      "source": "Trading Economics (Eurostat-adat)",
+      "url": "https://tradingeconomics.com/euro-area/unemployment-rate/news/606276",
+      "region": "Európa",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "chart",
+      "stat": {
+        "value": "11,6 millió",
+        "label": "ember volt munka nélkül októberben az euróövezetben, 47 ezerrel több, mint egy hónappal korábban"
+      },
+      "title": "Az euróövezetben három éve nem voltak ennyien munka nélkül: 6,6 százalék",
+      "lead": "Októberben 6,6 százalék volt a munkanélküliség az euróövezetben, ez 2023 októbere óta a legmagasabb. A fiatalok helyzete a legnehezebb: a 25 év alattiak közül majdnem minden hatodik nem talál munkát. Németországban és Hollandiában viszont csak nagyjából 4 százalék a ráta.",
+      "hu": "Ha Németországban vagy Hollandiában keresel munkát, ott jóval kevesebben vannak munka nélkül, mint Dél-Európában. Készíts egy angol vagy német nyelvű önéletrajzot, és állíts be állásértesítőt ezekre az országokra.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra"
+      ]
+    },
+    {
+      "id": "2026-12-02-mi-palyakezdo-keszsegek-lumina-gallup",
+      "day": "2026-12-03",
+      "published": "2026-12-02",
+      "source": "Local 21 News (Lumina–Gallup-felmérés)",
+      "url": "https://local21news.com/news/nation-world/employers-want-workers-who-can-use-ai-but-think-for-themselves-lumina-gallup-survey",
+      "region": "USA",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "graduation",
+      "stat": {
+        "value": "42 százalék",
+        "label": "az amerikai munkáltatók közül ennyien mondják, hogy az MI nem változtatott a pályakezdők felvételén"
+      },
+      "title": "A cégek kétharmada mást vár a pályakezdőktől az MI miatt, de a kommunikáció az első",
+      "lead": "Egy amerikai alapítvány és egy közvélemény-kutató cég felvételről döntő vezetőket kérdezett meg. Több mint kétharmaduk szerint az MI megváltoztatta, milyen készségeket keresnek a pályakezdőknél. A legtöbben a kommunikációt tartják nagyon fontosnak, az MI-eszközök ügyes használatát csak 30 százalékuk.",
+      "hu": "Ha most keresed az első munkád, nem elég ügyesen használni az MI-t, azt is meg kell mutatnod, hogy jól kommunikálsz. Az interjúra hozz egy konkrét példát, amikor egy csapatban te magyaráztál el valamit vagy te oldottál meg egy vitát.",
+      "related": [
+        "https://www.profession.hu/cikk/meselj-magadrol-a-legkonnyebb-kerdes-amire-a-legnehezebb-felkeszulni",
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba"
+      ]
+    },
+    {
+      "id": "2026-12-01-ford-koln-autogyartas-vege",
+      "day": "2026-12-03",
+      "published": "2026-12-01",
+      "source": "ORF",
+      "url": "https://orf.at/stories/3449785/",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "factory",
+      "title": "A Ford befejezi az autógyártást Kölnben, legalább 2300 állás szűnik meg",
+      "lead": "A Ford nagyjából száz év után befejezi az autógyártást Németországban, a kölni gyárban legalább 2300 állás szűnik meg. A cég a magas költségekkel és az erős kínai versennyel indokolja a döntést. A fejlesztés, a pótalkatrészgyártás és az irodai munka Kölnben marad.",
+      "hu": "Ha autóipari beszállítónál dolgozol, a nagy gyártók átszervezései a megrendeléseken keresztül hozzád is eljuthatnak. Nézd meg, mi járna neked végkielégítésként, és tartsd naprakészen az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-02-lepcsozetes-karrierut-gartner",
+      "day": "2026-12-03",
+      "published": "2026-12-02",
+      "source": "HR Dive (Gartner-kutatás)",
+      "url": "https://hrdive.com/news/step-by-step-career-path-may-be-dying/876155",
+      "region": "Globális",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "briefcase",
+      "title": "Lassan eltűnik a lépcsőzetes karrierút: minden ötödik dolgozó emiatt váltott már",
+      "lead": "Egy tanácsadó cég közel 12 ezer dolgozót kérdezett meg: minden ötödik azért hagyta ott korábbi munkahelyét, mert nem látta ott a jövőjét. Egy HR-vezetői felmérés szerint az elmúlt fél évben a cégek 43 százaléka hozott létre új vezetői szerepet. A kutatók szerint a merev előrelépés helyett a készségek kerülnek előtérbe.",
+      "hu": "Ha a cégednél nincs világos következő lépcsőfok, az nem feltétlenül zsákutca: a készségeid többet számíthatnak, mint a beosztásod. Kérdezd meg a vezetődet, mely területekre fejleszt a cég, és írd össze, milyen tudásod illik ezekhez.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/szeptemberi-karrier-glow-up-4-apro-valtoztatas-amitol-elorebb-juthatsz"
+      ]
+    },
     {
       "id": "2026-12-01-ausztria-munkanelkuliseg-november-ams",
       "day": "2026-12-02",
@@ -11,7 +128,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "plane",
-      "featured": true,
       "title": "Ausztriában 403 ezren vannak munka nélkül, de több új állást hirdetnek",
       "lead": "Novemberben 403 543 ember volt munka nélkül vagy átképzésen Ausztriában, 1,1 százalékkal több, mint egy éve. A munkanélküliségi ráta 7,6 százalék. Közben a cégek 13,7 százalékkal több új állást jelentettek be a munkaügyi központnak, mint tavaly novemberben.",
       "hu": "Ha Ausztriában keresel munkát, nehezebb a piac, de folyamatosan jönnek új hirdetések. Frissítsd a német nyelvű önéletrajzod, és állíts be állásértesítőt a szakmádra.",
