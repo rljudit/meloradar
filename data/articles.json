@@ -1,6 +1,123 @@
 {
-  "updated": "2026-12-03T06:59",
+  "updated": "2026-12-04T06:59",
   "articles": [
+    {
+      "id": "2026-12-03-jo-fizetes-nemetorszag-2027",
+      "day": "2026-12-04",
+      "published": "2026-12-03",
+      "source": "The Local Germany",
+      "url": "https://www.thelocal.de/20261203/whats-considered-a-good-salary-in-germany-in-2027",
+      "region": "Németország",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "coins",
+      "featured": true,
+      "title": "Évi 54 ezer euró bruttó a német középfizetés: ehhez mérd a kinti ajánlatot",
+      "lead": "Németországban a teljes munkaidőben dolgozók középső fizetése tavaly évi 54 066 euró bruttó volt, ez havonta nagyjából 4500 euró. A legtöbbet az energetikában, a legkevesebbet a vendéglátásban keresnek. Egy felmérés szerint a cégek 2027-re átlagosan 2,6 százalékos béremeléssel számolnak, öt év óta először 3 százalék alatt.",
+      "hu": "Ha német állásajánlatot mérlegelsz, tudd, hogy a bruttó összegből az adók és járulékok 35–50 százalékot is elvihetnek. Számold ki a nettót, és vesd össze a kinti lakhatás költségével, mielőtt igent mondasz.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-03-wef-jovo-munkahelyei-2032",
+      "day": "2026-12-04",
+      "published": "2026-12-03",
+      "source": "People Matters (WEF Future of Jobs Report 2027)",
+      "url": "https://sea.peoplemattersglobal.com/news/ai-and-emerging-tech/89-million-net-new-jobs-expected-by-2032-but-skills-gap-threatens-workforce-transition-wef-53745",
+      "region": "Globális",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "graduation",
+      "stat": {
+        "value": "89 millió",
+        "label": "munkahellyel több jöhet létre világszerte 2032-ig, mint amennyi megszűnik, a cégek várakozásai szerint"
+      },
+      "title": "2032-ig 217 millió új állás jöhet, de a dolgozók kétharmadának tanulnia kell",
+      "lead": "A Világgazdasági Fórum friss jelentése több mint 1500 munkáltató várakozásait gyűjtötte össze. Eszerint 2032-ig 217 millió munkahely jön létre és 128 millió szűnik meg. A legtöbb új állás a mezőgazdaságban, az építőiparban és az ápolásban lesz, a legtöbb pénztárosi munkakör pedig megszűnhet.",
+      "hu": "Ha irodai vagy adminisztratív munkát végzel, érdemes már most végiggondolnod, milyen új készséggel lehetsz erősebb. Nézd meg, mit kínál a céged képzésben, és írd be az önéletrajzodba, amit az MI-eszközökről már tudsz.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-03-usa-leepitesek-mi-november",
+      "day": "2026-12-04",
+      "published": "2026-12-03",
+      "source": "Challenger, Gray & Christmas",
+      "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "region": "USA",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "stat": {
+        "value": "28 százalék",
+        "label": "a novemberben bejelentett amerikai leépítéseknek ennyi részénél nevezték meg okként az MI-t"
+      },
+      "title": "Novemberben az amerikai leépítések több mint negyedét az MI-vel indokolták",
+      "lead": "Az amerikai cégek novemberben 75 321 állás megszüntetését jelentették be. Majdnem 21 ezer esetben az MI-t nevezték meg okként, októberben még csak nagyjából 1300 esetben. Közben a cégek kétszer annyinál is több felvételt terveznek, mint tavaly novemberben.",
+      "hu": "Ha a munkád nagy része ismétlődő irodai feladat, az MI miatti átszervezések itthon is elérhetnek. Írd össze, mely feladataidhoz kell emberi döntés vagy ügyfélkapcsolat, és ezeket emeld ki az önéletrajzodban.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-03-mi-valtoztatott-munkan-utmutatas-nelkul",
+      "day": "2026-12-04",
+      "published": "2026-12-03",
+      "source": "Fortune (SAP-kutatás)",
+      "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+      "region": "Globális",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "laptop",
+      "title": "Tízből kilenc dolgozó munkáját már átalakította az MI, de sokan magukra maradtak vele",
+      "lead": "Egy szoftvercég kutatói több mint 4000 dolgozót és vezetőt kérdeztek meg világszerte. A dolgozók 88 százaléka szerint az MI már megváltoztatta a munkáját. Ezeknek a változásoknak a fele viszont megfelelő útmutatás nélkül történt.",
+      "hu": "Ha nálad is az MI hozott új feladatokat, de senki nem mondta el, mire figyelj, nem vagy egyedül. Kérj a vezetődtől egy rövid egyeztetést arról, mit vár tőled az új eszközökkel, és mit tanulhatnál meg hozzá.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/a-fonokod-gondolatolvasast-var-igy-kezeld-a-kimondatlan-elvarasokat"
+      ]
+    },
+    {
+      "id": "2026-12-02-valtasi-szandek-2027-ihire",
+      "day": "2026-12-04",
+      "published": "2026-12-02",
+      "source": "iHire (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/ihires-talent-retention-report-finds-employee-quits-declined-in-2026-but-turnover-may-pick-up-in-2027-302955005.html",
+      "region": "USA",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "door",
+      "title": "Tízből hat amerikai dolgozó jövőre válthat, és sokan visszamennének a régi helyükre",
+      "lead": "Egy amerikai álláskereső oldal felmérésében 1378-an válaszoltak, főleg álláskeresők. Idén kevesebben mondtak fel, mint 2025-ben, de tízből hatan valószínűnek tartják, hogy egy éven belül váltanak. Több mint a felük visszamenne egy korábbi munkahelyére.",
+      "hu": "Ha te is a váltáson gondolkodsz, nem kell mindent felégetned magad mögött: a volt munkahelyed később új lehetőség is lehet. Mielőtt felmondasz, írd össze, mi hiányzik most, és beszéld meg a vezetőddel, hátha helyben is megoldható.",
+      "related": [
+        "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot",
+        "https://www.profession.hu/cikk/rossz-erzesed-van-egy-allassal-kapcsolatban-nem-mindegy-hogy-megerzes-vagy-felelem"
+      ]
+    },
+    {
+      "id": "2026-12-02-usa-adp-valtok-bere",
+      "day": "2026-12-04",
+      "published": "2026-12-02",
+      "source": "ADP (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
+      "region": "USA",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 1,
+      "icon": "trending-up",
+      "title": "Váltással 4,8, maradással 3 százalékkal nőtt a fizetés Amerikában egy év alatt",
+      "lead": "Az amerikai cégek novemberben 76 ezer új munkahelyet teremtettek a magánszektorban egy bérszámfejtő cég adatai szerint. Aki egy éve ugyanott dolgozik, átlagosan 3 százalékkal keres többet. Aki közben munkahelyet váltott, 4,8 százalékkal.",
+      "hu": "Ha régóta ugyanott dolgozol, a béred lassabban nőhet, mint azoké, akik váltanak. Mielőtt bértárgyalásra mész, nézd meg a friss hirdetésekben, mennyit kínálnak a te munkakörödre.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+      ]
+    },
     {
       "id": "2026-12-02-nemet-autoipar-havi-4000-allas-iab",
       "day": "2026-12-03",
@@ -11,7 +128,6 @@
       "topic": "Állások és toborzás",
       "hu_score": 3,
       "icon": "car",
-      "featured": true,
       "title": "Havonta 4000 állás tűnik el a német autóiparban, főleg mert kevesebb új embert vesznek fel",
       "lead": "Egy német munkaerőpiaci kutató szerint az autóipar a beszállítókkal együtt havonta nagyjából 4000 állást veszít. A legtöbb nem elbocsátás miatt tűnik el: a cégek kevesebb új embert vesznek fel, mint korábban. Az ágazatban 2019-ben még 950 ezren, idén áprilisban 814 ezren dolgoztak.",
       "hu": "Ha magyarországi beszállítónál vagy német autóipari cégnél dolgozol, a lassuló felvételek itthon is érezhetők lehetnek. Írd össze, melyik tudásod vihető át más iparágba, például a gépgyártásba vagy az energetikába.",
