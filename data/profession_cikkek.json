@@ -1,7 +1,69 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "source": "https://www.profession.hu/allaskeresesi-tanacsok",
  "articles": [
+  {
+   "url": "https://www.profession.hu/cikk/mit-ertel-el-2026-ban-10-kerdes-ami-segit-mas-szemmel-latni-az-evedet",
+   "title": "Mit értél el 2026-ban? 10 kérdés, ami segít más szemmel látni az évedet",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "karrierút",
+    "előrelépés",
+    "motiváció",
+    "elégedettség"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/ceges-karacsonyi-buli-introvertaltkent-5-tulelesi-tipp",
+   "title": "Céges karácsonyi buli introvertáltként – 5 túlélési tipp",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "készségek",
+    "munka-magánélet"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/sokan-valtananak-munkahelyet-de-egyre-kevesebb-energiat-tesznek-az-allaskeresesbe",
+   "title": "Sokan váltanának munkahelyet, de egyre kevesebb energiát tesznek az álláskeresésbe",
+   "rovat": "Álláskeresés",
+   "tags": [
+    "álláskeresés",
+    "váltás",
+    "trend",
+    "motiváció"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/megerdemlem-igy-uritheti-ki-a-penztarcadat-a-munkahelyi-stressz",
+   "title": "„Megérdemlem!” – így ürítheti ki a pénztárcádat a munkahelyi stressz",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "kiégés",
+    "munkahelyi élet",
+    "munka-magánélet"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/mit-arul-el-egy-cegrol-ha-honapok-ota-ugyanazt-az-allast-hirdeti",
+   "title": "Mit árul el egy cégről, ha hónapok óta ugyanazt az állást hirdeti?",
+   "rovat": "Álláskeresés",
+   "tags": [
+    "álláskeresés",
+    "jelentkezés",
+    "váltás"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/a-kollegad-betegen-is-bejar-igy-uszhatod-meg-a-fertozest",
+   "title": "A kollégád betegen is bejár? Így úszhatod meg a fertőzést",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "elégedettség",
+    "munka-magánélet"
+   ]
+  },
   {
    "url": "https://www.profession.hu/cikk/tizbol-negy-ceg-letszambovitest-tervez-2027-re",
    "title": "Tízből négy cég létszámbővítést tervez 2027-re",
