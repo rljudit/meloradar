@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-05T07:07",
+ "updated": "2026-12-06T07:09",
  "articles": [
+  {
+   "id": "2026-12-05-lengyel-csoportos-leepitesek-oktober",
+   "day": "2026-12-06",
+   "published": "2026-12-05",
+   "source": "ManagerPlus.pl (lengyel munkaügyi minisztérium, GUS)",
+   "url": "https://managerplus.pl/zwolnienia-grupowe-w-polsce-2026-przemysl-bezrobocie-23628",
+   "region": "Közép-Kelet-Európa",
+   "topic": "Munkaerőpiaci adatok",
+   "hu_score": 3,
+   "icon": "factory",
+   "featured": true,
+   "title": "39 ezer dolgozót érintő leépítést jelentettek be Lengyelországban tíz hónap alatt",
+   "lead": "Lengyelországban januártól októberig 316 cég jelentett be csoportos leépítést, összesen 39 100 dolgozót érintve. Ténylegesen 19 600 ember távozott, 5500-zal kevesebb, mint egy éve. A tervezett leépítések több mint fele a gyártást és a kereskedelmet érinti.",
+   "hu": "Ha gyárban vagy kereskedelemben dolgozol, érdemes figyelned a szomszéd országok adatait, mert hasonló ágazatok mozgatják az egész térséget. Nézd át most az önéletrajzodat, és tudd, mi jár neked, ha nálatok is átszervezés jönne.",
+   "related": [
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban",
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-05-nemet-beremelesek-2027-agazatok",
+   "day": "2026-12-06",
+   "published": "2026-12-05",
+   "source": "finanz.de",
+   "url": "https://www.finanz.de/news/lohnerhoehungen-fixiert-2027-arbeitnehmer-10972/",
+   "region": "Németország",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "+2,0 százalék",
+    "label": "emelkedik a bér a német fém- és elektroiparban 2027. május 1-jétől, 2028 áprilisától újabb 2,3 százalékkal"
+   },
+   "title": "Már tudni, mennyivel nő jövőre a bér több német ágazatban: 1 és 3,6 százalék között",
+   "lead": "Több német ágazatban már rögzítették a 2027-es béremelést. A fém- és elektroiparban májustól 2 százalékkal nő a bér, előtte márciusban egyszeri juttatás jár. A reptéri biztonsági dolgozóknál januártól 3,6, az orvosi asszisztenseknél 1 százalék az emelés.",
+   "hu": "Ha Németországban dolgozol vagy kinti ajánlatot kaptál, a kollektív szerződés megmutatja, mennyivel nő jövőre a béred. Kérdezd meg a munkáltatót, melyik kollektív szerződés vonatkozik rád, és ez szerepeljen az ajánlatban is.",
+   "related": [
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek",
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+   ]
+  },
+  {
+   "id": "2026-12-04-uk-nulla-oras-rekord-work-foundation",
+   "day": "2026-12-06",
+   "published": "2026-12-04",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/number-of-zero-hours-workers-at-an-all-time-high/",
+   "region": "Egyesült Királyság",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "clock",
+   "stat": {
+    "value": "1,25 millió",
+    "label": "brit dolgozó fő munkája nulla órás szerződés, ennyien még sosem voltak (2026. július–szeptember)"
+   },
+   "title": "1,25 millió brit dolgozik nulla órás szerződéssel, majdnem harmaduk több munkát szeretne",
+   "lead": "Az Egyesült Királyságban 1,25 millió ember fő munkája nulla órás szerződés, ami rekord. Ilyenkor nincs garantált munkaóra, csak annyit dolgozol, amennyire behívnak. Majdnem minden harmadik érintett több órát vállalna, a 16–24 évesek pedig a kétötödüket adják.",
+   "hu": "Ha Angliában vállalnál munkát, főleg a kereskedelemben, könnyen ilyen szerződést kínálhatnak, ahol hétről hétre változik a kereseted. Aláírás előtt kérdezd meg, átlagosan hány órára számíthatsz, és ezt kérd írásban.",
+   "related": [
+    "https://www.profession.hu/cikk/megbizasi-szerzodes-szabalyok-adozas-kockazatok",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-04-goldman-mi-leepitesek-marketing-ugyfelszolgalat",
+   "day": "2026-12-06",
+   "published": "2026-12-04",
+   "source": "Fortune (Goldman Sachs-elemzés)",
+   "url": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "stat": {
+    "value": "208 ezer",
+    "label": "amerikai leépítést indokoltak a cégek az MI-vel 2023 májusa és 2026 októbere között"
+   },
+   "title": "208 ezer amerikai leépítést indokoltak az MI-vel, a marketing és az ügyfélszolgálat érintett",
+   "lead": "A Goldman Sachs elemzői szerint 2023 májusa óta 208 ezer bejelentett amerikai leépítést indokoltak a cégek az MI-vel. Közben az adatközpont-építések a szokásosnál 319 ezerrel több építőipari munkát hoztak, de ez ideiglenes. Az MI hatása eddig a marketingben, a grafikában és az ügyfélszolgálaton látszik leginkább.",
+   "hu": "Ha ügyfélszolgálaton, marketingben vagy grafikusként dolgozol, a te szakmád most a leggyorsabban változók közé tartozik. Nézd meg, mely MI-eszközöket használhatnád a munkádban, és tanuld meg őket, mielőtt elvárás lesz.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/szeptemberi-karrier-glow-up-4-apro-valtoztatas-amitol-elorebb-juthatsz"
+   ]
+  },
+  {
+   "id": "2026-12-04-asml-kevesebb-vezetoi-allas-szunik-meg",
+   "day": "2026-12-06",
+   "published": "2026-12-04",
+   "source": "NL Times",
+   "url": "https://nltimes.nl/2026/12/04/asml-layoffs-coming-lower-expected-441-jobs-cut-technology-department",
+   "region": "Hollandia",
+   "topic": "Állások és toborzás",
+   "hu_score": 2,
+   "icon": "building",
+   "title": "Az ASML-nél a tervezettnél kétharmaddal kevesebb vezetői állás szűnik meg",
+   "lead": "A holland chipgépgyártó ASML januárban 1700 vezetői szintű állás megszüntetését jelentette be, ebből 1300-at a fejlesztési területen. Ott most 441 főt érint az átszervezés, 110-en önkéntes távozást választottak. A cég a belső folyamatok egyszerűsítésével indokolja a lépést, a növekedés miatt pedig új pozíciók is nyílnak.",
+   "hu": "Ha átszervezés érint, érdemes először a cégen belüli nyitott pozíciókat megnézned, mert sokszor ott a leggyorsabb az új lehetőség. Kérdezd meg a HR-t, hová jelentkezhetsz belül, és frissítsd hozzá az önéletrajzodat.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-04-ausztralia-digitalis-zaklatas-munkahelyen",
+   "day": "2026-12-06",
+   "published": "2026-12-04",
+   "source": "The Nightly (eSafety Commissioner-felmérés)",
+   "url": "https://thenightly.com.au/australia/new-esafety-commission-survey-finds-one-in-three-australians-experience-tech-based-abuse-at-work-c-23252749",
+   "region": "Ausztrália",
+   "topic": "Munkahelyi élet",
+   "hu_score": 1,
+   "icon": "message-alert",
+   "title": "Minden harmadik ausztrál dolgozót ért már digitális zaklatás a munkájában",
+   "lead": "Az ausztrál online biztonsági hivatal több mint 2100 embert kérdezett meg. Minden harmadik dolgozót ért már digitális eszközön keresztül bántás a munkájában, leggyakrabban zaklatás. Hatból kevesebb mint egy érintett jelezte, főleg a következményektől tartva.",
+   "hu": "Ha munkahelyi chatben vagy e-mailben bántó üzenetet kapsz, nem kell egyedül megoldanod. Mentsd el az üzeneteket, és beszélj egy megbízható vezetővel vagy a HR-rel.",
+   "related": [
+    "https://www.profession.hu/cikk/kedvesnek-tunik-megis-keresztbe-tesz-5-jel-hogy-nem-oszinte-a-kollegad",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-03-trend-languishing",
+   "day": "2026-12-06",
+   "published": "2026-12-03",
+   "source": "Fast Company (University of Illinois-kutatás)",
+   "url": "https://www.fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
+   "region": "USA",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "battery_low",
+   "term": "Languishing",
+   "term_hu": "lassú ellankadás",
+   "title": "Nem égtél ki, csak semmi sem lelkesít igazán? Ez a lassú ellankadás",
+   "what": "Nem vagy beteg, és ki sem égtél, de napról napra csak vonszolod magad. Teszed a dolgod, de hiányzik belőle a lendület és az öröm.",
+   "data": "Majdnem tíz amerikai dolgozóból hat nehezen érzi magát motiváltnak és bevontnak: 57 százalék, kicsivel kevesebb, mint az előző mérésnél (61 százalék). Ahol a vezető megosztja az információkat és kikéri a csapat véleményét, ott tízből hét ember érzi, hogy önállóan dolgozhat, máshol csak minden negyedik (University of Illinois, 2026 ősz, kb. 4400 teljes munkaidős dolgozó).",
+   "hu": "Ha mostanában már szerdán a péntekre gondolsz, lehet, hogy te is ellankadtál. Beszéld meg a vezetőddel, melyik döntésbe szólhatnál bele többet, és tűzz ki magadnak egy kis új célt a következő hónapra.",
+   "related": [
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat",
+    "https://www.profession.hu/cikk/a-fonokod-gondolatolvasast-var-igy-kezeld-a-kimondatlan-elvarasokat"
+   ]
+  },
   {
    "id": "2026-12-03-nemet-betoltetlen-allasok-egymillio-alatt",
    "day": "2026-12-05",
@@ -11,7 +154,6 @@
    "topic": "Munkaerőpiaci adatok",
    "hu_score": 3,
    "icon": "chart",
-   "featured": true,
    "title": "Egymillió alá esett a betöltetlen állások száma Németországban",
    "lead": "A német munkaerőpiaci kutatóintézet felmérése szerint a harmadik negyedévben 952 100 állás várt gazdára. Ez majdnem 88 ezerrel kevesebb, mint egy évvel korábban. A kutatók szerint a cégek felvételi tervei már nem romlanak tovább, inkább egy helyben állnak.",
    "hu": "Ha Németországban szeretnél elhelyezkedni, most több jelentkezővel versenyezhetsz egy-egy helyért, mint pár éve. Szabd az önéletrajzodat pontosan a hirdetésre, és állíts be állásértesítőt, hogy az elsők között jelentkezz.",
