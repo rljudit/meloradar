@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-06T07:09",
+ "updated": "2026-12-07T07:05",
  "articles": [
+  {
+   "id": "2026-12-07-uk-allaspiac-ujra-lassult-november",
+   "day": "2026-12-07",
+   "published": "2026-12-07",
+   "source": "The Irish News (PA, KPMG–REC Report on Jobs)",
+   "url": "https://www.irishnews.com/news/uk/temporary-hiring-falls-to-14-month-low-and-pay-growth-slows-survey-finds-V6A4KPX57BJTLAQIUNHDC3AZOQ/",
+   "region": "Egyesült Királyság",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "trending-down",
+   "featured": true,
+   "title": "Kevesebb állás, több jelentkező: novemberben tovább lassult a brit munkaerőpiac",
+   "lead": "A brit munkaközvetítők havi felmérése szerint novemberben már a második hónapja csökkent a felvételek száma. Az ideiglenes munkák kiközvetítése 14 hónapja nem esett ilyen gyorsan. Közben nő az álláskeresők száma, a kezdő fizetések pedig május óta a leglassabban emelkednek.",
+   "hu": "Ha Angliába készülsz dolgozni, most több jelentkezővel versenyzel kevesebb állásért, és a bérben is kisebb lehet a mozgástér. Szabd minden hirdetésre külön az angol önéletrajzodat, és állíts be állásértesítőt, hogy az elsők között jelentkezz.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-06-mercedes-37-5-oras-het-gyarak-maradnak",
+   "day": "2026-12-07",
+   "published": "2026-12-06",
+   "source": "Handelsblatt (dpa)",
+   "url": "https://www.handelsblatt.com/politik/deutschland/frieden-auf-zeit-mercedes-werke-gesichert-was-das-fuer-beschaeftigte-bedeutet/100275421.html",
+   "region": "Németország",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "car",
+   "stat": {
+    "value": "37,5 óra",
+    "label": "lesz a heti munkaidő a Mercedes németországi dolgozóinál a mostani 35 helyett, plusz fizetés nélkül"
+   },
+   "title": "A Mercedesnél heti 37,5 órára nő a munkaidő, cserébe minden német gyár megmarad",
+   "lead": "A Mercedes-Benz és a dolgozói képviselet előzetes megállapodást kötött: Németországban 35-ről 37,5 órára nő a heti munkaidő, plusz fizetés nélkül. Cserébe a német gyárak megmaradnak, és a cég több mint 7 milliárd eurót fektet beléjük. A cég a magas bérköltségekkel és a kínai eladások visszaesésével indokolja a lépést.",
+   "hu": "Ha autóiparban dolgozol itthon vagy Németországban, ez a megállapodás jól mutatja, hogy a munkaidő és a bér most egyszerre lehet alku tárgya. Nézd meg a szerződésedben, hány órára szól a munkaidőd és hogyan fizetik a túlórát, hogy tudd, miről szól egy esetleges változás.",
+   "related": [
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+   ]
+  },
+  {
+   "id": "2026-12-04-nemet-dolgozok-kevesebb-munkaora-xing",
+   "day": "2026-12-07",
+   "published": "2026-12-04",
+   "source": "ARIVA.DE (dpa-AFX, Xing-felmérés)",
+   "url": "https://www.ariva.de/news/mehrheit-haelt-mehrarbeit-fuer-noetig-aber-nicht-fuer-sich-12230216",
+   "region": "Németország",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "clock",
+   "stat": {
+    "value": "69 százalék",
+    "label": "a német dolgozóknak szívesen dolgozna kevesebb órát egy 2000 fős szeptemberi felmérés szerint"
+   },
+   "title": "Tízből hét német dolgozó rövidebb munkaidőt szeretne egy friss felmérés szerint",
+   "lead": "Egy 2000 fős német felmérésben a válaszadók 55 százaléka szerint többet kellene dolgozni az országban, egy éve még csak 36 százalék mondta ezt. Saját magukra nézve viszont tízből heten csökkentenék a munkaidejüket. Több mint harmaduk bizonyos feltételekkel vállalna heti többletórát.",
+   "hu": "Ha te is kevesebb órában dolgoznál, nem vagy egyedül, de érdemes előre kiszámolnod, mennyi maradna így a fizetésedből. Írd össze, milyen feltétellel vállalnál több vagy kevesebb órát, és ezzel menj a következő éves beszélgetésre.",
+   "related": [
+    "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
+  {
+   "id": "2026-12-06-holland-szabaduszok-szigorubb-szabalyok",
+   "day": "2026-12-07",
+   "published": "2026-12-06",
+   "source": "NL Times (KVK-kutatás)",
+   "url": "https://nltimes.nl/2026/12/06/clients-become-reluctant-hire-freelancers-stricter-dutch-tax-rules",
+   "region": "Hollandia",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 2,
+   "icon": "file-text",
+   "title": "Hollandiában óvatosabban adnak munkát a szabadúszóknak a szigorúbb ellenőrzés óta",
+   "lead": "A holland kereskedelmi kamara kutatása szerint a szabadúszók több mint harmada érzi, hogy megváltozott, hogyan bánnak velük a megbízók. Ennek oka, hogy az adóhatóság újra szigorúan ellenőrzi a színlelt vállalkozói szerződéseket. Az önfoglalkoztatók száma 2026 első kilenc hónapjában 4,7 százalékkal csökkent.",
+   "hu": "Ha vállalkozóként dolgoznál Hollandiában, számíts rövidebb megbízásokra és több papírmunkára, ugyanakkor a szabályok a te védelmedet is szolgálják. Aláírás előtt nézd meg, hogy a munkád inkább alkalmazotti-e, és ha igen, kérdezz rá a munkaszerződésre.",
+   "related": [
+    "https://www.profession.hu/cikk/megbizasi-szerzodes-szabalyok-adozas-kockazatok",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-06-irodak-felig-telnek-meg-xy-sense",
+   "day": "2026-12-07",
+   "published": "2026-12-06",
+   "source": "Fast Company (XY Sense-adatok)",
+   "url": "https://www.fastcompany.com/91653390/offices-are-finally-half-full-again-workers",
+   "region": "Globális",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "coffee",
+   "stat": {
+    "value": "50 százalék",
+    "label": "volt az irodák kihasználtsága szeptemberben nyolc ország 63 ezer épületében, 2020 óta először"
+   },
+   "title": "Az irodák 2020 óta először félig megteltek, de a dolgozók a csendes sarkokat keresik",
+   "lead": "Nyolc ország 63 ezer irodaházának szenzoradatai szerint szeptemberben az irodák fele volt kihasználva, 2020 óta először. A zárt tárgyalók és a telefonfülkék kelendők, a nyitott közösségi terek kevésbé. A dolgozók 64 százaléka a folyosón telefonál, mert nincs rá alkalmas hely.",
+   "hu": "Ha te is többet jársz be, nem véletlen, hogy nehéz nyugodt helyet találnod egy hívásra vagy egy fókuszált feladatra. Egyeztesd a csapatoddal, melyik napokon vagytok bent, és az irodai napokra a közös munkát, otthonra a csendes feladatokat tedd.",
+   "related": [
+    "https://www.profession.hu/cikk/igy-eld-tul-az-irodai-nyuzsgest-ha-egesz-nyaron-alig-volt-benn-valaki",
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni"
+   ]
+  },
   {
    "id": "2026-12-05-lengyel-csoportos-leepitesek-oktober",
    "day": "2026-12-06",
@@ -11,7 +114,6 @@
    "topic": "Munkaerőpiaci adatok",
    "hu_score": 3,
    "icon": "factory",
-   "featured": true,
    "title": "39 ezer dolgozót érintő leépítést jelentettek be Lengyelországban tíz hónap alatt",
    "lead": "Lengyelországban januártól októberig 316 cég jelentett be csoportos leépítést, összesen 39 100 dolgozót érintve. Ténylegesen 19 600 ember távozott, 5500-zal kevesebb, mint egy éve. A tervezett leépítések több mint fele a gyártást és a kereskedelmet érinti.",
    "hu": "Ha gyárban vagy kereskedelemben dolgozol, érdemes figyelned a szomszéd országok adatait, mert hasonló ágazatok mozgatják az egész térséget. Nézd át most az önéletrajzodat, és tudd, mi jár neked, ha nálatok is átszervezés jönne.",
