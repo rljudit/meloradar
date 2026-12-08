@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-07T07:05",
+ "updated": "2026-12-08T07:05",
  "articles": [
+  {
+   "id": "2026-12-07-nemet-alacsony-beru-allasok-aranya-13-szazalek",
+   "day": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "Handelsblatt (dpa, Destatis-adatok)",
+   "url": "https://handelsblatt.com/finanzen/einkommen-anteil-der-niedriglohnjobs-gesunken/100275567.html",
+   "region": "Németország",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "featured": true,
+   "title": "Németországban már csak minden nyolcadik állás alacsony bérű, egy éve még minden hatodik",
+   "lead": "A német statisztikai hivatal szerint idén áprilisban kb. 5,1 millió állás volt alacsony bérű, ez az összes munkahely 13 százaléka. Egy éve még 16 százalék volt ez az arány. A javulás fő oka, hogy a minimálbér óránként 12,82-ről 13,90 euróra nőtt.",
+   "hu": "Ha Németországban dolgozol vagy oda készülsz, jó hír, hogy a legalsó bérek gyorsan nőttek, bár a vendéglátásban még majdnem minden második állás alacsony bérű. Számold ki a bérpapírodból az órabéredet, és ha 14,86 euró alatt van, ezzel az adattal menj a következő bértárgyalásra.",
+   "related": [
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+    "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel"
+   ]
+  },
+  {
+   "id": "2026-12-07-audi-tovabbi-allasok-nemetorszag",
+   "day": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "ZDFheute",
+   "url": "https://zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
+   "region": "Németország",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "car",
+   "title": "Az Audinál további 12 500 német állás szűnhet meg az átszervezés során",
+   "lead": "Német lapértesülések szerint az Audi a már elfogadott 7500 mellett további 12 500 állás megszüntetéséről tárgyal Németországban. A javaslatcsomag a munkaidőt, a béreket és a juttatásokat is érinti. A cég szerint a megváltozott piaci helyzethez kell igazítania a költségeit és a felépítését.",
+   "hu": "Ha a német autóiparban vagy egy beszállítónál dolgozol, érdemes számolnod azzal, hogy a következő években a munkaidő és a juttatások is szóba kerülhetnek. Frissítsd most az önéletrajzod, és nézd meg a szerződésedben, mi jár neked egy esetleges átszervezésnél.",
+   "related": [
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban",
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-07-betanitas-munka-kozben-allashirdetesek-indeed",
+   "day": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "HR Dive (Indeed Hiring Lab és Világgazdasági Fórum)",
+   "url": "https://www.hrdive.com/news/on-the-job-training-open-role-postings-indeed/876581/",
+   "region": "USA",
+   "topic": "Karrier és tanulás",
+   "hu_score": 2,
+   "icon": "graduation",
+   "stat": {
+    "value": "kb. 8 százalék",
+    "label": "az amerikai álláshirdetéseknek ígér már betanítást munka közben, 2018-ban még csak 3,2 százalék"
+   },
+   "title": "Egyre több hirdetés ígér betanítást: nem kell mindent tudnod az első napon",
+   "lead": "Az Indeed kutatói és a Világgazdasági Fórum szerint 2018 óta több mint kétszeresére nőtt a betanítást ígérő amerikai hirdetések aránya. A biztonsági, házi ápolási, sofőr- és karbantartói állásoknál ez a leggyakoribb. Az informatikában viszont alig 1 százalék.",
+   "hu": "Ha egy hirdetés elvárásai közül nem mindegyiknek felelsz meg, de betanítást ígér, attól még bátran jelentkezhetsz. Az önéletrajzodban emeld ki, mit tanultál meg gyorsan korábban, az interjún pedig kérdezz rá, hogyan zajlik a betanulás.",
+   "related": [
+    "https://www.profession.hu/cikk/ehhez-keves-vagyok-biztos-igy-olvasd-az-allashirdetesek-elvarasait",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-07-kezdo-allasok-fogynak-tapasztalt-poziciok-nonek",
+   "day": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/07/gen-z-entry-level-jobs-senior-postings-new-cars-65-older-starter-homes-bofa-aging-america/",
+   "region": "USA",
+   "topic": "Állások és toborzás",
+   "hu_score": 2,
+   "icon": "users",
+   "stat": {
+    "value": "+18 százalék",
+    "label": "nőtt egy év alatt a tapasztalt szakembereket kereső hirdetések száma az USA-ban, a kezdő állásoké csökkent"
+   },
+   "title": "Tapasztaltakat keresnek, kezdőket kevésbé: szűkül a pályakezdők útja az USA-ban",
+   "lead": "Az USA-ban egy év alatt 18 százalékkal nőtt a tapasztalt munkavállalóknak szóló hirdetések száma, a kezdő állásoké viszont csökkent. Egy elemzés szerint az MI-nek leginkább kitett szakmákban a kezdő állások hétszer gyakrabban kérnek tapasztaltabb kollégáktól várt tudást.",
+   "hu": "Ha pályakezdő vagy, számíts rá, hogy a kezdő állásokban is egyre többet várnak, ezért a gyakorlatot már most érdemes gyűjtened. Írd be az önéletrajzodba a szakmai gyakorlatot, önkéntes munkát és saját projektet is, konkrét eredményekkel.",
+   "related": [
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+    "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+   ]
+  },
+  {
+   "id": "2026-12-07-mi-tobb-munka-stressz-technologiai-dolgozok",
+   "day": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "The Register (TechEquity-felmérés)",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "stat": {
+    "value": "81 százalék",
+    "label": "a megkérdezett amerikai állástalan informatikusoknak találkozott MI-alapú önéletrajz-szűréssel vagy automatikus elutasítással"
+   },
+   "title": "Tízből nyolc megkérdezett informatikus szerint az MI-vel több lett a stressz",
+   "lead": "Egy amerikai nonprofit szervezet 373 informatikai dolgozót kérdezett meg. A dolgozók 78 százaléka szerint az MI növelte a munkahelyi stresszt, 59 százalékuk szerint a munka mennyiségét is. Az állást keresők többsége MI-alapú önéletrajz-szűréssel is találkozott.",
+   "hu": "Ha nálatok is gyorsabb határidőket hozott az MI, beszéld meg a vezetőddel, mely feladatok kerülhetnek hátrébb. Ha pedig állást keresel, írd az önéletrajzodba a hirdetésben szereplő kulcsszavakat, mert egyre többször gép olvassa először.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod"
+   ]
+  },
   {
    "id": "2026-12-07-uk-allaspiac-ujra-lassult-november",
    "day": "2026-12-07",
@@ -11,7 +114,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "trending-down",
-   "featured": true,
    "title": "Kevesebb állás, több jelentkező: novemberben tovább lassult a brit munkaerőpiac",
    "lead": "A brit munkaközvetítők havi felmérése szerint novemberben már a második hónapja csökkent a felvételek száma. Az ideiglenes munkák kiközvetítése 14 hónapja nem esett ilyen gyorsan. Közben nő az álláskeresők száma, a kezdő fizetések pedig május óta a leglassabban emelkednek.",
    "hu": "Ha Angliába készülsz dolgozni, most több jelentkezővel versenyzel kevesebb állásért, és a bérben is kisebb lehet a mozgástér. Szabd minden hirdetésre külön az angol önéletrajzodat, és állíts be állásértesítőt, hogy az elsők között jelentkezz.",
