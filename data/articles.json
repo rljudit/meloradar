@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-09T07:07",
+ "updated": "2026-12-10T07:11",
  "articles": [
+  {
+   "id": "2026-12-09-nemet-palyakezdo-allashirdetesek-22-szazalek",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "Indeed Hiring Lab Deutschland",
+   "url": "https://hiringlab.indeed.com/de/blog/2026/12/09/indeed-arbeitsmarkt-trends-report-2027/",
+   "region": "Németország",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "trending-down",
+   "featured": true,
+   "title": "Negyedével kevesebb pályakezdő állást hirdetnek Németországban, az építőipar viszont bővül",
+   "lead": "Egy állásportál német elemzése szerint januártól november közepéig 9,3 százalékkal kevesebb álláshirdetés jelent meg. A pályakezdő hirdetések száma egy év alatt majdnem negyedével, 22,7 százalékkal esett. Az építőiparban és a gépiparban több a hirdetés, a vendéglátásban, a kereskedelemben és az ügyfélszolgálaton kevesebb.",
+   "hu": "Ha pályakezdőként vagy a vendéglátásban, kereskedelemben helyezkednél el kint, most erősebb verseny várhat rád. Ha van műszaki vagy építőipari tapasztalatod, tedd az önéletrajzod elejére, mert ezeken a területeken nő a kereslet.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba"
+   ]
+  },
+  {
+   "id": "2026-12-08-citi-lengyel-szolgaltatokozpont-600-allas",
+   "day": "2026-12-10",
+   "published": "2026-12-08",
+   "source": "Poland Insight",
+   "url": "https://polandinsight.com/citigroup-job-cuts-poland-warsaw-olsztyn-34967/",
+   "region": "Közép-Kelet-Európa",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "credit-card",
+   "title": "Legfeljebb 600 állás szűnhet meg a Citi lengyel szolgáltatóközpontjaiban",
+   "lead": "A Citi varsói és olsztyni szolgáltatóközpontjában legfeljebb 600 munkahely szűnhet meg, itt több mint 7000-en dolgoznak. Az érintettek január 11-ig kapnak tájékoztatást, a cég támogatási csomagot ígért. A bank a szervezeti felépítés egyszerűsítésével indokolja a lépést.",
+   "hu": "Ha szolgáltatóközpontban dolgozol, érdemes figyelned, hogyan alakul a régió nemzetközi központjainak létszáma. Nézd át, milyen nyelvi és szakmai tudásodat használhatnád egy másik csapatban is, és ehhez igazítsd az önéletrajzod.",
+   "related": [
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-09-holland-uwv-mi-ugyfelszolgalat-marketing",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "DutchNews.nl",
+   "url": "https://www.dutchnews.nl/2026/12/ai-slashing-marketing-and-call-centre-jobs-says-uwv/",
+   "region": "Hollandia",
+   "topic": "MI és a munkád",
+   "hu_score": 3,
+   "icon": "bot",
+   "title": "Hollandiában az MI miatt már fogy a munka az ügyfélszolgálaton és a marketingben",
+   "lead": "A holland munkaügyi és segélyhivatal első ilyen elemzése szerint néhány szakmában már látszik az MI hatása. Az ügyfélszolgálaton, a pénzügyi elemzőknél, a marketingben és a kreatív munkáknál több a segélyigénylő és kevesebb az állás. Az adatrögzítőknél, bérszámfejtőknél és jogászoknál egyelőre nincs ilyen hatás.",
+   "hu": "Ha ügyfélszolgálaton, marketingben vagy fordítóként dolgozol, a te munkád itthon is az elsők között változhat. Gondold végig, melyik feladatot csinálod jobban egy gépnél, például a nehéz ügyfélhelyzeteket, és ezt emeld ki az önéletrajzodban.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-09-ekb-mi-munkahely-felmeres",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "Európai Központi Bank",
+   "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html",
+   "region": "Európa",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "chart",
+   "title": "Az MI-t használó európai dolgozók fele szerint több munkát végez el vele",
+   "lead": "Az Európai Központi Bank felmérése szerint az euróövezetben az MI-t munkára használók 56 százaléka több munkát végez el vele. Aki nem érez hasznot, főleg azt mondja, hogy sok idő megy el az MI hibáinak javítására. Nagyjából minden harmadik dolgozó arra számít, hogy az MI miatt csökkenhetnek a bérek az ágazatában.",
+   "hu": "Ha már használsz MI-t a munkádban, nem vagy egyedül azzal, hogy néha több időt visz el az ellenőrzése, mint amennyit spórol. Jegyezd fel, melyik feladatnál gyorsít tényleg, és ezt a konkrét példát mondd el az interjún vagy az éves értékelésen.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/meselj-magadrol-a-legkonnyebb-kerdes-amire-a-legnehezebb-felkeszulni"
+   ]
+  },
+  {
+   "id": "2026-12-09-uk-beremelesek-3-szazalek-idr",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "Reuters",
+   "url": "https://krro.com/2026/12/09/uk-pay-awards-cool-but-are-expected-to-pick-up-in-2027-idr-says/",
+   "region": "Egyesült Királyság",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "3 százalék",
+    "label": "volt a tipikus béremelés a brit bérmegállapodásokban augusztus és október között, közel egy éve a legkevesebb"
+   },
+   "title": "3 százalékra lassultak a brit béremelések, jövőre 3,3 százalékkal számolnak a cégek",
+   "lead": "Egy brit bérkutató cég szerint az augusztus és október között kötött bérmegállapodásokban a tipikus emelés 3 százalék volt, közel egy éve a legkevesebb. 2027-re a cégek átlagosan 3,3 százalékos emelést terveznek. Áprilistól a 21 év felettiek minimálbére 13,21 font lesz óránként.",
+   "hu": "Ha Angliában dolgozol vagy oda készülsz, a cégek jövőre nagyjából 3 százalék körüli emelést terveznek. Az éves értékelés előtt nézz utána, mennyit fizetnek most a te munkakörödben, és ezzel az adattal kérj emelést.",
+   "related": [
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+   ]
+  },
+  {
+   "id": "2026-12-08-palyakezdo-fejlesztoi-allasok-fogynak",
+   "day": "2026-12-10",
+   "published": "2026-12-08",
+   "source": "Fortune (Burning Glass Institute)",
+   "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/",
+   "region": "USA",
+   "topic": "Karrier és tanulás",
+   "hu_score": 2,
+   "icon": "laptop",
+   "stat": {
+    "value": "14,1 százalék",
+    "label": "az amerikai szoftverfejlesztői hirdetéseknek kér legfeljebb két év tapasztalatot, 2022 elején még 19,3 százalék"
+   },
+   "title": "Majdnem 30 százalékkal kevesebb a kezdő fejlesztői állás, a cégek mást keresnek",
+   "lead": "Egy amerikai kutatóintézet elemzése szerint a ChatGPT megjelenése óta majdnem 30 százalékkal kevesebb kezdő szoftverfejlesztői hirdetés jelenik meg. Legfeljebb két év tapasztalatot már csak a hirdetések 14 százaléka kér. A kezdő hirdetésekben egyre többször szerepel a problémamegoldás és a kommunikáció, a konkrét eszközök neve ritkábban.",
+   "hu": "Ha informatikusnak tanulsz vagy most kezdenél, a kódolás mellett a csapatmunkát és a problémamegoldást is meg kell tudnod mutatni. Írj az önéletrajzodba egy konkrét projektet, amelyben másokkal együtt oldottál meg egy valódi problémát.",
+   "related": [
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-09-uk-karacsonyi-munkak-garantalt-orak",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/christmas-jobs-at-risk-from-guaranteed-hours-proposals/",
+   "region": "Egyesült Királyság",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "clock",
+   "title": "Több mint 100 ezer karácsonyi munka Angliában: így érinthetik a garantált órák szabályai",
+   "lead": "A brit kereskedők több mint 100 ezer, főleg részmunkaidős karácsonyi munkatársat vesznek fel. Szakmai szövetségük attól tart, hogy a csúcsidőszak plusz óráit a tervezett szabályok miatt később garantálni kellene. A szakszervezeti szövetség szerint a 12 hétnél rövidebb munkákat ez nem érinti, a szabályok kezdete pedig még nyitott.",
+   "hu": "Ha Angliában vállalnál szezonmunkát, az új szabályok célja, hogy ritkábban változzon rövid határidővel a beosztásod. Aláírás előtt kérdezz rá, hány órát garantálnak hetente, és mennyi idővel előre kapod meg a műszakjaidat.",
+   "related": [
+    "https://www.profession.hu/cikk/egyszerusitett-foglalkoztatas-2026-minden-fontos-szabaly-egy-helyen",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-09-trend-cognitive-surrender",
+   "day": "2026-12-10",
+   "published": "2026-12-09",
+   "source": "HR Dive (Glassdoor)",
+   "url": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/",
+   "region": "Globális",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "bot",
+   "term": "Cognitive surrender",
+   "term_hu": "a gondolkodás átadása a gépnek",
+   "title": "Már az MI-re bízod a gondolkodást is? Ez a kognitív megadás",
+   "what": "Egyre több döntést és szöveget az MI-re bízol, és közben a saját mérlegelésed háttérbe szorul. Egy nagy munkahelyértékelő oldal ezért a „megadás” (surrender) szót tette meg 2026 szavának.",
+   "data": "A munkahelyértékelésekben 2024 óta negyvenszeresénél is többre nőtt a gyenge, gépiesen gyártott munkát jelentő „slop” szó említése, a túlzott támaszkodásé pedig 361 százalékkal (Glassdoor, értékelések szövegelemzése 2024–2026, a minta méretét nem közölték).",
+   "hu": "Ha észreveszed, hogy egy e-mailt vagy döntést már gondolkodás nélkül az MI-re bízol, az jelzés lehet. Egy hétig minden fontos feladatnál írd le előbb a saját ötleted, és csak utána kérdezd az MI-t.",
+   "related": [
+    "https://www.profession.hu/cikk/a-tiktok-agy-jelensegrol-miert-tunik-egy-orokkevalosagnak-8-ora-munka",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
   {
    "id": "2026-12-08-nemet-cegek-tobb-felvetelt-terveznek-2027-elejere",
    "day": "2026-12-09",
@@ -11,7 +168,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "trending-up",
-   "featured": true,
    "title": "Tízből négy német cég bővítene 2027 elején, főleg az informatikában és a pénzügyben",
    "lead": "Egy nemzetközi munkaerő-közvetítő 1027 német céget kérdezett meg: 39 százalékuk új embereket venne fel 2027 első negyedévében. Ősszel még csak 33 százalék tervezett bővítést. Az informatika, a pénzügy és a logisztika a legerősebb, a gyártás viszont visszafogott.",
    "hu": "Ha Németországban keresnél munkát, most az informatikában, a pénzügyben és a logisztikában lehet a legtöbb esélyed, a gyártásban kevesebb. Szabd ezekre a területekre a német önéletrajzodat, és állíts be állásértesítőt Frankfurtra és Kelet-Németországra is.",
