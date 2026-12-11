@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-10T07:11",
+ "updated": "2026-12-11T07:04",
  "articles": [
+  {
+   "id": "2026-12-09-eu-quality-jobs-act-algoritmus-felmondas",
+   "day": "2026-12-11",
+   "published": "2026-12-09",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+   "region": "Európa",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "scale",
+   "featured": true,
+   "title": "Felmondásról ember döntsön, ne algoritmus: új uniós munkahelyi szabály jöhet",
+   "lead": "Az Európai Bizottság december 15-én mutatja be a minőségi munkahelyekről szóló új irányelvét. A kiszivárgott tervezet szerint a munkaviszony megszüntetéséről csak ember dönthetne, algoritmus nem. Korlátoznák a dolgozókat figyelő programokat, és uniós szinten is jönne a munkaidőn túli elérhetetlenség joga, ami most 13 tagállamban létezik.",
+   "hu": "Ha a munkahelyeden program méri a teljesítményed vagy figyeli a munkaidőd, az irányelv később itthon is több jogot adhat neked. Kérdezd meg a HR-t, milyen adatokat gyűjt rólad a rendszer, és ki nézi át az eredményét.",
+   "related": [
+    "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+    "https://www.profession.hu/cikk/nyaralsz-de-a-fonokod-keres-igy-mondj-nemet-buntudat-nelkul"
+   ]
+  },
+  {
+   "id": "2026-12-09-osztrak-kereskedelmi-bertargyalas-2027",
+   "day": "2026-12-11",
+   "published": "2026-12-09",
+   "source": "Salzburger Nachrichten",
+   "url": "https://www.sn.at/wirtschaft/oesterreich/handels-kv-am-15-dezember-geht-das-feilschen-weiter-art-688330",
+   "region": "Ausztria",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "420 000",
+    "label": "alkalmazott és 19 ezer tanuló bére múlik az osztrák kereskedelmi bértárgyaláson"
+   },
+   "title": "420 ezer osztrák bolti dolgozó bére a tét: december 15-én folytatódik a bértárgyalás",
+   "lead": "Az osztrák kereskedelemben még nincs megállapodás a 2027-es béremelésről. A szakszervezet 3,5 százalékot kér, a munkáltatók 2,5 százalékot és egyszeri 250 eurót ajánlanak. A felek december 15-én tárgyalnak tovább.",
+   "hu": "Ha Ausztriában dolgozol boltban, a kollektív szerződés szabja meg a legkisebb béredet, így ez a megállapodás közvetlenül téged érint. Ha megszületik, nézd meg a bérpapírodon, hogy megkaptad-e az emelt alapbért.",
+   "related": [
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-10-uk-szulok-korabban-vissza-munkaba-unicef",
+   "day": "2026-12-11",
+   "published": "2026-12-10",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/most-new-parents-return-to-work-early-due-to-financial-strain/",
+   "region": "Egyesült Királyság",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "users",
+   "title": "A brit kisgyerekes szülők többsége hamarabb ment vissza dolgozni, mint szerette volna",
+   "lead": "Az UNICEF brit szervezete 1020 kisgyerekes szülőt kérdezett meg. A többség azt mondta, hogy főleg anyagi okból tért vissza korábban a munkába, mint ahogy késznek érezte magát. Minden negyedik szülőnek kölcsönt kellett felvennie a szabadság költségei miatt.",
+   "hu": "Ha gyereket vársz vagy épp otthon vagy vele, a visszatérés időpontja itthon is gyakran pénzkérdés. Nézd át, milyen szabadságok és juttatások járnak neked, és időben egyeztesd a munkáltatóddal a visszatérés feltételeit, például a rugalmas munkaidőt.",
+   "related": [
+    "https://www.profession.hu/cikk/vissza-a-munkaba-kisgyermekeskent-igy-csinald-tudatosan",
+    "https://www.profession.hu/cikk/szabadsag-szulokent-2026-ban-teljes-utmutato"
+   ]
+  },
+  {
+   "id": "2026-12-10-mi-kezdo-allasok-implan-159-ezer",
+   "day": "2026-12-11",
+   "published": "2026-12-10",
+   "source": "Quartz (Implan)",
+   "url": "https://qz.com/ai-entry-level-job-losses-us-economy-implan-121026",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "trending-down",
+   "stat": {
+    "value": "159 000",
+    "label": "kezdő állással kevesebb jut a 22–24 éves amerikaiaknak az MI-nek kitett ágazatokban, egy modellbecslés szerint"
+   },
+   "title": "159 ezer kezdő állás hiányzik az USA-ban egy becslés szerint az MI miatt",
+   "lead": "Egy amerikai gazdasági elemző cég modellje szerint az MI-nek leginkább kitett ágazatokban 159 ezerrel kevesebb állás jut a 22–24 éveseknek. A továbbgyűrűző hatásokkal további majdnem 80 ezer munkahely tűnhet el. Ez évente nagyjából 11 milliárd dollárjába kerülhet az amerikai gazdaságnak.",
+   "hu": "Ha most kezdenéd a pályádat irodai munkában, a kezdő állásokért itthon is nagyobb lehet a verseny. Írd az önéletrajzodba, melyik MI-eszközt használtad már konkrét feladatra, és mit értél el vele.",
+   "related": [
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk"
+   ]
+  },
+  {
+   "id": "2026-12-10-uk-diplomasok-csaladi-hater-berkulonbseg",
+   "day": "2026-12-11",
+   "published": "2026-12-10",
+   "source": "Fortune (Resolution Foundation)",
+   "url": "https://fortune.com/2026/12/10/price-of-working-class-10400-less-than-privately-educated-peers-even-with-the-exact-same-degree/",
+   "region": "Egyesült Királyság",
+   "topic": "Karrier és tanulás",
+   "hu_score": 2,
+   "icon": "graduation",
+   "title": "Ugyanaz a diploma, évi 8000 font különbség: a családi háttér is számít a brit béreknél",
+   "lead": "Egy brit kutatóintézet szerint a leghátrányosabb hátterű diplomások tíz év után évi nagyjából 8000 fonttal keresnek kevesebbet magániskolás társaiknál. Ez ugyanazzal a szakkal, jeggyel és egyetemmel is így van. A kutató szerint a különbség főleg a kapcsolatokból és a munkahelyi íratlan szabályok ismeretéből fakad.",
+   "hu": "Ha nem olyan családból jössz, ahol mindenki irodában dolgozik, a kimondatlan elvárások kiismerése neked is plusz munkát jelenthet. Kérj meg egy tapasztaltabb kollégát, hogy mondja el, mi számít nálatok igazán az előrelépésnél.",
+   "related": [
+    "https://www.profession.hu/cikk/a-fonokod-gondolatolvasast-var-igy-kezeld-a-kimondatlan-elvarasokat",
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+   ]
+  },
   {
    "id": "2026-12-09-nemet-palyakezdo-allashirdetesek-22-szazalek",
    "day": "2026-12-10",
@@ -11,7 +110,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "trending-down",
-   "featured": true,
    "title": "Negyedével kevesebb pályakezdő állást hirdetnek Németországban, az építőipar viszont bővül",
    "lead": "Egy állásportál német elemzése szerint januártól november közepéig 9,3 százalékkal kevesebb álláshirdetés jelent meg. A pályakezdő hirdetések száma egy év alatt majdnem negyedével, 22,7 százalékkal esett. Az építőiparban és a gépiparban több a hirdetés, a vendéglátásban, a kereskedelemben és az ügyfélszolgálaton kevesebb.",
    "hu": "Ha pályakezdőként vagy a vendéglátásban, kereskedelemben helyezkednél el kint, most erősebb verseny várhat rád. Ha van műszaki vagy építőipari tapasztalatod, tedd az önéletrajzod elejére, mert ezeken a területeken nő a kereslet.",
