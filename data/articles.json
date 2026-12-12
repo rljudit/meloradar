@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-11T07:04",
+ "updated": "2026-12-12T07:03",
  "articles": [
+  {
+   "id": "2026-12-11-nemet-minijob-hatar-633-euro",
+   "day": "2026-12-12",
+   "published": "2026-12-11",
+   "source": "Personalwirtschaft",
+   "url": "https://www.personalwirtschaft.de/news/arbeitsrecht/minijobaenderungen-2027-abschaffung-vom-tisch-arbeitgeberkosten-steigen-dennoch-208492",
+   "region": "Németország",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "coins",
+   "featured": true,
+   "title": "633 euró lesz a német minijob havi határa januártól, mert nő a minimálbér",
+   "lead": "Németországban január 1-jétől 633 euró lesz a havi keresethatár a minijobokban, a mostani 603 helyett. Az emelés oka, hogy a minimálbér óránként 14,60 euróra nő. Így havonta továbbra is nagyjából 43 órát dolgozhatsz ilyen állásban.",
+   "hu": "Ha kint mellékállásban vagy idénymunkában dolgozol, ugyanannyi munkáért januártól több pénz járhat neked. Januárban nézd meg a szerződésedben, hány órára szól, és hogy az órabéred eléri-e az új minimumot.",
+   "related": [
+    "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+    "https://www.profession.hu/cikk/egyszerusitett-foglalkoztatas-2026-minden-fontos-szabaly-egy-helyen"
+   ]
+  },
+  {
+   "id": "2026-12-11-brit-munkavallaloi-vizum-szabalyok-2027",
+   "day": "2026-12-12",
+   "published": "2026-12-11",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/new-immigration-rules-from-1-january-what-does-hr-need-to-know-and-do/",
+   "region": "Egyesült Királyság",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "plane",
+   "stat": {
+    "value": "28",
+    "label": "szakma marad januártól a brit hiányszakmák ideiglenes listáján, a mostani 52 helyett"
+   },
+   "title": "Változnak a brit vízumszabályok: 10 év után lehet letelepedni, 28 hiányszakma marad",
+   "lead": "Az Egyesült Királyságban január 1-jétől 52 helyett 28 szakma marad a hiányszakmák ideiglenes listáján. Január 27-től a letelepedéshez általában 5 helyett 10 év kint töltött idő kell. Aki legalább évi 50 271 fontot keres, továbbra is jelentkezhet 5 év után.",
+   "hu": "Ha Angliában dolgoznál, vagy már kint vagy munkavállalói vízummal, ezek a dátumok a terveidet is befolyásolhatják. Nézd meg, rajta van-e a szakmád az új listán, és nálad mikor telik le az öt év.",
+   "related": [
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-11-brit-leepitesek-proba-ido-januari-szabaly",
+   "day": "2026-12-12",
+   "published": "2026-12-11",
+   "source": "Insurance Journal (Bloomberg)",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/11/895511.htm",
+   "region": "Egyesült Királyság",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 2,
+   "icon": "scale",
+   "title": "Előbbre hozott leépítések, szigorúbb próbaidő: így készülnek a brit cégek januárra",
+   "lead": "Nagy-Britanniában január 1-jétől már hat hónap munka után védett leszel a jogtalan elbocsátás ellen, nem csak két év után. November első három hetében majdnem 24 ezer dolgozót jelentettek be leépítésre, majdnem 3000-rel többet, mint egy éve. Minden ötödik vezető már korábban értékeli az új belépőket.",
+   "hu": "Ha kint dolgozol vagy most kezdesz új munkahelyen, az első hónapokban jobban figyelhetnek a teljesítményedre. Kérj visszajelzést már az első hetekben, és kérdezd meg, pontosan mi alapján értékelnek a próbaidő végén.",
+   "related": [
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-11-eurostat-foglalkoztatas-harmadik-negyedev",
+   "day": "2026-12-12",
+   "published": "2026-12-11",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-2",
+   "region": "Európa",
+   "topic": "Munkaerőpiaci adatok",
+   "hu_score": 3,
+   "icon": "chart",
+   "stat": {
+    "value": "3,1 millió",
+    "label": "munka nélkül lévő uniós lakos talált állást 2026 második és harmadik negyedéve között"
+   },
+   "title": "3,1 millió munkanélküli talált állást egy negyedév alatt az unióban",
+   "lead": "Az uniós statisztikai hivatal szerint a 20–64 évesek 76,4 százaléka dolgozott a harmadik negyedévben, ugyanannyi, mint tavasszal. A munka nélkül lévők majdnem negyede talált állást három hónap alatt. Több mint a felük viszont a negyedév végén is munkát keresett.",
+   "hu": "Ha most keresel munkát, és már hónapok óta próbálkozol, Európában a többség hasonló cipőben jár. Tervezz hosszabb távra, és állíts be állásértesítőt, hogy a friss hirdetésekre gyorsan jelentkezhess.",
+   "related": [
+    "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra",
+    "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+   ]
+  },
+  {
+   "id": "2026-12-10-hibob-otnapos-irodai-jelenlet-felmeres",
+   "day": "2026-12-12",
+   "published": "2026-12-10",
+   "source": "Wisevoter (HiBob-felmérés)",
+   "url": "https://wisevoter.com/world/2026/12/11/hibob-survey-five-day-office-mandates",
+   "region": "Globális",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "coffee",
+   "title": "Minden harmadik dolgozó új munkahelyet keresne, ha minden nap be kellene járnia",
+   "lead": "Egy HR-szoftvercég 1876 irodai dolgozót kérdezett meg. Ha heti öt nap irodai jelenlét lenne kötelező, minden harmadikuk rugalmasabb munkahelyet keresne. A megkérdezett HR-vezetők majdnem fele szerint az irodai jelenlét még mindig sokat számít az előléptetésnél.",
+   "hu": "Ha hibrid munkarendben dolgozol, az előrelépésednél az is számíthat, mennyire látják a munkádat. Kérdezd meg a vezetődet, mi alapján döntenek nálatok az előléptetésről, és rendszeresen mutasd meg az eredményeidet.",
+   "related": [
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni",
+    "https://www.profession.hu/cikk/home-office-allast-keresel-minden-tizedik-allashirdetes-kinalja-ezt-a-lehetoseget"
+   ]
+  },
+  {
+   "id": "2026-12-10-nevtelen-munkahelyi-kerdoiv-bizalom",
+   "day": "2026-12-12",
+   "published": "2026-12-10",
+   "source": "HR Dive (SurveyMonkey-felmérés)",
+   "url": "https://www.hrdive.com/news/employees-dont-trust-the-anonymity-of-workplace-surveys/876995/",
+   "region": "USA",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "file-text",
+   "title": "Tízből csak három dolgozó hiszi el, hogy tényleg névtelen a munkahelyi kérdőív",
+   "lead": "Egy kérdőívkészítő cég amerikai felmérése szerint a dolgozók 29 százaléka bízik teljesen abban, hogy a névtelen kérdőív valóban az. Több mint a felük ezért visszafogja vagy finomítja a válaszait. Majdnem háromnegyedük viszont feladna a névtelenségből, ha a véleményéből valódi változás lenne.",
+   "hu": "Ha év végén te is kitöltesz egy elégedettségi kérdőívet, az őszinte, de építő válasz többet segíthet, mint a semleges. Ha bizonytalan vagy, kérdezd meg a HR-t, ki látja a válaszokat, és mi lesz az eredményekkel.",
+   "related": [
+    "https://www.profession.hu/cikk/felsz-megszolalni-a-meetingeken-igy-gyozd-le-a-lampalazad",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
+  {
+   "id": "2026-12-11-holland-nok-foglalkoztatas-reszmunkaido",
+   "day": "2026-12-12",
+   "published": "2026-12-11",
+   "source": "DutchNews.nl (CBS-adatok)",
+   "url": "https://www.dutchnews.nl/2026/12/work-gap-between-men-and-women-in-nl-at-record-low-cbs/",
+   "region": "Hollandia",
+   "topic": "Munka külföldön",
+   "hu_score": 2,
+   "icon": "clock",
+   "title": "Hollandiában tízből hét nő dolgozik, de csak minden harmadik teljes munkaidőben",
+   "lead": "A holland statisztikai hivatal szerint 2025-ben a 15–75 éves nők majdnem 70 százaléka dolgozott, 1987-ben még csak 40 százalékuk. A férfiaknál ez az arány 77,2 százalék. A nők közül viszont csak 30,7 százalék dolgozik legalább heti 35 órát.",
+   "hu": "Ha Hollandiába készülsz, jó tudni, hogy ott a részmunkaidő teljesen megszokott, a férfiaknál is egyre gyakoribb. Az állásajánlatnál mindig nézd meg, heti hány órára szól, és ehhez számold ki a várható havi béred.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/vissza-a-munkaba-kisgyermekeskent-igy-csinald-tudatosan"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-07-trend-fake-busy-december",
+   "day": "2026-12-12",
+   "published": "2026-12-07",
+   "source": "Resume.io",
+   "url": "https://resume.io/blog/fake-busy-december",
+   "region": "USA",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "mask",
+   "term": "Fake busy",
+   "term_hu": "decemberi látszatpörgés",
+   "title": "Decemberben alig van dolgod, mégis pörgést mutatsz? Ez a látszatpörgés",
+   "what": "Az év végén sokszor kevesebb a feladat, mégis elfoglaltnak tűnsz: nyitva hagyod a fájlokat, és elhúzod a kisebb munkákat. Ez a decemberi látszatpörgés.",
+   "data": "Egy amerikai felmérésben a válaszadók majdnem fele, 49,3 százaléka már tettetett elfoglaltságot decemberben, a Z generációnál tízből hét. Akik csinálják, átlagosan napi 1,6 órát töltenek vele (Resume.io, 1000 fő, 2026. október).",
+   "hu": "Ha neked is ismerős ez a decemberi üresjárat, használd inkább a saját fejlődésedre. Írd össze, mit értél el idén, és beszéld meg a vezetőddel, mire fókuszáljatok januártól.",
+   "related": [
+    "https://www.profession.hu/cikk/mit-ertel-el-2026-ban-10-kerdes-ami-segit-mas-szemmel-latni-az-evedet",
+    "https://www.profession.hu/cikk/a-tiktok-agy-jelensegrol-miert-tunik-egy-orokkevalosagnak-8-ora-munka"
+   ]
+  },
   {
    "id": "2026-12-09-eu-quality-jobs-act-algoritmus-felmondas",
    "day": "2026-12-11",
@@ -11,7 +168,6 @@
    "topic": "Jogaid és szabályok",
    "hu_score": 3,
    "icon": "scale",
-   "featured": true,
    "title": "Felmondásról ember döntsön, ne algoritmus: új uniós munkahelyi szabály jöhet",
    "lead": "Az Európai Bizottság december 15-én mutatja be a minőségi munkahelyekről szóló új irányelvét. A kiszivárgott tervezet szerint a munkaviszony megszüntetéséről csak ember dönthetne, algoritmus nem. Korlátoznák a dolgozókat figyelő programokat, és uniós szinten is jönne a munkaidőn túli elérhetetlenség joga, ami most 13 tagállamban létezik.",
    "hu": "Ha a munkahelyeden program méri a teljesítményed vagy figyeli a munkaidőd, az irányelv később itthon is több jogot adhat neked. Kérdezd meg a HR-t, milyen adatokat gyűjt rólad a rendszer, és ki nézi át az eredményét.",
