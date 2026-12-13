@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-12T07:03",
+ "updated": "2026-12-13T07:10",
  "articles": [
+  {
+   "id": "2026-12-11-nemet-uj-munkahely-kiprobalasa-hat-het",
+   "day": "2026-12-13",
+   "published": "2026-12-11",
+   "source": "Tageskarte",
+   "url": "https://www.tageskarte.io/politik/detail/bundestag-ermoeglicht-bis-zu-sechs-wochen-probearbeit-ohne-kuendigung.html",
+   "region": "Németország",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "briefcase",
+   "featured": true,
+   "title": "Felmondás nélkül, hat hétig próbálhatsz ki új munkahelyet Németországban 2027 márciusától",
+   "lead": "A német parlament megszavazta: 2027. március 1-jétől legfeljebb hat hétig kipróbálhatsz egy másik munkahelyet felmondás nélkül. Ezalatt a mostani munkáltatód fizeti tovább a béredet. A próbát ő kéri a német munkaügyi hivatalnál, és neked meg az új cégnek is bele kell egyeznie.",
+   "hu": "Ha Németországban dolgozol és váltáson gondolkodsz, így kockázat nélkül nézhetsz körül egy új helyen. Írd össze, milyen munkát próbálnál ki szívesen, és tavasszal kérdezd meg a HR-t, hogyan működik ez nálatok.",
+   "related": [
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+    "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot"
+   ]
+  },
+  {
+   "id": "2026-12-11-oecd-mi-hasznalat-munkahelyen-6-szazalek",
+   "day": "2026-12-13",
+   "published": "2026-12-11",
+   "source": "Allwork.Space (OECD-jelentés)",
+   "url": "https://allwork.space/2026/12/only-6-of-workers-use-ai-daily-yet-it-is-already-boosting-productivity",
+   "region": "Globális",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "stat": {
+    "value": "6 százalék",
+    "label": "a dolgozóknak ennyi része használ naponta mesterséges intelligenciát a munkájához, 62 ország adatai szerint"
+   },
+   "title": "A dolgozók csak 6 százaléka használ naponta mesterséges intelligenciát a munkájában",
+   "lead": "Az OECD, a fejlett országok gazdasági szervezete, 62 országban majdnem 72 ezer embert kérdezett meg. A fejlett országokban a felnőttek 60–75 százaléka használ valamilyen MI-eszközt. A munkája fő feladataihoz viszont csak minden ötödik dolgozó, naponta pedig csak 6 százalékuk.",
+   "hu": "Ha már most rendszeresen használsz MI-t a munkádban, ez még ritka előnynek számít a munkaerőpiacon. Írd be az önéletrajzodba, milyen feladatokban segít, és milyen eredményt értél el vele.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk"
+   ]
+  },
+  {
+   "id": "2026-12-11-uk-munkaugyi-bekeltetes-26-het",
+   "day": "2026-12-13",
+   "published": "2026-12-11",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/early-conciliation-period-to-rise-to-26-weeks-from-january/",
+   "region": "Egyesült Királyság",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "scale",
+   "stat": {
+    "value": "77 ezer",
+    "label": "munkaügyi per vár elbírálásra Nagy-Britanniában, 48 százalékkal több, mint egy éve"
+   },
+   "title": "Fél évig is tarthat a békéltetés Angliában, mielőtt bíróság elé vinnéd a munkahelyi vitát",
+   "lead": "Nagy-Britanniában január 1-jétől 12 helyett legfeljebb 26 hét lehet a hivatalos békéltetés, mielőtt munkaügyi bírósághoz fordulsz. Majdnem 77 ezer per vár elbírálásra, 48 százalékkal több, mint egy éve. A tárgyalásra ma átlagosan több mint egy évet kell várni.",
+   "hu": "Ha kint dolgozol, és vitád van a béred vagy a felmondásod miatt, hosszabb folyamatra készülj. Őrizz meg minden levelet, bérpapírt és szerződést, és jegyezd fel a fontos dátumokat.",
+   "related": [
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-11-uk-beremelesek-2027-jegybank-felmeres",
+   "day": "2026-12-13",
+   "published": "2026-12-11",
+   "source": "Global Banking & Finance Review (Reuters)",
+   "url": "https://www.globalbankingandfinance.com/uk-employers-expect-bit-less-pressure-pay-boe-survey-shows/",
+   "region": "Egyesült Királyság",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "title": "3,2–3,6 százalékos béremelésre számíthatnak jövőre a brit dolgozók",
+   "lead": "A brit jegybank éves cégfelmérésének előzetes eredménye szerint a munkáltatók 2027-ben átlagosan 3,2–3,6 százalékos béremelést terveznek. Idén az átlagos emelés 3,6 százalék volt. Jövőre tehát hasonló vagy valamivel kisebb emelés jöhet.",
+   "hu": "Ha Angliában dolgozol, ez a szám jó viszonyítási pont lehet az éves béremelésről szóló beszélgetéshez. Nézd meg, idén mennyivel nőtt a fizetésed, és készülj érvekkel a vezetőddel való tárgyalásra.",
+   "related": [
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+   ]
+  },
+  {
+   "id": "2026-12-11-nehez-munkahelyi-kapcsolatok-felmeres",
+   "day": "2026-12-13",
+   "published": "2026-12-11",
+   "source": "Allwork.Space (LiveCareer-felmérés)",
+   "url": "https://allwork.space/2026/12/stuck-together-62-of-workers-feel-regularly-stressed-or-drained-by-difficult-colleagues-and-52-cant-easily-leave",
+   "region": "USA",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "users",
+   "title": "Tízből hat dolgozót rendszeresen kimerít egy nehéz munkahelyi kapcsolat",
+   "lead": "Egy karrieroldal októberben 1014 amerikai dolgozót kérdezett meg. A 62 százalékukat havonta többször is kimeríti egy nehéz kolléga vagy vezető, minden negyediket naponta. Több mint a felük tovább maradt a munkahelyén, mint szerette volna, mert nem talált hasonló állást.",
+   "hu": "Ha neked is van egy kollégád, akivel minden nap feszült a helyzet, nem vagy egyedül. Először próbálj nyugodtan, négyszemközt beszélni vele, és ha nem változik semmi, kérj segítséget a vezetődtől.",
+   "related": [
+    "https://www.profession.hu/cikk/kedvesnek-tunik-megis-keresztbe-tesz-5-jel-hogy-nem-oszinte-a-kollegad",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
   {
    "id": "2026-12-11-nemet-minijob-hatar-633-euro",
    "day": "2026-12-12",
@@ -11,7 +109,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "coins",
-   "featured": true,
    "title": "633 euró lesz a német minijob havi határa januártól, mert nő a minimálbér",
    "lead": "Németországban január 1-jétől 633 euró lesz a havi keresethatár a minijobokban, a mostani 603 helyett. Az emelés oka, hogy a minimálbér óránként 14,60 euróra nő. Így havonta továbbra is nagyjából 43 órát dolgozhatsz ilyen állásban.",
    "hu": "Ha kint mellékállásban vagy idénymunkában dolgozol, ugyanannyi munkáért januártól több pénz járhat neked. Januárban nézd meg a szerződésedben, hány órára szól, és hogy az órabéred eléri-e az új minimumot.",
