@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-13T07:10",
+ "updated": "2026-12-14T07:09",
  "articles": [
+  {
+   "id": "2026-12-11-nemet-apolasi-biztositas-gyermektelenek-tobbet-fizetnek",
+   "day": "2026-12-14",
+   "published": "2026-12-11",
+   "source": "beck-aktuell",
+   "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundestag-gesundheitsreform-pflege-linnemann-beitraege-2026-12-11",
+   "region": "Németország",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "file-text",
+   "featured": true,
+   "title": "Januártól kevesebb maradhat a német fizetésből, ha nincs gyereked: nő az ápolási járulék",
+   "lead": "A német parlament elfogadta az ápolási biztosítás reformját. Január 1-jétől a gyermektelen dolgozók pótléka 0,6-ról 0,9 százalékpontra nő, és ezt egyedül ők fizetik. 2028-tól a minijobok után is fizetnie kell ápolási járulékot a munkáltatónak.",
+   "hu": "Ha Németországban dolgozol és nincs gyereked, januártól kicsit kevesebb nettó kerülhet a számládra. Nézd meg a januári bérpapírodon a Pflegeversicherung sort, és ha van gyereked, ellenőrizd, hogy tud-e róla a bérszámfejtés.",
+   "related": [
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet",
+    "https://www.profession.hu/cikk/fontos-adovaltozasok-jonnek-2027-ben-mutatjuk-hogyan-erinthetik-a-fizetesedet"
+   ]
+  },
+  {
+   "id": "2026-12-11-volkswagen-sprint-bonusz-onkentes-tavozas",
+   "day": "2026-12-14",
+   "published": "2026-12-11",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/volkswagen-offers-sprint-bonus-for-voluntary-redundancy/",
+   "region": "Németország",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "car",
+   "stat": {
+    "value": "50 ezer euró",
+    "label": "extra bónuszt kaphat a Volkswagennél, aki február végéig önkéntes távozást vállal"
+   },
+   "title": "50 ezer euró extra annak, aki február végéig önkéntes távozást vállal a Volkswagennél",
+   "lead": "A Volkswagen legfeljebb 50 ezer eurós „sprintbónuszt” kínál annak, aki 2027 február végéig aláírja az önkéntes távozást. Később már csak legfeljebb 25 ezer euró jár. A cég szerint körülbelül 15 ezer, főleg németországi dolgozónak szól az ajánlat, és a részvételt önkéntesnek szánja.",
+   "hu": "Ha az autóiparban dolgozol, itthon vagy kint, egyre több helyen kerülhet elő hasonló ajánlat. Ha te is kapsz ilyet, számold ki, mennyi marad belőle nettóban, és nézz körül a friss hirdetések között, mielőtt döntesz.",
+   "related": [
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban",
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-13-osztrak-dolgozok-median-jovedelem-2025",
+   "day": "2026-12-14",
+   "published": "2026-12-13",
+   "source": "5min.at (Statistik Austria)",
+   "url": "https://www.5min.at/oesterreich/5202612130745/fast-12-millionen-oesterreicher-verdienen-so-viel-statistik-zeigt-die-zahlen/",
+   "region": "Ausztria",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "38 669 euró",
+    "label": "volt egy osztrák dolgozó bruttó éves középkeresete 2025-ben, a statisztikai hivatal adatai szerint"
+   },
+   "title": "Havi bruttó 2760 euró körül keres egy átlagos osztrák dolgozó",
+   "lead": "Az osztrák statisztikai hivatal friss adatai szerint 2025-ben a dolgozók középkeresete bruttó 38 669 euró volt egy évre. Ez 14 havi fizetéssel számolva nagyjából havi bruttó 2760, nettó 2000 euró feletti összeg. A legtöbben évi 50–70 ezer euró között keresnek.",
+   "hu": "Ha Ausztriában vállalnál munkát, ezek a számok segíthetnek eldönteni, hogy jó-e egy ajánlat. Kérdezd meg az interjún, hány havi fizetéssel számolnak, és hogy a bérajánlat bruttó vagy nettó összeg.",
+   "related": [
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-11-belgium-bertranszparencia-2028",
+   "day": "2026-12-14",
+   "published": "2026-12-11",
+   "source": "The Brussels Times",
+   "url": "https://www.brusselstimes.com/belgium/2445694/belgium-postpones-implementation-of-european-pay-transparency-directive/",
+   "region": "Belgium",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 2,
+   "icon": "scale",
+   "title": "Belgiumban legkésőbb 2028-tól lesznek átláthatóbbak a fizetések",
+   "lead": "Belgium még nem ültette át a saját jogába az uniós bértranszparencia-irányelvet. A munkaügyi miniszter szerint a magáncégekre vonatkozó szabályok legkésőbb 2028. január 1-jétől lépnek életbe. A legalább 150 fős cégeknek 2027. június 7-ig kell elkészíteniük az első jelentést a nők és férfiak bérkülönbségéről.",
+   "hu": "Az uniós szabály minden tagállamban jön, ezért neked is érdemes tudni, mit kérdezhetsz meg a fizetésedről. Nézd meg, milyen jogokat ad az irányelv, például hogy megkérdezheted az azonos munkát végzők átlagbérét.",
+   "related": [
+    "https://www.profession.hu/cikk/minden-amit-a-bertranszparenciarol-munkavallalokent-tudni-erdemes",
+    "https://www.profession.hu/cikk/jonnek-az-atlathato-fizetesek-mit-jelent-ez-a-gyakorlatban"
+   ]
+  },
+  {
+   "id": "2026-12-11-uk-karacsonyi-bonusz-haromotodik-nem-szamit",
+   "day": "2026-12-14",
+   "published": "2026-12-11",
+   "source": "Consultancy.uk",
+   "url": "https://www.consultancy.uk/news/46514/christmas-bonus-not-expected-by-three-in-five-this-year",
+   "region": "Egyesült Királyság",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 2,
+   "icon": "coins",
+   "stat": {
+    "value": "tízből hat",
+    "label": "brit dolgozó nem számít idén karácsonyi bónuszra egy 2000 fős felmérés szerint"
+   },
+   "title": "Tízből hat brit dolgozó idén nem számít karácsonyi bónuszra",
+   "lead": "Egy tanácsadó cég 2000 brit dolgozót kérdezett meg, és háromból kettő nem vár idén karácsonyi bónuszt. Akik kapnak, azok közül majdnem minden második úgy érzi, nélküle nem tudná kifizetni az ünnepeket. A többség egész évben elérhető juttatásokat szeretne inkább.",
+   "hu": "Ha te is a karácsonyi bónuszra számítasz, jó, ha a decemberi kiadásokat nélküle is meg tudod tervezni. Az évértékelőn kérdezd meg, milyen juttatások járnak nálatok egész évben, mert ezek sokszor többet érnek egy egyszeri bónusznál.",
+   "related": [
+    "https://www.profession.hu/cikk/a-szep-kartya-adozasa-2026-ban-minden-amit-tudnod-kell",
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+   ]
+  },
+  {
+   "id": "2026-12-13-kavezolanc-780-ezer-jelentkezo-19-ezer-allas",
+   "day": "2026-12-14",
+   "published": "2026-12-13",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/13/dutch-bros-780k-applications-19k-jobs-thousands-little-rules/",
+   "region": "USA",
+   "topic": "Állások és toborzás",
+   "hu_score": 1,
+   "icon": "coffee",
+   "title": "780 ezer jelentkező 19 ezer állásra: ilyen munkahelyet keresnek a fiatalok",
+   "lead": "A Dutch Bros amerikai kávézólánc tavaly több mint 780 ezer jelentkezést kapott körülbelül 19 ezer bolti állásra. A cégvezető szerint a fiatal dolgozók nem akarnak ezernyi apró szabály szerint dolgozni. Náluk saját döntési teret, sok betanítást és visszajelzést kapnak a munkatársak.",
+   "hu": "Ha első vagy új munkahelyet keresel, nemcsak a bér számít, hanem az is, mennyi önállóságot és tanulást kapsz. Az interjún kérdezd meg, hogyan zajlik a betanítás, és mennyit dönthetsz egyedül a napi munkádban.",
+   "related": [
+    "https://www.profession.hu/cikk/az-allasinterju-legfontosabb-temai",
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-02-trend-false-urgency",
+   "day": "2026-12-14",
+   "published": "2026-12-02",
+   "source": "Allwork.Space (MyIQ-felmérés)",
+   "url": "https://allwork.space/2026/12/false-urgency-is-undermining-employees-control-over-their-working-day",
+   "region": "Globális",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "clock",
+   "term": "False urgency",
+   "term_hu": "álsürgős feladatok",
+   "title": "Mindent abbahagysz egy „sürgős” kérés miatt, aztán kiderül, hogy ráért volna",
+   "what": "Ha egy üzenetre „sürgős” címke kerül, hajlamos vagy azonnal ugrani, és félreteszed a fontosabb munkát. Sokszor csak később derül ki, hogy a kérés nyugodtan várhatott volna.",
+   "data": "Tízből majdnem hét dolgozó szakított már félbe fontos feladatot egy sürgősnek mondott kérés miatt, ami aztán ráért. Majdnem kétharmaduk azért válaszol gyorsabban a kelleténél, nehogy közönyösnek vagy nehézkesnek tűnjön (MyIQ, 7583 dolgozó, USA, Egyesült Királyság, EU és más országok).",
+   "hu": "Ismerős, hogy a nap végén a saját munkád maradt el, mert közben mindenki sürgetett? Ha legközelebb sürgős kérés jön, kérdezd meg, pontosan mikorra kell, és ha ütközik a feladataiddal, beszéljétek meg közösen a sorrendet.",
+   "related": [
+    "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+    "https://www.profession.hu/cikk/kedvesseg-vagy-megfelelesi-kenyszer-a-people-pleaser-jelensegrol"
+   ]
+  },
   {
    "id": "2026-12-11-nemet-uj-munkahely-kiprobalasa-hat-het",
    "day": "2026-12-13",
@@ -11,7 +154,6 @@
    "topic": "Jogaid és szabályok",
    "hu_score": 3,
    "icon": "briefcase",
-   "featured": true,
    "title": "Felmondás nélkül, hat hétig próbálhatsz ki új munkahelyet Németországban 2027 márciusától",
    "lead": "A német parlament megszavazta: 2027. március 1-jétől legfeljebb hat hétig kipróbálhatsz egy másik munkahelyet felmondás nélkül. Ezalatt a mostani munkáltatód fizeti tovább a béredet. A próbát ő kéri a német munkaügyi hivatalnál, és neked meg az új cégnek is bele kell egyeznie.",
    "hu": "Ha Németországban dolgozol és váltáson gondolkodsz, így kockázat nélkül nézhetsz körül egy új helyen. Írd össze, milyen munkát próbálnál ki szívesen, és tavasszal kérdezd meg a HR-t, hogyan működik ez nálatok.",
