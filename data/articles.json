@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-14T07:09",
+ "updated": "2026-12-15T07:03",
  "articles": [
+  {
+   "id": "2026-12-15-nemet-munkaero-6-millioval-kevesebb-2045",
+   "day": "2026-12-15",
+   "published": "2026-12-15",
+   "source": "dpa-AFX / FinanzNachrichten.de (BIBB, IAB)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70386084-experten-arbeitskraefte-pool-schrumpft-deutlich-016.htm",
+   "region": "Németország",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "users",
+   "featured": true,
+   "title": "6 millióval kevesebb munkaképes ember lesz Németországban 2045-re",
+   "lead": "Két német kutatóintézet friss számítása szerint 2045-re nagyjából 6 millióval, 49 millióra csökken a 15–66 évesek száma. A becslés évente csak 140 ezer fős nettó bevándorlással számol, a korábbi 270 ezer helyett. A kutatók szerint ezért még fontosabb lesz, hogy mindenki szakképesítést szerezzen.",
+   "hu": "Ha valaha Németországban dolgoznál, ez jó hír lehet: a szakemberekre ott hosszú távon is nagy szükség lesz. Nézd meg, elismerik-e kint a szakmai végzettségedet, és tedd bele az önéletrajzodba németül is.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-14-ey-mi-napi-hasznalat-munkafolyamatok",
+   "day": "2026-12-15",
+   "published": "2026-12-14",
+   "source": "Fast Company (EY Work Reimagined)",
+   "url": "https://www.fastcompany.com/91657880/what-are-companies-getting-wrong-about-ai-heres-what-a-survey-of-21500-workers-found",
+   "region": "Globális",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "stat": {
+    "value": "68 százalék",
+    "label": "használja már naponta az MI-t a munkájához egy 21 500 fős, több mint 70 országos felmérésben; 2024-ben még 23 százalék"
+   },
+   "title": "Tízből hét dolgozó már naponta használ MI-t, de a munkája alig változott",
+   "lead": "Egy tanácsadó cég 21 500 dolgozót kérdezett meg több mint 70 országban. Már 68 százalékuk naponta használ MI-t, két éve még csak 23 százalék. A többség szerint át kellene alakítani a munkafolyamatokat, de csak harmaduk szerint történt ez meg.",
+   "hu": "Ha napi szinten MI-vel dolgozol, az a CV-dben is érték, de figyelj arra, hogy közben te is tanulj. Írd le, milyen feladatokat gyorsítasz vele, és ezt említsd meg a következő interjún vagy évértékelőn.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-13-osztrak-autoipari-beszallito-330-allas",
+   "day": "2026-12-15",
+   "published": "2026-12-13",
+   "source": "Heute.at",
+   "url": "https://www.heute.at/s/330-jobs-weg-es-wird-fuer-viele-nicht-einfach-120296070",
+   "region": "Ausztria",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "car",
+   "title": "Ausztriában is átalakul az autóipar: 330 beszállítói állás szűnik meg márciusig",
+   "lead": "A Nemak alsó-ausztriai, herzogenburgi gyára 2027 márciusának végén bezár, körülbelül 330 munkahely szűnik meg. A cég a gyenge kereslettel és a magas energiaárakkal indokolja a döntést. A dolgozókra szociális terv vonatkozik, és az osztrák munkaügyi szolgálat szerint a villanyszerelők és fémipari szakemberek könnyebben találnak új munkát.",
+   "hu": "Ha az autóiparban dolgozol, itthon vagy Ausztriában, most különösen sokat érhet egy keresett szakma. Nézd meg, milyen végzettséged és tanúsítványod van, és ezeket emeld ki az önéletrajzod elején.",
+   "related": [
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-14-lengyel-bank-400-allas-automatizalas",
+   "day": "2026-12-15",
+   "published": "2026-12-14",
+   "source": "Strefa Biznesu (PAP)",
+   "url": "https://strefabiznesu.pl/kolejna-firma-oglasza-wielkie-zwolnienia-w-polsce-kilkaset-osob-straci-prace/ar/c3p2-29611851",
+   "region": "Közép-Kelet-Európa",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "credit-card",
+   "title": "Lengyel bank: 2029-ig legfeljebb 400 állás szűnik meg az automatizálás miatt",
+   "lead": "A BNP Paribas Bank Polska 2027 és 2029 között legfeljebb 400 munkahelyet szüntet meg, ez a dolgozói nagyjából 5,6 százaléka. A bank az automatizálással és a digitalizációval indokolja az átszervezést. A szakszervezetekkel már megállapodtak az önkéntes távozás és a juttatások feltételeiről.",
+   "hu": "Ha bankban vagy szolgáltatóközpontban dolgozol, a régióban egyre több rutinfeladatot vehet át a gép. Nézd meg, a te munkádból mi az, amit nehéz automatizálni, és abban fejleszd magad tudatosan.",
+   "related": [
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-14-uk-minimalber-szezonalis-munka-ellenorzes",
+   "day": "2026-12-15",
+   "published": "2026-12-14",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/hmrc-urges-seasonal-workers-to-check-pay/",
+   "region": "Egyesült Királyság",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "13,21 font",
+    "label": "lesz óránként a brit minimálbér 21 év felett 2027. április 1-jétől, 3,9 százalékkal több a mostaninál"
+   },
+   "title": "Nagy-Britanniában dolgozol? Nézd meg a bérpapírod: áprilistól 13,21 font a minimálbér",
+   "lead": "A brit adóhatóság arra kéri az idénymunkásokat, hogy ellenőrizzék, megkapják-e legalább a minimálbért. Most 21 év felett óránként 12,71 font jár, 2027. április 1-jétől 13,21 font. Figyelni kell a levonásokra és a ki nem fizetett munkaidőre is, például a nyitás előtti percekre.",
+   "hu": "Ha Nagy-Britanniában dolgozol vagy idénymunkát vállalsz, a minimálbér alatti fizetésért utólag is járhat pénz. Számold ki az órabéred a bérpapírod alapján, és írd fel, mikor kezdtél és fejeztél be ténylegesen.",
+   "related": [
+    "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+   ]
+  },
+  {
+   "id": "2026-12-14-uk-gondozo-dolgozok-szabadsag",
+   "day": "2026-12-15",
+   "published": "2026-12-14",
+   "source": "Personnel Today (Carers UK)",
+   "url": "https://www.personneltoday.com/hr/working-carers-still-using-annual-leave-to-provide-care/",
+   "region": "Egyesült Királyság",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "heart",
+   "title": "Hozzátartozót ápolsz munka mellett? A britek többsége erre a szabadságát használja",
+   "lead": "Egy brit érdekvédelmi szervezet kutatása szerint a munka mellett családtagot ápolók 57 százaléka a szabadságát használta erre az elmúlt évben. Majdnem minden negyedik betegszabadságot vett ki, és csak 19 százalékuk élt a gondozói szabadsággal. Két év alatt 1,1 millióan hagyták ott a munkájukat az ápolás miatt.",
+   "hu": "Ha te is szüleidet vagy más családtagodat segíted munka mellett, nem vagy egyedül, és nem kell mindent a szabadságodból megoldanod. Nézd meg, milyen szabadságfajták és rugalmas munkaidő-lehetőségek járnak neked, és beszéld meg a vezetőddel időben.",
+   "related": [
+    "https://www.profession.hu/cikk/szabadsag-2026-hany-nap-jar-es-ki-rendelkezhet-rola",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-09-trend-shadow-ai-szerzodesek",
+   "day": "2026-12-15",
+   "published": "2026-12-09",
+   "source": "GenieAI (Propeller Insights-felmérés)",
+   "url": "https://www.genieai.co/research/shadow-ai-contracts-survey-2026",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "mask",
+   "term": "Shadow AI",
+   "term_hu": "titkos MI-használat",
+   "title": "Új kutatás: már a céges szerződéseket is titokban MI-vel nézik át a dolgozók",
+   "what": "A titkos MI-használat már nemcsak e-mailekre jut: sokan szerződéseket is bemásolnak egy ingyenes MI-be. Gyakran saját fiókból, a cég tudta nélkül.",
+   "data": "A szerződésekkel dolgozók 92 százaléka futtatott már munkahelyi szerződést általános MI-eszközön, és majdnem kétharmaduk teljes szerződést, nevekkel és árakkal együtt töltött fel. Majdnem minden második szerint ebből már probléma is lett (GenieAI, 1002 amerikai dolgozó, 2026. november).",
+   "hu": "Ha te is MI-vel értelmezel céges dokumentumot, előtte vedd ki belőle a neveket, összegeket és bizalmas részeket. Kérdezd meg a cégnél, melyik MI-eszközt szabad használni, így gyorsabb is leszel, és biztonságban is.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
   {
    "id": "2026-12-11-nemet-apolasi-biztositas-gyermektelenek-tobbet-fizetnek",
    "day": "2026-12-14",
@@ -11,7 +150,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "file-text",
-   "featured": true,
    "title": "Januártól kevesebb maradhat a német fizetésből, ha nincs gyereked: nő az ápolási járulék",
    "lead": "A német parlament elfogadta az ápolási biztosítás reformját. Január 1-jétől a gyermektelen dolgozók pótléka 0,6-ról 0,9 százalékpontra nő, és ezt egyedül ők fizetik. 2028-tól a minijobok után is fizetnie kell ápolási járulékot a munkáltatónak.",
    "hu": "Ha Németországban dolgozol és nincs gyereked, januártól kicsit kevesebb nettó kerülhet a számládra. Nézd meg a januári bérpapírodon a Pflegeversicherung sort, és ha van gyereked, ellenőrizd, hogy tud-e róla a bérszámfejtés.",
