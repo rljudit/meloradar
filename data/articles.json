@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-15T07:03",
+ "updated": "2026-12-16T07:04",
  "articles": [
+  {
+   "id": "2026-12-15-osztrak-kereskedelmi-berek-2-9-szazalek",
+   "day": "2026-12-16",
+   "published": "2026-12-15",
+   "source": "ORF",
+   "url": "https://orf.at/stories/3451128/",
+   "region": "Ausztria",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "featured": true,
+   "title": "Ausztriában januártól 2,9 százalékkal nő a kereskedelmi alkalmazottak bére",
+   "lead": "Megállapodás született az osztrák kereskedelem bértárgyalásán: 2027. január 1-jétől átlagosan 2,9 százalékkal nőnek a fizetések. Ez nagyjából 420 ezer alkalmazottat és a tanulókat is érinti. Az osztrák infláció jelenleg 3,2 százalék körül van.",
+   "hu": "Ha Ausztriában kereskedelmi alkalmazottként dolgozol, januártól több pénz kerülhet a számládra. Nézd meg a januári bérpapírodat, és ha nem látod az emelést, kérdezz rá a bérszámfejtésen.",
+   "related": [
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek",
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+   ]
+  },
+  {
+   "id": "2026-12-15-uk-allaspiac-munkanelkuliseg-4-7-szazalek",
+   "day": "2026-12-16",
+   "published": "2026-12-15",
+   "source": "ONS",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
+   "region": "Egyesült Királyság",
+   "topic": "Munkaerőpiaci adatok",
+   "hu_score": 3,
+   "icon": "chart",
+   "stat": {
+    "value": "704 000",
+    "label": "betöltetlen álláshely volt Nagy-Britanniában szeptember és november között a statisztikai hivatal első becslése szerint"
+   },
+   "title": "Nagy-Britannia: 4,7 százalék a munkanélküliség, a bérek épp csak követik az árakat",
+   "lead": "A brit statisztikai hivatal friss adatai szerint augusztus és október között 4,7 százalék volt a munkanélküliség. A rendszeres bérek 3,4 százalékkal nőttek egy év alatt, ez épp csak lépést tart az inflációval. Üres állásból nagyjából 704 ezer van.",
+   "hu": "Ha Nagy-Britanniában dolgozol vagy oda készülsz, most kevesebb az üres állás, ezért nagyobb lehet a verseny. Mielőtt jelentkezel, nézd meg, mennyit fizetnek a szakmádban, és ehhez igazítsd a bérigényedet.",
+   "related": [
+    "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig",
+    "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+   ]
+  },
+  {
+   "id": "2026-12-15-nemet-autoipari-beszallito-tobb-szaz-allas",
+   "day": "2026-12-16",
+   "published": "2026-12-15",
+   "source": "t-online",
+   "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101578460/auto-industrie-zulieferer-marquardt-streicht-hunderte-stellen.html",
+   "region": "Németország",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "car",
+   "title": "Német autóipari beszállító: több száz állás szűnik meg a központjában 2030-ig",
+   "lead": "A Marquardt autóipari beszállító a baden-württembergi központjában több száz munkahelyet szüntet meg 2030-ig. A telephelyen most körülbelül 1600-an dolgoznak, egyes feladatok más régiókba kerülnek. A cég a nehéz piaci helyzettel, a nemzetközi versennyel és a költségnyomással indokolja az átszervezést.",
+   "hu": "Ha autóipari beszállítónál dolgozol, itthon vagy Németországban, érdemes figyelned, hogyan alakul át az ágazat. Írd össze, milyen gépeken, rendszerekben és nyelveken dolgozol, és ezzel frissítsd az önéletrajzodat.",
+   "related": [
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+    "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+   ]
+  },
+  {
+   "id": "2026-12-16-azsiai-allaskeresok-mi-toborzas-persol",
+   "day": "2026-12-16",
+   "published": "2026-12-16",
+   "source": "TNGlobal (PERSOL APAC)",
+   "url": "https://technode.global/2026/12/16/60-of-apac-jobseekers-prefer-ai-for-recruitment-tasks-persol/",
+   "region": "Ázsia",
+   "topic": "Állások és toborzás",
+   "hu_score": 2,
+   "icon": "search",
+   "stat": {
+    "value": "73 százalék",
+    "label": "kapott elutasítást az elmúlt évben úgy, hogy nem beszélt toborzóval vagy vezetővel, egy ezerfős ázsiai álláskereső-mintában"
+   },
+   "title": "Ázsiai felmérés: a jelöltek kétharmada gépre bízná a CV-szűrést, az interjút nem",
+   "lead": "Egy HR-szolgáltató ázsiai országokban kérdezett meg több mint ezer friss álláskeresőt. 67 százalékuk szívesen hagyná a gépre az önéletrajzok első szűrését. Az interjún viszont 78 százalékuk, a fizetési ajánlatnál 82 százalékuk inkább emberrel tárgyalna.",
+   "hu": "Ha most jelentkezel állásokra, könnyen lehet, hogy az önéletrajzodat először egy program olvassa el, nem egy ember. Használd a CV-dben a hirdetés kulcsszavait, és készülj fel, hogy az interjún te mondd el, miben vagy jó.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/az-allasinterju-legfontosabb-temai"
+   ]
+  },
+  {
+   "id": "2026-12-14-nemet-dolgozok-ki-nem-vett-szabadsag",
+   "day": "2026-12-16",
+   "published": "2026-12-14",
+   "source": "Tageskarte (Timebutler)",
+   "url": "https://www.tageskarte.io/detail/fast-ein-drittel-der-beschaeftigten-hat-mehr-als-eine-woche-resturlaub.html",
+   "region": "Németország",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "sun",
+   "stat": {
+    "value": "31,4 százalék",
+    "label": "a vizsgált németországi dolgozók közül ennyinek volt december 9-én még több mint öt be nem tervezett szabadnapja"
+   },
+   "title": "Minden harmadik német dolgozónak még több mint öt szabadnapja nincs betervezve",
+   "lead": "Egy szabadság-nyilvántartó szoftver gyártója 179 ezer németországi dolgozó adatait nézte meg. December 9-én 31,4 százalékuknak még több mint öt nap szabadsága nem volt betervezve. Az adatok főleg kis- és közepes cégekről szólnak, ezért nem reprezentatívak.",
+   "hu": "Ha te is az év végére hagytad a szabadságodat, könnyen bent ragadhat néhány nap, vagy egyszerre kell kivenned az egészet. Nézd meg, hány napod maradt, és még az ünnepek előtt beszéld meg a vezetőddel, mikor veszed ki.",
+   "related": [
+    "https://www.profession.hu/cikk/szabadsag-2026-hany-nap-jar-es-ki-rendelkezhet-rola",
+    "https://www.profession.hu/cikk/ezert-jossz-vissza-faradtabban-a-szabirol"
+   ]
+  },
+  {
+   "id": "2026-12-15-mi-koltsegvetes-letszam-vezetok-felmeres",
+   "day": "2026-12-16",
+   "published": "2026-12-15",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/15/ceos-ai-spending-retrain-or-replace-jobs/",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "title": "A pénzügyi vezetők fele kevesebb emberrel dolgozna, hogy több jusson MI-re",
+   "lead": "Egy elemzőcég decemberi felmérésében a pénzügyi vezetők 54 százaléka azt mondta, hogy jövőre a létszám csökkentéséből fedezné a nagyobb MI-költségvetést. Az amerikai nagyvállalatok vezetői közben átlag fölött terveznek beruházni, új embert viszont az átlagnál kevesebbet vennének fel. Arról kevesebb szó esik, hogyan tanulják meg a dolgozók az új feladatokat.",
+   "hu": "Ha a munkád egy részét MI is el tudja végezni, jövőre erre a területre több figyelem juthat. Kérdezd meg a vezetődet, milyen MI-eszközöket érdemes megtanulnod, és kérj hozzá képzést az évértékelődön.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
   {
    "id": "2026-12-15-nemet-munkaero-6-millioval-kevesebb-2045",
    "day": "2026-12-15",
@@ -11,7 +132,6 @@
    "topic": "Munka külföldön",
    "hu_score": 3,
    "icon": "users",
-   "featured": true,
    "title": "6 millióval kevesebb munkaképes ember lesz Németországban 2045-re",
    "lead": "Két német kutatóintézet friss számítása szerint 2045-re nagyjából 6 millióval, 49 millióra csökken a 15–66 évesek száma. A becslés évente csak 140 ezer fős nettó bevándorlással számol, a korábbi 270 ezer helyett. A kutatók szerint ezért még fontosabb lesz, hogy mindenki szakképesítést szerezzen.",
    "hu": "Ha valaha Németországban dolgoznál, ez jó hír lehet: a szakemberekre ott hosszú távon is nagy szükség lesz. Nézd meg, elismerik-e kint a szakmai végzettségedet, és tedd bele az önéletrajzodba németül is.",
