@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-16T07:04",
+ "updated": "2026-12-17T06:59",
  "articles": [
+  {
+   "id": "2026-12-16-eu-bertranszparencia-felszolitas-het-tagallam",
+   "day": "2026-12-17",
+   "published": "2026-12-16",
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/12/16/eu-commission-warns-cyprus-to-implement-laws-on-fair-pay",
+   "region": "Európa",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "scale",
+   "featured": true,
+   "title": "Bértranszparencia: Brüsszel hét országtól, köztük Magyarországtól is lépéseket vár",
+   "lead": "Az Európai Bizottság hét tagállamnak küldött hivatalos felszólítást, mert még nem vették át teljesen a bértranszparencia-irányelvet. Köztük van Magyarország, Hollandia és Dánia is. Az átvétel határideje 2026. június 7. volt, az országoknak most két hónapjuk van válaszolni.",
+   "hu": "Ha a következő álláskeresésnél vagy bértárgyalásnál számítanál a fizetési sávokra, ez a szabály hamarosan neked is segíthet. Már most kérdezd meg az interjún, mekkora bérsávban gondolkodik a cég.",
+   "related": [
+    "https://www.profession.hu/cikk/minden-amit-a-bertranszparenciarol-munkavallalokent-tudni-erdemes",
+    "https://www.profession.hu/cikk/jonnek-az-atlathato-fizetesek-mit-jelent-ez-a-gyakorlatban"
+   ]
+  },
+  {
+   "id": "2026-12-15-osztrak-berpapir-valtozasok-2027",
+   "day": "2026-12-17",
+   "published": "2026-12-15",
+   "source": "Heute",
+   "url": "https://www.heute.at/s/bereits-in-kuerze-aendert-sich-dein-lohnzettel-drastisch-120297199",
+   "region": "Ausztria",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "file-text",
+   "title": "Januártól változik az osztrák bérpapír: nő az adómentes sáv, megszűnik a home office-pénz",
+   "lead": "Ausztriában 2027-től évi 13 846 euróig nem kell jövedelemadót fizetni, eddig ez 13 539 euró volt. A home office-napokra adható adómentes, napi legfeljebb 3 eurós juttatás megszűnik. A kisállás havi határa 551,10 eurón marad.",
+   "hu": "Ha Ausztriában dolgozol, januártól kicsit más összeg érkezhet a számládra, és a home office-napokért járó pénz is elmaradhat. Vesd össze a decemberi és a januári bérpapírodat, és ha eltérést látsz, kérdezz rá a bérszámfejtésen.",
+   "related": [
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet",
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni"
+   ]
+  },
+  {
+   "id": "2026-12-16-holland-minimalber-netto-2027",
+   "day": "2026-12-17",
+   "published": "2026-12-16",
+   "source": "NL Times (ADP)",
+   "url": "https://nltimes.nl/2026/12/16/young-minimum-wage-workers-see-net-pay-rise-26-percent",
+   "region": "Hollandia",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "15,29 euró",
+    "label": "lesz januártól a bruttó minimális órabér Hollandiában, 30 centtel több, mint idén"
+   },
+   "title": "Hollandia: januártól 15,29 euró a minimális órabér, a fiatalok nettója nő a legjobban",
+   "lead": "Hollandiában januártól bruttó 15,29 euróra nő a minimális órabér. Egy bérszámfejtő cég számítása szerint egy heti 36 órában dolgozó 19 éves havonta 357 euróval visz haza többet. A legtöbb dolgozónál csak havi pár tíz euró a növekedés, egyes részmunkaidősöknél kicsit csökkenhet is.",
+   "hu": "Ha Hollandiában dolgozol minimálbérért, főleg fiatalon, januártól több pénz maradhat nálad. Ha részmunkaidőben vagy, nézd meg figyelmesen a januári bérpapírodat, mert nálad a nettó kicsit csökkenhet is.",
+   "related": [
+    "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+   ]
+  },
+  {
+   "id": "2026-12-17-nemet-dolgozok-teli-workation",
+   "day": "2026-12-17",
+   "published": "2026-12-17",
+   "source": "Rhein-Zeitung (dpa)",
+   "url": "https://www.rhein-zeitung.de/deutschland-welt/wirtschaft/viele-wuerden-ihren-job-gern-aus-dem-ausland-erledigen_arid-4178263.html",
+   "region": "Németország",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "laptop",
+   "stat": {
+    "value": "87 százalék",
+    "label": "szeretné a 18–29 éves német dolgozók közül télen a munkát külföldi pihenéssel összekötni egy kétezres felmérésben"
+   },
+   "title": "Tízből majdnem nyolc német dolgozó télen külföldről dolgozna, de kevesen tehetik meg",
+   "lead": "Egy kétezer fős németországi felmérés szerint a dolgozók több mint háromnegyede szívesen dolgozna télen egy üdülőhelyről. A megkérdezettek 14 százalékánál ezt a munkahely hivatalosan engedi, további 26 százaléknál esetenként. Minden ötödik akár engedély nélkül is megtenné, ami a munkahelyébe is kerülhet.",
+   "hu": "Ha te is pár hétre a napsütésből dolgoznál, ne titokban próbáld meg, mert ez komoly következményekkel járhat. Kérdezd meg a vezetődet vagy a HR-t, van-e erre szabály, és milyen feltételekkel engedik.",
+   "related": [
+    "https://www.profession.hu/cikk/nem-eleg-ha-szep-a-tengerpart-igy-valassz-helyszint-a-tavmunkahoz",
+    "https://www.profession.hu/cikk/home-office-allast-keresel-minden-tizedik-allashirdetes-kinalja-ezt-a-lehetoseget"
+   ]
+  },
+  {
+   "id": "2026-12-16-amerikai-szakemberek-allasvaltas-2027",
+   "day": "2026-12-17",
+   "published": "2026-12-16",
+   "source": "Robert Half (PR Newswire)",
+   "url": "https://www.streetinsider.com/PRNewswire/Robert+Half+Survey:+Nearly+4+in+10+Professionals+Plan+to+Look+for+a+New+Job+in+the+First+Half+of+2027/27482158.html",
+   "region": "USA",
+   "topic": "Állások és toborzás",
+   "hu_score": 2,
+   "icon": "search",
+   "stat": {
+    "value": "91 százalék",
+    "label": "az amerikai álláskeresők közül ennyien mondják, hogy nehéz megtalálni a következő munkahelyüket, egy kétezres felmérésben"
+   },
+   "title": "Majdnem tízből négy amerikai szakember új állást keresne 2027 első felében",
+   "lead": "Egy HR-szolgáltató novemberben több mint kétezer amerikai szakembert kérdezett meg: 38 százalékuk jövő év első felében váltana. A leggyakoribb ok a fejlődés hiánya, ezt az érintettek 57 százaléka említette. Az álláskeresők szerint a nagy verseny, a lassú felvételi és a gépi interjúk nehezítik a dolgukat.",
+   "hu": "Ha te is váltáson gondolkodsz, valószínűleg sokan pályáznak majd ugyanarra az állásra, ezért fontos, hogy a jelentkezésed kitűnjön. Igazítsd az önéletrajzodat minden hirdetéshez, és kérdezd meg a szakmai ismerőseidet, tudnak-e nyitott pozícióról.",
+   "related": [
+    "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-16-senior-allashirdetesek-20-szazalek-palyakezdok",
+   "day": "2026-12-17",
+   "published": "2026-12-16",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/16/senior-level-job-postings-soar-20-labor-market-bad-news/",
+   "region": "USA",
+   "topic": "Karrier és tanulás",
+   "hu_score": 2,
+   "icon": "trending-up",
+   "title": "Tapasztaltakat keresnek: 20 százalékkal több senior állást hirdetnek az USA-ban",
+   "lead": "Egy állásportál adatai szerint az USA-ban a tapasztalt szakembereknek szóló hirdetések száma 20 százalékkal haladja meg a 2025 januári szintet. A kezdő és középszintű hirdetésekből közben 5 százalékkal kevesebb van. Egy befektetési cég vezető közgazdásza szerint az MI mellett felértékelődik a tapasztalat és a jó ítélőképesség.",
+   "hu": "Ha pályakezdő vagy, most nehezebb lehet bejutni, mert a cégek inkább kész tudást keresnek. Gyűjts gyakorlati tapasztalatot projektből vagy gyakornokságból, és mutasd meg konkrét eredményekkel az önéletrajzodban.",
+   "related": [
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-17-allaskeresok-mi-interju-felkeszules",
+   "day": "2026-12-17",
+   "published": "2026-12-17",
+   "source": "TechRadar (Use.AI-felmérés)",
+   "url": "https://www.techradar.com/pro/job-seekers-admit-to-using-ai-to-improve-their-skills-before-an-interview-as-recruiters-admit-they-sometimes-drop-good-candidates-for-struggling-in-interviews",
+   "region": "Globális",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "title": "Tízből több mint hat álláskereső MI-vel készül az interjúra",
+   "lead": "Egy több mint 13 ezer fős nemzetközi felmérésben az álláskeresők 63 százaléka MI-chatbottal fogalmazta át a szakmai tapasztalatait az interjú előtt. A felvételi döntéshozók 69 százaléka szerint már előfordult, hogy egy jó jelöltet a gyenge interjú miatt engedtek el. A felmérést egy chatbot-szolgáltató készítette.",
+   "hu": "Ha MI-vel készülsz, az segíthet összeszedni a gondolataidat, de az interjún a saját szavaiddal kell meggyőznöd. Gyakorold hangosan a bemutatkozásodat, és készíts két-három konkrét példát a sikereidről.",
+   "related": [
+    "https://www.profession.hu/cikk/meselj-magadrol-a-legkonnyebb-kerdes-amire-a-legnehezebb-felkeszulni",
+    "https://www.profession.hu/cikk/az-allasinterju-legfontosabb-temai"
+   ]
+  },
   {
    "id": "2026-12-15-osztrak-kereskedelmi-berek-2-9-szazalek",
    "day": "2026-12-16",
@@ -11,7 +150,6 @@
    "topic": "Fizetés és juttatások",
    "hu_score": 3,
    "icon": "coins",
-   "featured": true,
    "title": "Ausztriában januártól 2,9 százalékkal nő a kereskedelmi alkalmazottak bére",
    "lead": "Megállapodás született az osztrák kereskedelem bértárgyalásán: 2027. január 1-jétől átlagosan 2,9 százalékkal nőnek a fizetések. Ez nagyjából 420 ezer alkalmazottat és a tanulókat is érinti. Az osztrák infláció jelenleg 3,2 százalék körül van.",
    "hu": "Ha Ausztriában kereskedelmi alkalmazottként dolgozol, januártól több pénz kerülhet a számládra. Nézd meg a januári bérpapírodat, és ha nem látod az emelést, kérdezz rá a bérszámfejtésen.",
