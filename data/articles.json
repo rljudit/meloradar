@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-17T06:59",
+ "updated": "2026-12-18T07:00",
  "articles": [
+  {
+   "id": "2026-12-17-eurostat-berkoltseg-magyarorszag-8-szazalek",
+   "day": "2026-12-18",
+   "published": "2026-12-17",
+   "source": "Eurostat (Hellenic Shipping News)",
+   "url": "https://www.hellenicshippingnews.com/annual-increase-in-labour-costs-at-3-5-in-euro-area/",
+   "region": "Európa",
+   "topic": "Munkaerőpiaci adatok",
+   "hu_score": 3,
+   "icon": "chart",
+   "featured": true,
+   "title": "Magyarországon 8,1 százalékkal nőttek a bérköltségek, Ausztriában csak 2 százalékkal",
+   "lead": "Az uniós statisztikai hivatal szerint a harmadik negyedévben egy év alatt 3,6 százalékkal nőtt az egy munkaórára jutó bérköltség az EU-ban. Magyarország 8,1 százalékkal a harmadik leggyorsabb volt Bulgária és Litvánia után. Ausztriában 2 százalék volt a növekedés, ez a legkisebb az unióban.",
+   "hu": "Ha azon gondolkodsz, megéri-e Ausztriában dolgozni, jó tudni, hogy itthon jóval gyorsabban nőnek a bérköltségek, így lassan szűkülhet a különbség. Mielőtt döntesz, számold ki a kinti és az itthoni nettódat a bejárás és a lakhatás költségével együtt.",
+   "related": [
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni",
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+   ]
+  },
+  {
+   "id": "2026-12-18-uk-allashirdetesek-november-csokkenes",
+   "day": "2026-12-18",
+   "published": "2026-12-18",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/rec-lightcast-tracker-november-2026-job-postings/",
+   "region": "Egyesült Királyság",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "trending-down",
+   "stat": {
+    "value": "79,6 százalék",
+    "label": "ennyivel több szakácsállást hirdettek novemberben az Egyesült Királyságban, mint egy évvel korábban"
+   },
+   "title": "Tizedével kevesebb álláshirdetés volt novemberben a brit munkaerőpiacon",
+   "lead": "Az Egyesült Királyságban novemberben 1,59 millió aktív álláshirdetés volt, 10,9 százalékkal kevesebb, mint októberben. A vendéglátásban egy hónap alatt csökkent, de egy év alatt 15,5 százalékkal nőtt a hirdetések száma. Szakácsot majdnem kétszer annyi hirdetésben kerestek, mint tavaly novemberben.",
+   "hu": "Ha vendéglátásban vállalnál munkát az Egyesült Királyságban, főleg szakácsként van esélyed, de télen kevesebb a friss hirdetés. Állíts be állásértesítőt, és készítsd elő tavaszra az angol nyelvű önéletrajzodat.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra"
+   ]
+  },
+  {
+   "id": "2026-12-18-uk-probaido-cipd-felmeres",
+   "day": "2026-12-18",
+   "published": "2026-12-18",
+   "source": "Personnel Today (CIPD)",
+   "url": "https://www.personneltoday.com/hr/cipd-firms-expect-more-early-dismissals/",
+   "region": "Egyesült Királyság",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "scale",
+   "title": "Brit munkahelyek: januártól a próbaidő lesz a legfontosabb hat hónap",
+   "lead": "Az Egyesült Királyságban 2027. január 1-jétől már hat hónap munkaviszony után lehet jogtalan elbocsátás miatt panaszt tenni, eddig ehhez két év kellett. Egy 2051 munkáltatós felmérés szerint minden ötödik cég több elbocsátásra számít az első hat hónapban. A cégek 28 százaléka már átírta a próbaidős szabályait.",
+   "hu": "Ha jövőre az Egyesült Királyságban kezdesz új munkahelyen, az első hónapokban még jobban figyelhetnek a teljesítményedre. Az első héten kérdezd meg a vezetődet, mi alapján értékelik a próbaidődet, és kérj rendszeres visszajelzést.",
+   "related": [
+    "https://www.profession.hu/cikk/a-fonokod-gondolatolvasast-var-igy-kezeld-a-kimondatlan-elvarasokat",
+    "https://www.profession.hu/cikk/szeptemberi-karrier-glow-up-4-apro-valtoztatas-amitol-elorebb-juthatsz"
+   ]
+  },
+  {
+   "id": "2026-12-17-mi-palyakezdo-allasok-munkaltatoi-felmeres",
+   "day": "2026-12-18",
+   "published": "2026-12-17",
+   "source": "Strada Institute (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423299/0/en/new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities.html",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "stat": {
+    "value": "több mint 60 százalék",
+    "label": "az MI-t legalább közepesen használó amerikai cégek közül ennyi szerint lett emiatt több kezdő állás"
+   },
+   "title": "Az MI-t használó amerikai cégek többsége több pályakezdőt vesz fel, nem kevesebbet",
+   "lead": "Egy amerikai kutatóintézet ősszel 3510 munkáltatót kérdezett meg. Azoknál a cégeknél, ahol legalább közepesen használják az MI-t, tízből hat szerint emiatt több kezdő állás lett. Közben a jelentkezők száma is nőtt, a cégek szerint jórészt az MI-vel írt pályázatok miatt.",
+   "hu": "Ha pályakezdő vagy, az MI nem feltétlenül veszi el az esélyeidet, de a használata egyre inkább belépő lehet. Az önéletrajzodban konkrét példával írd le, mire használtad már az MI-t, és minden jelentkezést igazíts a hirdetéshez.",
+   "related": [
+    "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-16-goldman-mi-irodai-munkakorok-kitettseg",
+   "day": "2026-12-18",
+   "published": "2026-12-16",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/",
+   "region": "USA",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "laptop",
+   "title": "Havonta 5 ezer amerikai állást vált ki az MI, leginkább az irodai munkakörökben",
+   "lead": "A Goldman Sachs közgazdászai szerint az MI havonta nagyjából 5 ezer állással lassítja a foglalkoztatás bővülését az USA-ban. Ez kevesebb, mint harmada a tavaszi becslésüknek. A leginkább érintett területek az adminisztráció, a könyvelés és bérszámfejtés, valamint a biztosítás.",
+   "hu": "Ha irodai, könyvelési vagy bérszámfejtési munkát végzel, például egy szolgáltatóközpontban, a te feladataidat is átalakíthatja az MI. Nézd meg, melyik napi feladatodat tudnád MI-vel gyorsítani, és tanuld meg magabiztosan használni ezeket az eszközöket.",
+   "related": [
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+   ]
+  },
+  {
+   "id": "2026-12-17-bilstein-fejlesztoi-allasok-romania-india",
+   "day": "2026-12-18",
+   "published": "2026-12-17",
+   "source": "Dr. Web (WDR)",
+   "url": "https://www.drweb.de/bilstein-ennepetal-essen-129-stellen/",
+   "region": "Németország",
+   "topic": "Állások és toborzás",
+   "hu_score": 3,
+   "icon": "car",
+   "title": "Német autóipari beszállító 129 fejlesztői állást helyez át Romániába és Indiába",
+   "lead": "A Bilstein két németországi telephelyén 129 állás szűnik meg, főleg a kutatás-fejlesztésben. A feladatok Romániába és Indiába kerülnek, a lengéscsillapító-gyártást ez nem érinti. A cég az autóipar nehéz helyzetével és az erős kínai versennyel indokolja a lépést.",
+   "hu": "Ha autóipari mérnök vagy fejlesztő vagy, jó hír lehet, hogy a fejlesztési munka egy része a régiónkba költözik. Figyeld a beszállítók friss hirdetéseit, és az önéletrajzodban emeld ki a műszaki projektjeidet.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/tizbol-negy-ceg-letszambovitest-tervez-2027-re"
+   ]
+  },
+  {
+   "id": "2026-12-17-roman-minimalber-4600-lej-2027",
+   "day": "2026-12-18",
+   "published": "2026-12-17",
+   "source": "Mediafax",
+   "url": "https://www.mediafax.ro/politic/florin-manole-anunta-deciziile-guvernului-pentru-2027-salariul-minim-va-creste-la-4-600-de-lei-iar-75-000-de-pensionari-nu-vor-beneficia-de-indexarea-pensiilor-23861897",
+   "region": "Közép-Kelet-Európa",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "title": "Romániában 2027. július 1-jétől bruttó 4600 lej lesz a minimálbér",
+   "lead": "A román munkaügyi miniszter bejelentette, hogy jövő július 1-jétől bruttó 4600 lejre nő a minimálbér. A szakszervezetek 4800 lejt kértek. Közben az adómentes rész 200-ról 100 lejre csökken, így a nettó emelés kisebb lesz.",
+   "hu": "Ha Erdélyben vagy máshol Romániában dolgozol, vagy ott vállalnál munkát, nyár közepétől emelkedik a legkisebb fizetés. A júliusi bérpapírodon nézd meg, mennyivel nőtt valójában a nettód.",
+   "related": [
+    "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+   ]
+  },
+  {
+   "kind": "trend",
+   "id": "2026-12-10-trend-twixmas-latszatmunka",
+   "day": "2026-12-18",
+   "published": "2026-12-10",
+   "source": "Amazing Workplaces (Careerminds UK)",
+   "url": "https://amazingworkplaces.co/twixmas-at-work-fake-being-busy",
+   "region": "Egyesült Királyság",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "mask",
+   "term": "Twixmas",
+   "term_hu": "két ünnep közti látszatmunka",
+   "title": "Karácsony és szilveszter között dolgozol? A britek fele ilyenkor inkább csak elfoglaltnak tűnik",
+   "what": "A Twixmas a karácsony és újév közötti pár nap. Ha ilyenkor dolgozol, ismerős lehet: kevés a feladat, a csapat fele szabadságon, te be vagy jelentkezve, de a munka alig halad.",
+   "data": "Egy brit felmérésben a két ünnep között dolgozók több mint fele, 54,5 százaléka legalább egy ideig csak tettette, hogy elfoglalt. A leggyakoribb trükk a bejelentkezve hagyott gép vásárlás vagy tévézés közben (Careerminds UK, 1000 teljes munkaidős brit dolgozó).",
+   "hu": "Ha a két ünnep között dolgozol, nem kell elfoglaltságot színlelned: beszéld meg előre a vezetőddel, mi a fontos ezekre a napokra. A csendes órákat használd arra, amire év közben nincs időd, például az önéletrajzod frissítésére vagy az éved átgondolására.",
+   "related": [
+    "https://www.profession.hu/cikk/mit-ertel-el-2026-ban-10-kerdes-ami-segit-mas-szemmel-latni-az-evedet",
+    "https://www.profession.hu/cikk/keszits-anti-bucket-listet-2027-re"
+   ]
+  },
   {
    "id": "2026-12-16-eu-bertranszparencia-felszolitas-het-tagallam",
    "day": "2026-12-17",
@@ -11,7 +168,6 @@
    "topic": "Jogaid és szabályok",
    "hu_score": 3,
    "icon": "scale",
-   "featured": true,
    "title": "Bértranszparencia: Brüsszel hét országtól, köztük Magyarországtól is lépéseket vár",
    "lead": "Az Európai Bizottság hét tagállamnak küldött hivatalos felszólítást, mert még nem vették át teljesen a bértranszparencia-irányelvet. Köztük van Magyarország, Hollandia és Dánia is. Az átvétel határideje 2026. június 7. volt, az országoknak most két hónapjuk van válaszolni.",
    "hu": "Ha a következő álláskeresésnél vagy bértárgyalásnál számítanál a fizetési sávokra, ez a szabály hamarosan neked is segíthet. Már most kérdezd meg az interjún, mekkora bérsávban gondolkodik a cég.",
