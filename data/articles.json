@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-18T07:00",
+ "updated": "2026-12-19T06:55",
  "articles": [
+  {
+   "id": "2026-12-17-ausztria-kollektiv-szerzodesek-2027-beremeles",
+   "day": "2026-12-19",
+   "published": "2026-12-17",
+   "source": "Heute.at",
+   "url": "https://www.heute.at/s/neue-gehaelter-2027-so-viel-bleibt-dir-netto-uebrig-120297963",
+   "region": "Ausztria",
+   "topic": "Fizetés és juttatások",
+   "hu_score": 3,
+   "icon": "coins",
+   "featured": true,
+   "title": "Ausztriában dolgozol? Így nő jövőre a béred az egyes ágazatokban",
+   "lead": "Ausztriában a legtöbb ágazatban már eldőlt, mennyivel nőnek jövőre a kollektív szerződésben rögzített bérek. A takarításban 3,6, a fuvarozásban és a vagyonvédelemben 3,3, a fémiparban 2,1 százalék az emelés. Az informatikai tanácsadásban nem nő a bér, de áprilistól heti 38,5 órára csökken a munkaidő.",
+   "hu": "Ha Ausztriában dolgozol vagy oda készülsz, jó tudni, hogy az emelés ágazatonként eltér, és nem mindenhol januárban jön. Keresd meg a saját ágazatod kollektív szerződését, és a bérpapírodon nézd meg, valóban megkaptad-e az emelést.",
+   "related": [
+    "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek",
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni"
+   ]
+  },
+  {
+   "id": "2026-12-18-nemetorszag-allaskeresok-2027-nehezebb-interju",
+   "day": "2026-12-19",
+   "published": "2026-12-18",
+   "source": "Stepstone (onvista)",
+   "url": "https://onvista.de/news/2026/12-18-karrierechancen-2027-ein-weiteres-schwieriges-jahr-fuer-jobwechsel-und-berufseinstieg-das-sollten-bewerbende-beachten-0-37-26594193",
+   "region": "Németország",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "search",
+   "stat": {
+    "value": "78 százalék",
+    "label": "ennyi német álláskereső szerint nehezebb most interjúra bejutni, mint korábban"
+   },
+   "title": "Tízből nyolc német álláskereső szerint nehezebb interjúra bejutni, mint korábban",
+   "lead": "Egy őszi németországi felmérés szerint az álláskeresők 78 százaléka nehezebbnek érzi, hogy behívják interjúra. A HR-esek fele már elvárja, hogy az új munkatárs használja az MI-t. Kézműves szakmákban, valamint a szociális és ápolási munkákban viszont jóval több a hirdetés, mint az elmúlt években átlagosan.",
+   "hu": "Ha Németországban keresel munkát, irodai állásra lassabb lehet a folyamat, szakmunkára és ápolásra viszont nagy a kereslet. Kevesebb, de a hirdetéshez igazított jelentkezést küldj, és az önéletrajzodban konkrét példával mutasd meg, mire használod az MI-t.",
+   "related": [
+    "https://www.profession.hu/cikk/oneletrajz-1x1",
+    "https://www.profession.hu/cikk/a-motivacios-level-titkai"
+   ]
+  },
+  {
+   "id": "2026-12-18-nemetorszag-unnepi-szabadsag-elerhetoseg",
+   "day": "2026-12-19",
+   "published": "2026-12-18",
+   "source": "Bitkom",
+   "url": "https://bitkom.org/Presse/Presseinformation/4-von-10-sind-im-Weihnachtsurlaub-fuer-den-Job-erreichbar",
+   "region": "Németország",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "sun",
+   "title": "Szabadságon is a telefont nézed? Tízből négy német dolgozó ünnepek alatt is elérhető",
+   "lead": "Egy német felmérés szerint a dolgozók kétharmada szabadságon lesz karácsony és újév között. Közülük tízből négy ilyenkor is elérhető a munkahelyének, főleg üzenetben, e-mailben vagy telefonon. Ez az arány évek óta csökken: 2019-ben még 71 százalék volt.",
+   "hu": "Ha te is nehezen kapcsolsz ki az ünnepek alatt, nem vagy egyedül, de egyre többen húznak határt. Még a szabadság előtt beszéld meg a csapatoddal, ki helyettesít, és állíts be egyértelmű automatikus válaszüzenetet.",
+   "related": [
+    "https://www.profession.hu/cikk/szabadsagon-vagy-igy-irj-profi-out-of-office-uzenetet",
+    "https://www.profession.hu/cikk/nyaralsz-de-a-fonokod-keres-igy-mondj-nemet-buntudat-nelkul"
+   ]
+  },
+  {
+   "id": "2026-12-17-usa-interjutol-ajanlatig-lassabb-felvetel",
+   "day": "2026-12-19",
+   "published": "2026-12-17",
+   "source": "HR Dive (Glassdoor)",
+   "url": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+   "region": "USA",
+   "topic": "Állások és toborzás",
+   "hu_score": 2,
+   "icon": "clock",
+   "stat": {
+    "value": "majdnem 20 nap",
+    "label": "ennyi idő telik el átlagosan az interjútól az állásajánlatig az USA-ban, negyedével több, mint 2016-ban"
+   },
+   "title": "Majdnem 20 napig tart az interjútól az ajánlatig: lassabb lett a felvétel",
+   "lead": "Egy amerikai elemzés 374 ezer olyan interjúélményt vizsgált, amely állásajánlattal végződött. Eszerint az interjútól az ajánlatig átlagosan majdnem 20 nap telik el, 26 százalékkal több, mint 2016-ban. Egyre ritkább az egy héten belüli ajánlat, és gyakoribb a két-négy hetes várakozás.",
+   "hu": "Ha interjú után napokig nem kapsz választ, az nem feltétlenül jelent elutasítást, egyszerűen lassabb lett a felvételi folyamat. Az interjú végén kérdezd meg, mikorra várható döntés, és addig ne állítsd le a többi jelentkezésedet.",
+   "related": [
+    "https://www.profession.hu/cikk/az-allasinterju-legfontosabb-temai",
+    "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+   ]
+  },
+  {
+   "id": "2026-12-18-irodai-nap-videohivasok-felmeres",
+   "day": "2026-12-19",
+   "published": "2026-12-18",
+   "source": "Fast Company",
+   "url": "https://www.fastcompany.com/91659880/nearly-half-of-employees-go-to-the-office-and-still-work-like-theyre-at-home",
+   "region": "USA",
+   "topic": "Munkahelyi élet",
+   "hu_score": 2,
+   "icon": "coffee",
+   "title": "Bemész az irodába, mégis képernyőn meetingelsz? Majdnem minden második dolgozó így jár",
+   "lead": "A New York-i jegybank kutatói 1835 diplomás amerikai dolgozót kérdeztek meg. Majdnem a felüknek egyetlen személyes csapatmegbeszélése sem volt az utolsó irodai napján. Tízből hétnél legalább egy csapattárs aznap nem volt bent.",
+   "hu": "Ha a bejárós napjaidon is egész nap videóhívásban ülsz, a közös irodai idő könnyen kárba vész. Javasold a csapatodnak, hogy a személyes megbeszéléseket tegyétek azokra a napokra, amikor mindannyian bent vagytok.",
+   "related": [
+    "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
+  {
+   "id": "2026-12-17-mi-elismeres-munkavallalok-felmeres",
+   "day": "2026-12-19",
+   "published": "2026-12-17",
+   "source": "HR Dive (Perceptyx)",
+   "url": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+   "region": "Globális",
+   "topic": "MI és a munkád",
+   "hu_score": 2,
+   "icon": "bot",
+   "title": "Attól tartasz, hogy az MI kapja az elismerést a munkádért? Sokan így vannak",
+   "lead": "Egy októberi nemzetközi felmérés 1378 dolgozót kérdezett meg Észak-Amerikában, Európában és Ausztráliában. Az MI-t használók közül tízből négynél is kevesebben mondják, hogy tudják, mit jelent ez a munkakörükre. Akik beleszólhatnak, mire fordítsák a megspórolt időt, sokkal elkötelezettebbek.",
+   "hu": "Ha MI-vel dolgozol, könnyen láthatatlanná válhat, mennyi saját ötlet és döntés van az eredményeid mögött. Az egyéni megbeszéléseken mondd el a vezetődnek, mi volt a te részed, és kérdezd meg, mire fordíthatod a felszabadult időt.",
+   "related": [
+    "https://www.profession.hu/cikk/a-fonokodnek-bizonyitasz-vagy-magadnak-a-ritka-elismeres-pszichologiaja",
+    "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk"
+   ]
+  },
   {
    "id": "2026-12-17-eurostat-berkoltseg-magyarorszag-8-szazalek",
    "day": "2026-12-18",
@@ -11,7 +128,6 @@
    "topic": "Munkaerőpiaci adatok",
    "hu_score": 3,
    "icon": "chart",
-   "featured": true,
    "title": "Magyarországon 8,1 százalékkal nőttek a bérköltségek, Ausztriában csak 2 százalékkal",
    "lead": "Az uniós statisztikai hivatal szerint a harmadik negyedévben egy év alatt 3,6 százalékkal nőtt az egy munkaórára jutó bérköltség az EU-ban. Magyarország 8,1 százalékkal a harmadik leggyorsabb volt Bulgária és Litvánia után. Ausztriában 2 százalék volt a növekedés, ez a legkisebb az unióban.",
    "hu": "Ha azon gondolkodsz, megéri-e Ausztriában dolgozni, jó tudni, hogy itthon jóval gyorsabban nőnek a bérköltségek, így lassan szűkülhet a különbség. Mielőtt döntesz, számold ki a kinti és az itthoni nettódat a bejárás és a lakhatás költségével együtt.",
