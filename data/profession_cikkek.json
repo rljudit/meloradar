@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "source": "https://www.profession.hu/allaskeresesi-tanacsok",
  "articles": [
+  {
+   "url": "https://www.profession.hu/cikk/kotelezo-jokedv-secret-santa-es-ceges-vacsora-mi-van-ha-neked-semmi-kedved-hozza",
+   "title": "Kötelező jókedv, Secret Santa és céges vacsora: mi van, ha neked semmi kedved hozzá?",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "munka-magánélet",
+    "elégedettség"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/onkentes-de-azert-illik-ott-lenni-igy-velekednek-a-magyar-munkavallalok-a-ceges-csapatepitokrol",
+   "title": "Önkéntes, de azért illik ott lenni – így vélekednek a magyar munkavállalók a céges csapatépítőkről",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "munka-magánélet",
+    "trend"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/munkaidonaptar-2027",
+   "title": "Munkaidőnaptár 2027",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "szabadság",
+    "munka-magánélet",
+    "munkajog"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/ne-a-kieges-legyen-az-idei-karacsonyi-ajandekod-4-hatar-amit-ideje-meghuznod",
+   "title": "Ne a kiégés legyen az idei karácsonyi ajándékod! 4 határ, amit ideje meghúznod",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "kiégés",
+    "munka-magánélet",
+    "szabadság",
+    "motiváció"
+   ]
+  },
+  {
+   "url": "https://www.profession.hu/cikk/10-jel-az-irodaban-amibol-rajossz-hogy-tenyleg-vege-a-nyarnak",
+   "title": "10 jel az irodában, amiből rájössz, hogy tényleg vége a nyárnak",
+   "rovat": "Karrierépítés",
+   "tags": [
+    "munkahelyi élet",
+    "szabadság",
+    "motiváció"
+   ]
+  },
   {
    "url": "https://www.profession.hu/cikk/sokan-uj-szakmara-vagyunk-megis-maradunk-miert-olyan-nehez-valtani",
    "title": "Sokan új szakmára vágyunk, mégis maradunk – miért olyan nehéz váltani?",
