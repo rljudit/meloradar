@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-19T06:55",
+ "updated": "2026-12-20T06:59",
  "articles": [
+  {
+   "id": "2026-12-18-nemet-cegek-felveteli-kedv-ifo-december",
+   "day": "2026-12-20",
+   "published": "2026-12-18",
+   "source": "Handelsblatt (ifo)",
+   "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kaum-neue-jobs-bei-deutschen-unternehmen/100278749.html",
+   "region": "Németország",
+   "topic": "Munkaerőpiaci adatok",
+   "hu_score": 3,
+   "icon": "trending-down",
+   "featured": true,
+   "title": "Kevesebb embert vennének fel a német cégek: decemberben tovább romlott a felvételi kedv",
+   "lead": "Egy német gazdaságkutató intézet havonta mintegy 9000 cég felvételi terveit méri. A mutatójuk decemberben 94,7-ről 93,4 pontra esett, már a második hónapja egymás után. A kutatók szerint a cégek előbb a meglévő kapacitásaikat használják ki jobban, és csak utána vesznek fel újakat.",
+   "hu": "Ha Németországban dolgozol vagy oda készülsz, a következő hetekben kevesebb új hirdetés jelenhet meg, és többen pályázhatnak egy-egy helyre. Állíts be állásértesítőt már most, és az önéletrajzodban emeld ki, mivel tudsz rögtön munkába állni.",
+   "related": [
+    "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra",
+    "https://www.profession.hu/cikk/oneletrajz-1x1"
+   ]
+  },
+  {
+   "id": "2026-12-18-uk-versenytilalmi-kikotes-konzultacio",
+   "day": "2026-12-20",
+   "published": "2026-12-18",
+   "source": "Personnel Today",
+   "url": "https://www.personneltoday.com/hr/consultation-launched-on-non-compete-clauses/",
+   "region": "Egyesült Királyság",
+   "topic": "Jogaid és szabályok",
+   "hu_score": 3,
+   "icon": "scale",
+   "title": "Versenytilalom a szerződésedben? A britek korlátoznák, meddig köthet a régi munkahely",
+   "lead": "Az Egyesült Királyságban konzultáció indult a munkaszerződések versenytilalmi és hasonló kikötéseiről. Szóba jöhet a felmondási idő és a kikötések törvényes felső határa, valamint kötelező ellentételezés a dolgozónak. Véleményt 2027. február 25-ig lehet küldeni, a változásokhoz új törvény kellene.",
+   "hu": "Ha Nagy-Britanniában dolgozol vagy ott írsz alá szerződést, egy versenytilalmi kikötés megnehezítheti, hogy hasonló céghez válts. Aláírás előtt nézd meg, mennyi ideig és milyen területen köt a kikötés, és kérdezz rá, jár-e érte ellentételezés.",
+   "related": [
+    "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+    "https://www.profession.hu/cikk/allast-keresel-munka-kozben-igy-csinald-hogy-ne-tudja-meg-az-egesz-iroda"
+   ]
+  },
+  {
+   "id": "2026-12-18-ausztria-munkanelkuli-jarulek-kis-keresetuek-2027",
+   "day": "2026-12-20",
+   "published": "2026-12-18",
+   "source": "Heute",
+   "url": "https://www.heute.at/s/neue-gehaltstabelle-so-viel-bleibt-teilzeitkraeften-120298706",
+   "region": "Ausztria",
+   "topic": "Munka külföldön",
+   "hu_score": 3,
+   "icon": "coins",
+   "stat": {
+    "value": "0,5 százalék",
+    "label": "munkanélküli-járulékot vonnak januártól a meglévő ausztriai állásokban havi bruttó 2327 euróig, eddig semmit"
+   },
+   "title": "Kisebb fizetésért dolgozol Ausztriában? Januártól a munkanélküli-járulék is lejöhet",
+   "lead": "Ausztriában januártól fokozatosan megszűnik, hogy a kis keresetűek kevesebb munkanélküli-biztosítási járulékot fizetnek. Meglévő állásban havi bruttó 2327 euróig eddig semmit sem vontak, jövőre 0,5 százalékot vonnak, új munkahelyen rögtön a teljes járulékot. Az adósávok emelése miatt viszont nagyjából bruttó 2250 eurótól több marad a kezedben.",
+   "hu": "Ha Ausztriában részmunkaidőben vagy kisebb bérért dolgozol, januártól kicsit kevesebb maradhat a kezedben, főleg ha nem kapsz béremelést. Vesd össze a decemberi és a januári bérpapírodat, és ha váltanál, számolj vele, hogy új munkahelyen rögtön a teljes járulékot vonják.",
+   "related": [
+    "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+   ]
+  },
+  {
+   "id": "2026-12-18-unnepi-jokedv-szinlelese-felmeres",
+   "day": "2026-12-20",
+   "published": "2026-12-18",
+   "source": "CPA Practice Advisor (Kickresume)",
+   "url": "https://www.cpapracticeadvisor.com/2026/12/18/gen-x-are-the-office-christmas-grinches-new-research-reveals/196422/",
+   "region": "Globális",
+   "topic": "Munkahelyi élet",
+   "hu_score": 1,
+   "icon": "mask",
+   "stat": {
+    "value": "tízből hat",
+    "label": "dolgozó érzi úgy egy nemzetközi felmérésben, hogy az ünnepek alatt vidámabbnak kell mutatnia magát, mint amilyen"
+   },
+   "title": "Ünnepek előtt jókedvet színlelsz a munkahelyen? Tízből hat dolgozó így érez",
+   "lead": "Egy karrieroldal novemberben és decemberben 813 dolgozót kérdezett meg a világ több pontján. Tízből hatan érzik úgy, hogy az ünnepek alatt vidámabbnak kell mutatniuk magukat, mint amilyenek. Majdnem minden negyedik szerint ez a nyomás folyamatos.",
+   "hu": "Ha az év végi hajtásban neked sincs kedved a vidám meetingekhez, nem vagy egyedül, és ettől még nem dolgozol rosszabbul. Szólj egy kollégádnak vagy a vezetődnek, ha túl sok a teher, és tervezz be legalább egy teljesen szabad napot.",
+   "related": [
+    "https://www.profession.hu/cikk/ceges-karacsonyi-buli-introvertaltkent-5-tulelesi-tipp",
+    "https://www.profession.hu/cikk/nem-a-fizetes-miatt-szenvednek-leginkabb-a-magyar-dolgozok-ez-a-harom-dolog-keseriti-meg-a-mindennapjaikat"
+   ]
+  },
   {
    "id": "2026-12-17-ausztria-kollektiv-szerzodesek-2027-beremeles",
    "day": "2026-12-19",
@@ -11,7 +91,6 @@
    "topic": "Fizetés és juttatások",
    "hu_score": 3,
    "icon": "coins",
-   "featured": true,
    "title": "Ausztriában dolgozol? Így nő jövőre a béred az egyes ágazatokban",
    "lead": "Ausztriában a legtöbb ágazatban már eldőlt, mennyivel nőnek jövőre a kollektív szerződésben rögzített bérek. A takarításban 3,6, a fuvarozásban és a vagyonvédelemben 3,3, a fémiparban 2,1 százalék az emelés. Az informatikai tanácsadásban nem nő a bér, de áprilistól heti 38,5 órára csökken a munkaidő.",
    "hu": "Ha Ausztriában dolgozol vagy oda készülsz, jó tudni, hogy az emelés ágazatonként eltér, és nem mindenhol januárban jön. Keresd meg a saját ágazatod kollektív szerződését, és a bérpapírodon nézd meg, valóban megkaptad-e az emelést.",
