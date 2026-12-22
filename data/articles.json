@@ -1,6 +1,145 @@
 {
-  "updated": "2026-12-21T08:40",
+  "updated": "2026-12-22T08:22",
   "articles": [
+    {
+      "id": "2026-12-20-lengyelorszag-108-ceg-leepites-bankok-szolgaltatokozpontok",
+      "day": "2026-12-22",
+      "published": "2026-12-20",
+      "source": "Infor.pl (Kadry)",
+      "url": "https://kadry.infor.pl/wiadomosci/7730277,raport-zwolnienia-grupowe-i-redukcje-zatrudnienia-w-2026-r-lista-108-firm.html",
+      "region": "Közép-Kelet-Európa",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "building",
+      "featured": true,
+      "title": "108 lengyel cég jelentett be leépítést idén, köztük bankok és szolgáltatóközpontok",
+      "lead": "Egy lengyel munkaügyi szaklap összegyűjtötte, mely cégeknél szűnnek meg állások 2026-ban Lengyelországban. A listán 108 cég szerepel, a bányászattól a kiskereskedelemig. Bankoknál és szolgáltatóközpontokban is több száz, néhol ezernél több állás érintett, sok helyen több évre elosztva.",
+      "hu": "Ha bankban, szolgáltatóközpontban vagy IT-cégnél dolgozol, a régióban zajló átszervezések itthon is érezhetők lehetnek. Nézd át, milyen készségeidre van kereslet más ágazatokban is, és ezekkel frissítsd az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+      ]
+    },
+    {
+      "id": "2026-12-21-nemetorszag-szenteste-munka-wsi",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "Reuters (onvista, WSI-tanulmány)",
+      "url": "https://www.onvista.de/news/2026/12-21-wsi-institut-jeder-zehnte-erwerbstaetige-arbeitet-an-heiligabend-nach-14-00-uhr-0-20-26595286",
+      "region": "Németország",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "clock",
+      "stat": {
+        "value": "24 százalék",
+        "label": "a német dolgozók közül ennyien dolgoznak szenteste délelőtt, délután kettő után már csak 10 százalék"
+      },
+      "title": "Németországban minden negyedik dolgozó szenteste délelőtt is dolgozik",
+      "lead": "Egy német kutatóintézet 5442 dolgozót kérdezett meg az ünnepi munkáról. Szenteste délelőtt 24 százalékuk dolgozik, délután kettő után már csak 10 százalék. A kereskedelemben, a logisztikában és a vendéglátásban jóval többen vannak munkában.",
+      "hu": "Ha a kereskedelemben vagy a logisztikában dolgozol, nem vagy egyedül azzal, hogy az ünnepek alatt is be kell menned. Nézd meg a munkaszerződésedben és a beosztásodban, milyen pótlék vagy szabadnap jár ezekre a napokra.",
+      "related": [
+        "https://www.profession.hu/cikk/munkaidonaptar-2027",
+        "https://www.profession.hu/cikk/ne-a-kieges-legyen-az-idei-karacsonyi-ajandekod-4-hatar-amit-ideje-meghuznod"
+      ]
+    },
+    {
+      "id": "2026-12-21-mi-hibak-javitasa-heti-orak-felmeres",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "PR Newswire (Alteryx-felmérés)",
+      "url": "https://www.prnewswire.com/news-releases/fixing-ai-mistakes-adds-hours-to-workers-weekly-workload-new-alteryx-research-finds-302971951.html",
+      "region": "Globális",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "stat": {
+        "value": "6,5 óra",
+        "label": "ennyit töltenek hetente az amerikai dolgozók az MI-eszközök hibáinak javításával, a britek 4,5 órát"
+      },
+      "title": "Heti 4,5–6,5 órát visz el a dolgozóktól, hogy kijavítsák az MI hibáit",
+      "lead": "Egy adatelemző cég 4000 amerikai és brit dolgozót kérdezett meg, akik rendszeresen használnak MI-t. Háromnegyedük szerint az MI gyorsabbá tette a munkáját. Közben az amerikaiak heti 6,5, a britek 4,5 órát töltenek az MI hibáinak javításával.",
+      "hu": "Ha a munkádban MI-t használsz, az ellenőrzés is a feladatod része, és ez időbe kerül. Egy héten át írd fel, mennyi időd megy el javításra, és ezt hozd szóba a vezetőddel, amikor a határidőkről egyeztettek.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod"
+      ]
+    },
+    {
+      "id": "2026-12-21-usa-elvart-fizetes-uj-allas-rekord",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "Kitco (Reuters, New York-i Fed)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/ny-fed-survey-finds-wage-needed-accept-new-job-record-high",
+      "region": "USA",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 2,
+      "icon": "coins",
+      "stat": {
+        "value": "90 016 dollár",
+        "label": "évi fizetés alatt nem vállalnának új állást átlagosan az amerikaiak novemberben, júliusban még 88 387 dollár volt ez a határ"
+      },
+      "title": "Rekordot döntött, mekkora fizetésért váltanának munkahelyet az amerikaiak",
+      "lead": "A New York-i jegybank felmérése szerint az amerikaiak átlagosan évi 90 016 dollár alatt nem fogadnának el új állást. Ez a legmagasabb érték a mérés 2014-es kezdete óta. A várt ajánlatok viszont kicsit csökkentek, így nő a távolság az elvárás és a valóság között.",
+      "hu": "Ha te is váltáson gondolkodsz, érdemes tudnod, mekkora fizetés alatt nem érné meg mozdulnod. Mielőtt jelentkezel, számold ki a saját alsó határodat, és az interjún ehhez képest tárgyalj.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-21-ev-vegi-bonusz-ritkabban-ertekelesek",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "Inc. (Glassdoor-elemzés)",
+      "url": "https://www.inc.com/bruce-crumley/glassdoor-found-a-43-percent-drop-in-holiday-bonus-mentions-thats-not-the-most-ominous-part/91458528",
+      "region": "USA",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 2,
+      "icon": "credit-card",
+      "title": "43 százalékkal ritkábban esik szó az év végi bónuszról az amerikai munkahelyi értékelésekben",
+      "lead": "Egy állásportál 18 millió munkahelyi értékelést elemzett 2012 és 2026 között. A karácsonyi bónuszt 43 százalékkal ritkábban említik, mint a 2021-es csúcson. Nőtt azoknak az értékeléseknek az aránya is, amelyek csökkentett bónuszról szólnak.",
+      "hu": "Ha nálad is szokás volt az év végi jutalom, idén jobb, ha nem építesz rá előre a költségvetésedben. Ha fontos neked, a következő értékelő beszélgetésen kérdezz rá, mitől függ a bónusz, és mi kerül írásba belőle.",
+      "related": [
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
+    {
+      "id": "2026-12-21-mi-kitett-allasok-fiatalok-19-szazalek",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/",
+      "region": "USA",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "users",
+      "title": "Az MI-nek kitett amerikai állásokban 19 százalékkal kevesebb a fiatal a vártnál",
+      "lead": "Egy amerikai egyetemi kutatás a 22–25 évesek foglalkoztatását vizsgálta. Az MI-nek leginkább kitett munkakörökben 19 százalékkal kevesebben dolgoznak, mint amennyi a többi állás alapján várható lenne. Egy éve ez a különbség 15 százalék volt, és a kutatók szerint ez nem bizonyítja, hogy az MI az ok.",
+      "hu": "Ha pályakezdő vagy, az irodai belépő állásokért nagyobb lehet a verseny, és már az elején többet várhatnak tőled. Az önéletrajzodban mutasd meg, hol hoztál már önálló döntést, vagy hol vittél végig egy kisebb projektet.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-21-del-korea-munka-nelkuli-fiatalok-nyolc-ev",
+      "day": "2026-12-22",
+      "published": "2026-12-21",
+      "source": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/economy/2026/12/21/broken-job-ladder-162-percent-jobless-for-eight-straight",
+      "region": "Ázsia",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 1,
+      "icon": "chart",
+      "title": "Dél-Koreában a munka nélkül maradt fiatalok 16,2 százaléka nyolc év múlva sem dolgozott",
+      "lead": "A dél-koreai statisztikai hivatal adóadatok alapján követte a 22–39 évesek pályáját 2017 és 2024 között. A 2017-ben munka nélkül lévők 16,2 százalékának nyolc éven át nem volt munkából származó jövedelme. Egy év kihagyás után 36,5 százalékuk talált munkát, hét év után már csak 13,4 százalékuk.",
+      "hu": "Ha most keresel munkát, ez is mutatja, hogy a hosszú kihagyás után egyre nehezebb visszatérni. Ne csak a tökéletes állásra várj: jelentkezz átmeneti vagy részmunkaidős helyekre is, hogy ne nőjön a kihagyás az önéletrajzodban.",
+      "related": [
+        "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
     {
       "id": "2026-12-18-mi-jelentkezesek-szemelyes-interju-ajanlas",
       "day": "2026-12-21",
@@ -47,7 +186,6 @@
       "topic": "Munkahelyi élet",
       "hu_score": 2,
       "icon": "calendar",
-      "featured": true,
       "title": "Tízből kilenc cég megtartotta a négynapos hetet, miután legalább egy évig kipróbálta",
       "lead": "Egy amerikai közgazdász kutatócsoportja olyan cégeket kérdezett meg, amelyek legalább egy éve négynapos héttel dolgoznak. Tízből kilencnél ma is ez a rend, bár a kutatásvezető szerint az arány kicsit túlzó lehet. Nagy-Britanniában 2026 januárjáig 253 munkáltató vezette be hivatalosan, egy évvel korábban még 200.",
       "hu": "Ha a rugalmasabb munkaidő fontosabb neked egy kisebb fizetésemelésnél, jó hír, hogy ahol kipróbálták, ott többnyire maradt is. Interjún kérdezz rá, milyen rugalmas munkaidős lehetőségek vannak, és bekerülhet-e ez a szerződésedbe.",
