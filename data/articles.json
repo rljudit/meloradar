@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-22T08:22",
+  "updated": "2026-12-23T08:20",
   "articles": [
+    {
+      "id": "2026-12-22-eu-munkavallalasi-mobilitas-digitalis-tb-igazolas",
+      "day": "2026-12-23",
+      "published": "2026-12-22",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/faster-fairer-recognition-of-social-rights-and-skills-the-eus-plan-to-boost-cross-border-l",
+      "region": "Európa",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "plane",
+      "featured": true,
+      "title": "Digitális tb-igazolás és gyorsabb diplomaelismerés jöhet, ha másik EU-országban dolgozol",
+      "lead": "Az Európai Bizottság öt javaslatból álló csomaggal könnyítené a más uniós országban vállalt munkát. A társadalombiztosítási papírok, például az A1-igazolás, digitálisan, egy uniós e-tárcában is elérhetők lennének. A szakmák elismerése is gyorsulna: a gyógytornászoknál négy hónap helyett 11 hét lehetne.",
+      "hu": "Ha kint dolgozol vagy kiküldetésre mész, most még sokszor papírokkal és hosszú várakozással jár az ügyintézés, ezen könnyíthet a csomag. Amíg nem fogadják el, gyűjtsd össze a diplomád, az A1-igazolásod és az egészségbiztosítási kártyád másolatát egy helyre.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-23-nemetorszag-hatarozott-ideju-szerzodes-fiatalok-dgb",
+      "day": "2026-12-23",
+      "published": "2026-12-23",
+      "source": "FinanzNachrichten.de (dts, DGB-Index Gute Arbeit)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70453884-dgb-index-jeder-dritte-beschaeftigte-unter-25-ist-befristet-003.htm",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "file-text",
+      "stat": {
+        "value": "34 százalék",
+        "label": "a 25 év alatti német dolgozók közül ennyien dolgoznak határozott idejű szerződéssel, az összes dolgozónál csak 7 százalék"
+      },
+      "title": "Németországban minden harmadik 25 év alatti dolgozó határozott idejű szerződéssel dolgozik",
+      "lead": "A német szakszervezeti szövetség közel 28 ezer dolgozót kérdezett meg 2022 és 2026 között. Az összes dolgozó 7 százaléka van határozott idejű szerződésen, a 25 év alattiak 34 százaléka. Közülük kétszer annyian aggódnak gyakran a jövőjük miatt, mint a határozatlan idejű szerződéssel dolgozók.",
+      "hu": "Ha pályakezdőként Németországban vállalnál munkát, nagy eséllyel először te is határozott idejű szerződést kapsz. Nézd meg, meddig szól a szerződésed, és a lejárat előtt pár hónappal kérdezz rá, van-e esély a meghosszabbításra.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-22-uk-masodik-allas-rekord-1-4-millio",
+      "day": "2026-12-23",
+      "published": "2026-12-22",
+      "source": "Personnel Today (Work Foundation)",
+      "url": "https://www.personneltoday.com/hr/record-number-in-second-jobs/",
+      "region": "Egyesült Királyság",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "briefcase",
+      "stat": {
+        "value": "1,4 millió",
+        "label": "brit dolgozónak van második állása, ez 23 éve a legmagasabb arány: minden 25. dolgozó"
+      },
+      "title": "Rekordszámú, 1,4 millió brit dolgozónak van második állása is",
+      "lead": "Egy brit egyetemi kutatóintézet a statisztikai hivatal adataiból számolta ki, hogy minden 25. dolgozónak van második munkája. Felük a fő állásában is teljes munkaidőben dolgozik. Majdnem minden negyedik heti 48 óránál többet dolgozik a két munkával együtt.",
+      "hu": "Ha te is mellékállást vállalnál a fizetésed mellé, nem vagy egyedül, de a több munka könnyen elviheti a pihenőidődet. Mielőtt igent mondasz, számold össze a heti óráidat, és nézd meg, mit ír a szerződésed a mellékállásról.",
+      "related": [
+        "https://www.profession.hu/cikk/megbizasi-szerzodes-szabalyok-adozas-kockazatok",
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod"
+      ]
+    },
+    {
+      "id": "2026-12-22-usa-mernoki-allashirdetesek-indeed-december",
+      "day": "2026-12-23",
+      "published": "2026-12-22",
+      "source": "Indeed Hiring Lab",
+      "url": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/",
+      "region": "USA",
+      "topic": "Állások és toborzás",
+      "hu_score": 2,
+      "icon": "trending-up",
+      "title": "Majdnem másfélszer annyi gépészmérnöki hirdetés van Amerikában, mint egy éve",
+      "lead": "Egy állásportál kutatóintézete szerint az amerikai álláshirdetések száma 5,3 százalékkal nőtt egy év alatt. A leggyorsabban a gépész-, ipari és villamosmérnöki hirdetések szaporodtak, 36–46 százalékkal. A médiában, a turizmusban és az irodai asszisztensi munkákban viszont tovább csökken a kínálat.",
+      "hu": "Ha műszaki végzettséged van, ez is mutatja, hogy a mérnöki tudásra nő a kereslet, és ez a trend Európában is érezhető lehet. Az önéletrajzodban konkrét projektekkel és eszközökkel mutasd meg a műszaki tapasztalatodat.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/ehhez-keves-vagyok-biztos-igy-olvasd-az-allashirdetesek-elvarasait"
+      ]
+    },
     {
       "id": "2026-12-20-lengyelorszag-108-ceg-leepites-bankok-szolgaltatokozpontok",
       "day": "2026-12-22",
@@ -11,7 +92,6 @@
       "topic": "Állások és toborzás",
       "hu_score": 3,
       "icon": "building",
-      "featured": true,
       "title": "108 lengyel cég jelentett be leépítést idén, köztük bankok és szolgáltatóközpontok",
       "lead": "Egy lengyel munkaügyi szaklap összegyűjtötte, mely cégeknél szűnnek meg állások 2026-ban Lengyelországban. A listán 108 cég szerepel, a bányászattól a kiskereskedelemig. Bankoknál és szolgáltatóközpontokban is több száz, néhol ezernél több állás érintett, sok helyen több évre elosztva.",
       "hu": "Ha bankban, szolgáltatóközpontban vagy IT-cégnél dolgozol, a régióban zajló átszervezések itthon is érezhetők lehetnek. Nézd át, milyen készségeidre van kereslet más ágazatokban is, és ezekkel frissítsd az önéletrajzod.",
