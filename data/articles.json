@@ -1,6 +1,163 @@
 {
-  "updated": "2026-12-23T08:20",
+  "updated": "2026-12-24T08:22",
   "articles": [
+    {
+      "id": "2026-12-23-nemet-munkaeropiac-2027-iab-agazatok",
+      "day": "2026-12-24",
+      "published": "2026-12-23",
+      "source": "WirtschaftsWoche (IAB)",
+      "url": "https://wiwo.de/politik/konjunktur/arbeitsmarkt-2027-herausforderungen-und-chancen-im-interview-mit-enzo-weber/100278039.html",
+      "region": "Németország",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "trending-up",
+      "featured": true,
+      "title": "Ápolás, egészségügy és IT: ezekben nő a munka Németországban 2027-ben",
+      "lead": "A német munkaerőpiaci kutatóintézet közgazdásza szerint a munkanélküliség a csúcs közelében van, de 2027-ben sem csökken érezhetően. Az ápolásban, az egészségügyben, a közigazgatásban és az IT-ban nő az állások száma. Az autóiparban és a gépgyártásban viszont tovább fogy a munka.",
+      "hu": "Ha Németországban dolgoznál vagy már kint vagy, nem mindegy, melyik ágazatban keresel: a növekvő területeken több esélyed lehet. Nézd meg, a tapasztalatod melyik feltörekvő ágazatban hasznosítható, és ehhez igazítsd az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-23-lengyel-munkanelkuliseg-november-allasajanlatok",
+      "day": "2026-12-24",
+      "published": "2026-12-23",
+      "source": "CEO.com.pl (GUS)",
+      "url": "https://ceo.com.pl/bezrobocie-w-polsce-listopad-2026",
+      "region": "Közép-Kelet-Európa",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "chart",
+      "stat": {
+        "value": "40,2 százalék",
+        "label": "ennyivel több állásajánlatot regisztráltak novemberben a lengyel munkaügyi hivatalok, mint egy évvel korábban"
+      },
+      "title": "Lengyelországban több a tartósan munka nélküli, de 40 százalékkal több az állásajánlat",
+      "lead": "Lengyelországban novemberben 5,8 százalék volt a munkanélküliség, ugyanannyi, mint októberben. A munka nélkül lévők több mint fele már tartósan keres munkát. Közben a hivatalokban regisztrált állásajánlatok száma 40 százalékkal nőtt egy év alatt.",
+      "hu": "Ha régóta keresel munkát, a lengyel adatok is mutatják, hogy minél tovább tart a keresés, annál nehezebb visszajutni. Tűzz ki magadnak heti célt, például három célzott jelentkezést, és mindegyikhez igazítsd az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-12-23-erfurt-logisztikai-kozpont-bezaras-dolgozok",
+      "day": "2026-12-24",
+      "published": "2026-12-23",
+      "source": "dpa-AFX (finanzen.net)",
+      "url": "https://finanzen.net/nachricht/aktien/stellenabbau-zalando-aktie-mit-plus-arbeitsagentur-zieht-bilanz-nach-schliessung-des-logistikzentrums-erfurt-00-16130268",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "truck",
+      "title": "Bezárt egy 2700 fős német logisztikai központ: három hónap alatt ötszázan találtak új munkát",
+      "lead": "A Zalando szeptember végén zárta be erfurti logisztikai központját, ez mintegy 2700 dolgozót érintett. A német munkaügyi hivatal szerint eddig körülbelül 500-an találtak új állást, százan képzésbe kezdtek. Mintegy százan visszaköltöztek a hazájukba, 112-en pedig a cég új telephelyére mentek.",
+      "hu": "Ha külföldön raktárban vagy logisztikában dolgozol, egy telephely bezárásakor gyorsan kell döntened: maradsz, költözöl vagy hazajössz. Már most nézd meg, milyen segítséget ad a helyi munkaügyi hivatal, és tartsd naprakészen az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+      ]
+    },
+    {
+      "id": "2026-12-24-karacsonyi-idenymunka-uk-europa-indeed",
+      "day": "2026-12-24",
+      "published": "2026-12-24",
+      "source": "Euronews (Indeed Hiring Lab)",
+      "url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too",
+      "region": "Európa",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "calendar",
+      "title": "Novemberben csúcsra futott a karácsonyi idénymunka a briteknél, decemberre már elfogyott",
+      "lead": "Az Egyesült Királyságban november közepén az álláshirdetések 2 százaléka volt karácsonyi idénymunka, ez legalább 2018 óta a legtöbb. December elejére ez 0,5 százalékra esett. A legjobban fizető idénymunka órabére 17,84 font, a többségé 12,71 és 13,66 font között van.",
+      "hu": "Ha jövőre ünnepi idénymunkát vállalnál külföldön, a jelentkezést már október–novemberben el kell kezdened, decemberben késő. Állíts be állásértesítőt kora ősszel, és számold ki, mennyi marad az órabérből a szállás után.",
+      "related": [
+        "https://www.profession.hu/cikk/egyszerusitett-foglalkoztatas-2026-minden-fontos-szabaly-egy-helyen",
+        "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra"
+      ]
+    },
+    {
+      "id": "2026-12-22-indeed-mi-hasznalat-munkahelyen-53-szazalek",
+      "day": "2026-12-24",
+      "published": "2026-12-23",
+      "source": "MakerStations (Indeed Hiring Lab)",
+      "url": "https://www.makerstations.io/indeed-survey-workplace-ai-use-climbs-to-53-as-job-loss-worries-grow/",
+      "region": "Globális",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "stat": {
+        "value": "53 százalék",
+        "label": "a dolgozók közül ennyien használnak rendszeresen MI-t a munkájukban nyolc országban, egy éve még 44 százalék"
+      },
+      "title": "Már minden második dolgozó használ MI-t, de a fiatalok harmada félti miatta az állását",
+      "lead": "Egy állásportál kutatóintézete nyolc országban, köztük Németországban, több mint 82 ezer embert kérdezett meg. Rendszeresen már 53 százalékuk használ MI-t a munkájában, egy éve még 44 százalék. A 18–24 évesek 37 százaléka tart attól, hogy az MI miatt elveszíti az állását.",
+      "hu": "Ha te is használsz MI-t, nem vagy egyedül, és a jó használat inkább előny lehet egy interjún. Írd össze, milyen feladatokban segít neked, és ezt konkrét példával tedd bele az önéletrajzodba.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-22-wef-munka-2026-ot-tortenet-tapasztalat",
+      "day": "2026-12-24",
+      "published": "2026-12-22",
+      "source": "World Economic Forum",
+      "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-work-2026-five-stories-that-shaped-employment",
+      "region": "Globális",
+      "topic": "Karrier és tanulás",
+      "hu_score": 2,
+      "icon": "graduation",
+      "title": "2032-re a cégek majdnem kétharmada inkább a tapasztalatodat nézi, mint a diplomád",
+      "lead": "A Világgazdasági Fórum összegezte, mi formálta 2026-ban a munka világát. Felmérésük szerint 2032-re a munkáltatók 64 százaléka főleg a munkatapasztalat alapján választ jelöltet, és csak 23 százalék a diploma alapján. A szűkülő munkakörökből a váltások hatvan százaléka teljesen más szakmába vezet.",
+      "hu": "Ha pályakezdő vagy vagy szakmát váltanál, a gyakorlati tapasztalat egyre többet érhet a papírnál. Nézd át az önéletrajzod, és minden munkahelynél írj konkrét eredményt, ne csak feladatokat.",
+      "related": [
+        "https://www.profession.hu/cikk/minden-masodik-munkavallalo-valtott-mar-palyat-es-tobb-mint-a-feluk-maradt-volna-magasabb-fizetesert",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-23-usa-szakmunkak-kereslet-1-7-millio",
+      "day": "2026-12-24",
+      "published": "2026-12-23",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/23/skilled-trades-2026-recap-growing-demand-weak-supply-six-figure-job-opportunities-fortune-500-investment-electricans-plumbers/",
+      "region": "USA",
+      "topic": "Állások és toborzás",
+      "hu_score": 2,
+      "icon": "factory",
+      "title": "Évente 1,7 millió szakmunkás kellene Amerikában, de kevesen fejezik be a képzést",
+      "lead": "Egy amerikai szakmai szövetség szerint 2034-ig évente 1,7 millió szakmunkás-állás nyílik meg, például villanyszerelőknek és vízszerelőknek. A tanoncképzést kezdők kevesebb mint fele fejezi be a programot. Az építőiparban 2027-ben 456 ezer új dolgozóra lenne szükség.",
+      "hu": "Ha kétkezi szakmában dolgozol vagy ilyet tanulnál, a szakemberhiány itthon és Európában is erősítheti a helyzeted. Nézd meg, milyen vizsgát vagy tanúsítványt tehetsz le, amivel jobb fizetést kérhetsz.",
+      "related": [
+        "https://www.profession.hu/cikk/sokan-uj-szakmara-vagyunk-megis-maradunk-miert-olyan-nehez-valtani",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
+    {
+      "kind": "trend",
+      "id": "2026-12-16-trend-festive-fatigue-unnepi-kimerultseg",
+      "day": "2026-12-24",
+      "published": "2026-12-16",
+      "source": "ChannelLife UK (EcoOnline, Sapio Research)",
+      "url": "https://channellife.co.uk/story/uk-workers-fear-festive-fatigue-as-employers-lag-on-action",
+      "region": "Egyesült Királyság",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "battery_low",
+      "term": "Festive fatigue",
+      "term_hu": "ünnepi kimerültség",
+      "title": "Hajrá az év végén, beteg kollégák, ünnepi teendők: ez az ünnepi kimerültség",
+      "what": "Decemberben egyszerre jön az év végi hajrá, a hiányzó kollégák munkája és az otthoni készülődés. A végére sokan már csak vánszorognak.",
+      "data": "Egy brit felmérésben a dolgozók 57 százaléka, vagyis majdnem hat a tízből tart az ünnepi kimerültségtől. Tízből négyen már fáradtságot vagy koncentrációs gondot éreztek, és minden harmadik gyakran túlórázik (EcoOnline, Sapio Research, 750 dolgozó és 250 vezető).",
+      "hu": "Ha te is csak a szabadság első napjára vársz, nem vagy egyedül. Az ünnepek után írd össze, mi terhelt a legjobban, és januárban beszéld meg a vezetőddel, hogyan oszthatnátok el jövőre jobban a feladatokat.",
+      "related": [
+        "https://www.profession.hu/cikk/ne-a-kieges-legyen-az-idei-karacsonyi-ajandekod-4-hatar-amit-ideje-meghuznod",
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod"
+      ]
+    },
     {
       "id": "2026-12-22-eu-munkavallalasi-mobilitas-digitalis-tb-igazolas",
       "day": "2026-12-23",
@@ -11,7 +168,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "plane",
-      "featured": true,
       "title": "Digitális tb-igazolás és gyorsabb diplomaelismerés jöhet, ha másik EU-országban dolgozol",
       "lead": "Az Európai Bizottság öt javaslatból álló csomaggal könnyítené a más uniós országban vállalt munkát. A társadalombiztosítási papírok, például az A1-igazolás, digitálisan, egy uniós e-tárcában is elérhetők lennének. A szakmák elismerése is gyorsulna: a gyógytornászoknál négy hónap helyett 11 hét lehetne.",
       "hu": "Ha kint dolgozol vagy kiküldetésre mész, most még sokszor papírokkal és hosszú várakozással jár az ügyintézés, ezen könnyíthet a csomag. Amíg nem fogadják el, gyűjtsd össze a diplomád, az A1-igazolásod és az egészségbiztosítási kártyád másolatát egy helyre.",
