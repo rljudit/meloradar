@@ -1,6 +1,65 @@
 {
-  "updated": "2026-12-24T08:22",
+  "updated": "2026-12-25T08:14",
   "articles": [
+    {
+      "id": "2026-12-23-uk-cegek-letszambovites-lloyds-december",
+      "day": "2026-12-25",
+      "published": "2026-12-23",
+      "source": "Lloyds Business Barometer (EuropaWire)",
+      "url": "https://news.europawire.eu/lloyds-business-barometer-shows-uk-confidence-rising-to-46-as-firms-plan-to-expand-in-2027/2026/12/23/23/56/03/197149/",
+      "region": "Egyesült Királyság",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "trending-up",
+      "featured": true,
+      "title": "Minden második brit cég bővítené a létszámát jövőre, egyre kevesebben építenének le",
+      "lead": "Egy brit bank havi felmérése szerint decemberben a cégek 53 százaléka tervezte, hogy a következő évben több embert foglalkoztat. Létszámcsökkentéssel csak 17 százalékuk számol, négy ponttal kevesebb, mint novemberben. A felmérésben 1200 brit cég vett részt.",
+      "hu": "Ha jövőre az Egyesült Királyságban keresnél munkát, a cégek bővítési kedve jó hír lehet neked. Már januárban frissítsd az angol nyelvű önéletrajzod, és állíts be állásértesítőt a szakmádra.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-23-nemet-minimalber-adomentes-resz-januar-2027",
+      "day": "2026-12-25",
+      "published": "2026-12-23",
+      "source": "The Local Germany",
+      "url": "https://www.thelocal.de/20261223/everything-that-changes-in-germany-in-january-2027",
+      "region": "Németország",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 3,
+      "icon": "coins",
+      "stat": {
+        "value": "14,60 euró",
+        "label": "lesz januártól a bruttó minimális órabér Németországban, 70 centtel több, mint idén"
+      },
+      "title": "Németországban dolgozol? Januártól 14,60 euró a minimálbér, és nőhet az adómentes rész",
+      "lead": "Németországban január 1-jétől bruttó 14,60 euróra nő a minimális órabér, eddig 13,90 euró volt. Teljes munkaidőben ez nagyjából havi 121 euró pluszt jelent bruttóban. Az adómentes jövedelemrész a tervek szerint évi 12 564 euróra nő, de ezt még nem hagyták jóvá véglegesen.",
+      "hu": "Ha Németországban minimálbérhez közeli fizetésért dolgozol, januártól kicsit több pénz érkezhet a számládra. Vesd össze a decemberi és a januári bérpapírodat, és ha nem látod az emelést, kérdezz rá a bérszámfejtésen.",
+      "related": [
+        "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+        "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+      ]
+    },
+    {
+      "id": "2026-12-23-usa-felveteli-rata-melyponton-revelio-2026",
+      "day": "2026-12-25",
+      "published": "2026-12-23",
+      "source": "Revelio Labs",
+      "url": "https://www.reveliolabs.com/blog/job-market-trends-2026-month-by-month",
+      "region": "USA",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 1,
+      "icon": "chart",
+      "title": "Amerikában ritkán vesznek fel és ritkán mennek el: mélyponton a felvételi kedv",
+      "lead": "Egy munkaerőpiaci elemzőcég összesítette, milyen volt 2026 az amerikai munkapiacon. A felvételi ráta májusban 20,0 százalékra esett, ez az adatsor mélypontja, 2021 végén még 35,3 százalék volt. Közben a hirdetésekben megadott átlagfizetés egy év alatt 8,4 százalékkal nőtt.",
+      "hu": "Ha váltani készülsz, számíts rá, hogy kevesebb a mozgás, így egy-egy jó állásra többen jelentkezhetnek. Jelentkezés előtt igazítsd az önéletrajzod a hirdetéshez, és írd bele a mérhető eredményeidet.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
     {
       "id": "2026-12-23-nemet-munkaeropiac-2027-iab-agazatok",
       "day": "2026-12-24",
@@ -11,7 +70,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "trending-up",
-      "featured": true,
       "title": "Ápolás, egészségügy és IT: ezekben nő a munka Németországban 2027-ben",
       "lead": "A német munkaerőpiaci kutatóintézet közgazdásza szerint a munkanélküliség a csúcs közelében van, de 2027-ben sem csökken érezhetően. Az ápolásban, az egészségügyben, a közigazgatásban és az IT-ban nő az állások száma. Az autóiparban és a gépgyártásban viszont tovább fogy a munka.",
       "hu": "Ha Németországban dolgoznál vagy már kint vagy, nem mindegy, melyik ágazatban keresel: a növekvő területeken több esélyed lehet. Nézd meg, a tapasztalatod melyik feltörekvő ágazatban hasznosítható, és ehhez igazítsd az önéletrajzod.",
