@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-25T08:14",
+  "updated": "2026-12-26T08:13",
   "articles": [
+    {
+      "id": "2026-12-25-nemet-nagyvallalatok-64-ezer-allas-ey",
+      "day": "2026-12-26",
+      "published": "2026-12-25",
+      "source": "EY Deutschland",
+      "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-top-100-unternehmen-deutschland-2026",
+      "region": "Németország",
+      "topic": "Állások és toborzás",
+      "hu_score": 3,
+      "icon": "trending-down",
+      "featured": true,
+      "title": "64 ezerrel kevesebben dolgoznak a legnagyobb német cégeknél, az autóipar a legnehezebb terep",
+      "lead": "Egy tanácsadó cég elemzése szerint a 100 legnagyobb tőzsdei német vállalatnál egy év alatt mintegy 64 ezer állás szűnt meg világszerte. Az autóiparban több mint minden huszadik munkahely eltűnt, a kiskereskedelem viszont bővült. Az elemző szerint a cégek óvatosan vesznek fel, ezért a pályakezdőknek most nehezebb.",
+      "hu": "Ha német autóipari cégnél vagy beszállítónál dolgozol itthon vagy kint, figyeld, merre mozdul a létszám a te területeden. Nézd át, milyen tudásod vihető át egy bővülő ágazatba, és ehhez igazítsd az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-25-uk-indokolatlan-elbocsatas-hat-honap-2027",
+      "day": "2026-12-26",
+      "published": "2026-12-25",
+      "source": "Brit Brief (gov.uk)",
+      "url": "https://britbrief.co.uk/business/employment/new-uk-workers-rights-law-takes-effect-january-1.html",
+      "region": "Egyesült Királyság",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "scale",
+      "stat": {
+        "value": "6 hónap",
+        "label": "munkaviszony után védett vagy januártól az indokolatlan elbocsátás ellen a brit munkahelyeken, eddig két év kellett"
+      },
+      "title": "Brit munkahelyen januártól már fél év után védett vagy az indokolatlan elbocsátás ellen",
+      "lead": "Az Egyesült Királyságban január 1-jétől már hat hónap munkaviszony után panaszt tehetsz, ha szerinted indok nélkül bocsátottak el. Eddig ehhez két év kellett. A kártérítés felső határa is megszűnik, Észak-Írországra viszont nem vonatkozik a változás.",
+      "hu": "Ha nemrég kezdtél brit munkahelyen, januártól jóval hamarabb kapsz védelmet egy váratlan elbocsátással szemben. Jegyezd fel a munkába lépésed pontos dátumát, és őrizd meg a szerződésedet és a fontosabb leveleket.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/vegkielegites-2026-ban-mikor-jar-mennyi-az-osszege-es-mennyi-marad-belole-nettoban"
+      ]
+    },
+    {
+      "id": "2026-12-26-svajci-ingazok-berkulonbseg-felmeres",
+      "day": "2026-12-26",
+      "published": "2026-12-26",
+      "source": "Frontaliere Ticino (OCST–CISL-felmérés)",
+      "url": "https://frontaliereticino.ch/en/cross-border-articles/cross-border-worker-conditions/",
+      "region": "Svájc",
+      "topic": "Munka külföldön",
+      "hu_score": 2,
+      "icon": "plane",
+      "stat": {
+        "value": "55,6 százalék",
+        "label": "a felmérésben válaszoló svájci ingázók közül ennyien érzik úgy, hogy kevesebbet keresnek egy helyi kollégánál"
+      },
+      "title": "Minden második külföldre ingázó úgy érzi, kevesebbet keres a helyi kollégáinál",
+      "lead": "Egy svájci és olasz szakszervezeti felmérésben több mint 1500, Svájcba járó olasz ingázó válaszolt, többségük szakszervezeti tag. Tízből hét elégedett a fizetésével, de több mint a felük úgy érzi, kevesebbet kap egy helyinél ugyanazért a munkáért. Ahol nincs kollektív szerződés, ott többen érzik így.",
+      "hu": "Ha Ausztriába vagy más szomszédos országba ingázol, ismerős lehet, hogy jó fizetés mellett is kevesebbnek érzed magad a helyieknél. Nézd meg, melyik kollektív szerződés vonatkozik rád, és vesd össze a bértábláját a saját besorolásoddal.",
+      "related": [
+        "https://www.profession.hu/cikk/minden-amit-a-bertranszparenciarol-munkavallalokent-tudni-erdemes",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
     {
       "id": "2026-12-23-uk-cegek-letszambovites-lloyds-december",
       "day": "2026-12-25",
@@ -11,7 +74,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "trending-up",
-      "featured": true,
       "title": "Minden második brit cég bővítené a létszámát jövőre, egyre kevesebben építenének le",
       "lead": "Egy brit bank havi felmérése szerint decemberben a cégek 53 százaléka tervezte, hogy a következő évben több embert foglalkoztat. Létszámcsökkentéssel csak 17 százalékuk számol, négy ponttal kevesebb, mint novemberben. A felmérésben 1200 brit cég vett részt.",
       "hu": "Ha jövőre az Egyesült Királyságban keresnél munkát, a cégek bővítési kedve jó hír lehet neked. Már januárban frissítsd az angol nyelvű önéletrajzod, és állíts be állásértesítőt a szakmádra.",
