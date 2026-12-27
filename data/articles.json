@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-26T08:13",
+  "updated": "2026-12-27T08:13",
   "articles": [
+    {
+      "id": "2026-12-26-nemet-ipar-142-ezer-allas-oktober",
+      "day": "2026-12-27",
+      "published": "2026-12-26",
+      "source": "MS Aktuell (BDI, Destatis)",
+      "url": "https://ms-aktuell.de/welt/industrieproduktion-2027-jobs-26-12-2026",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "factory",
+      "featured": true,
+      "title": "142 ezerrel kevesebben dolgoznak a német iparban egy év alatt, a járműgyártásban a legtöbben",
+      "lead": "Októberben mintegy 5,28 millióan dolgoztak a legalább 50 fős német ipari cégeknél, 2,6 százalékkal kevesebben, mint egy éve. A legtöbb munkahely a járműgyártásban, a fémiparban és a gépgyártásban szűnt meg. A gépgyártók szövetsége jövőre már 3 százalékos termelésbővülést vár.",
+      "hu": "Ha a járműiparban vagy a gépgyártásban dolgozol, most jó alkalom átnézni, mennyire keresett a tudásod más ágazatokban is. Frissítsd az önéletrajzod, és emeld ki benne a gépes, minőségügyi vagy karbantartási tapasztalatodat.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-25-ausztria-ams-visszafizetes-szabalyok-2027",
+      "day": "2026-12-27",
+      "published": "2026-12-25",
+      "source": "Heute.at",
+      "url": "https://www.heute.at/s/ganz-neue-ams-regeln-gelten-ab-jaenner-in-oesterreich-120301854",
+      "region": "Ausztria",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "coins",
+      "stat": {
+        "value": "135 millió euró",
+        "label": "fizet vissza januárban automatikusan az osztrák munkaügyi központ több mint 100 ezer embernek"
+      },
+      "title": "Januárban 100 ezernél több ember kap automatikusan pénzt az osztrák munkaügyi központtól",
+      "lead": "Ausztriában egy bírósági döntés szerint a kis keresetűek munkanélküli-ellátását túl alacsonyra számolták. Januárban ezért mintegy 135 millió eurót fizetnek vissza, kérelem nélkül. 2027-től viszont nem kap munkanélküli-ellátást, aki már jogosult a korai, úgynevezett korridornyugdíjra.",
+      "hu": "Ha Ausztriában dolgoztál, és az elmúlt években kis kereset után kaptál munkanélküli-ellátást, januárban pénz érkezhet a számládra. Figyeld a bankszámlád, és őrizd meg a munkaügyi központ leveleit, ha kérdésed lenne.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-26-nemetorszag-munkaeropiac-2027-nyugdijba-vonulok",
+      "day": "2026-12-27",
+      "published": "2026-12-26",
+      "source": "WirtschaftsWoche",
+      "url": "https://www.wiwo.de/politik/deutschland/arbeitsmarkt-prognose-kommt-2027-der-aufschwung-auf-dem-jobmarkt/100277590.html",
+      "region": "Németország",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "users",
+      "stat": {
+        "value": "közel 20 millió",
+        "label": "német dolgozó éri el a nyugdíjkorhatárt a 2030-as évek közepéig"
+      },
+      "title": "Németországban tíz év alatt több mint 4 millió dolgozó hiányozhat, 2027 mégis lassú lesz",
+      "lead": "A kölni IW gazdaságkutató intézet szerint 2027-ben nem nő érezhetően a foglalkoztatás, és 3 millió fölött marad a munka nélkül lévők száma. Közben a 2030-as évek közepéig majdnem 20 millió idősebb dolgozó éri el a nyugdíjkorhatárt. Emiatt hosszabb távon több mint 4 millió munkavállaló hiányozhat.",
+      "hu": "Ha német munkán gondolkodsz, rövid távon türelem kell, de hosszabb távon egyre nagyobb lehet a kereslet a szakképzett dolgozókra. Nézd meg, hiányszakma-e ott a te szakmád, és kezdd el most fejleszteni a némettudásod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/ehhez-keves-vagyok-biztos-igy-olvasd-az-allashirdetesek-elvarasait"
+      ]
+    },
     {
       "id": "2026-12-25-nemet-nagyvallalatok-64-ezer-allas-ey",
       "day": "2026-12-26",
@@ -11,7 +74,6 @@
       "topic": "Állások és toborzás",
       "hu_score": 3,
       "icon": "trending-down",
-      "featured": true,
       "title": "64 ezerrel kevesebben dolgoznak a legnagyobb német cégeknél, az autóipar a legnehezebb terep",
       "lead": "Egy tanácsadó cég elemzése szerint a 100 legnagyobb tőzsdei német vállalatnál egy év alatt mintegy 64 ezer állás szűnt meg világszerte. Az autóiparban több mint minden huszadik munkahely eltűnt, a kiskereskedelem viszont bővült. Az elemző szerint a cégek óvatosan vesznek fel, ezért a pályakezdőknek most nehezebb.",
       "hu": "Ha német autóipari cégnél vagy beszállítónál dolgozol itthon vagy kint, figyeld, merre mozdul a létszám a te területeden. Nézd át, milyen tudásod vihető át egy bővülő ágazatba, és ehhez igazítsd az önéletrajzod.",
