@@ -1,6 +1,167 @@
 {
-  "updated": "2026-12-27T08:13",
+  "updated": "2026-12-28T08:45",
   "articles": [
+    {
+      "id": "2026-12-28-nemetorszag-2027-harom-millio-munka-nelkul-nahles",
+      "day": "2026-12-28",
+      "published": "2026-12-28",
+      "source": "t-online (interjú a német munkaügyi hivatal vezetőjével)",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101580624/andrea-nahles-ueber-arbeitslosigkeit-es-macht-was-mit-uns-allen-.html",
+      "region": "Németország",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "car",
+      "featured": true,
+      "title": "Németországban 2027-ben is 3 millió körül marad a munka nélkül lévők száma",
+      "lead": "A német munkaügyi hivatal vezetője szerint jövőre csak lassan csökken a munka nélkül lévők száma, és 3 millió körül marad. Az ipar legkorábban év közepére élénkülhet, a felvételek pedig ennél is később indulnak. Az autóiparban ma mintegy 815 ezren dolgoznak.",
+      "hu": "Ha német munkán gondolkodsz, 2027 első felében több türelemre és alaposabb felkészülésre lehet szükséged. Nézd meg, van-e elismert szakképesítésed a szakmádban, mert enélkül kint jóval nehezebb elhelyezkedni.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-28-iw-agazati-szovetsegek-2027-allasok",
+      "day": "2026-12-28",
+      "published": "2026-12-28",
+      "source": "IW Köln (Institut der deutschen Wirtschaft)",
+      "url": "https://iwkoeln.de/studien/michael-groemling-zuversicht-aber-nicht-fuer-den-arbeitsmarkt.html",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "factory",
+      "stat": {
+        "value": "28 az 50-ből",
+        "label": "német ágazati szövetség számít arra, hogy 2027-ben kevesebben dolgoznak majd a szakmájában"
+      },
+      "title": "28 német ágazat létszámcsökkenést vár 2027-re, az építőipar és az energetika bővülhet",
+      "lead": "A kölni IW gazdaságkutató 50 német ágazati szövetséget kérdezett meg a jövő évről. Majdnem a felük nagyobb termelést vár, de csak öt ágazat tervez új állásokat. Az autóiparban, a gépgyártásban és a vegyiparban kevesebb munkahellyel számolnak.",
+      "hu": "Ha német autóipari vagy gépipari cégnél dolgozol itthon vagy kint, érdemes tudni, merre mozdul jövőre a kereslet. Nézd át, hogyan vihető át a tudásod az építőiparba vagy az energetikába, és ezt emeld ki az önéletrajzodban.",
+      "related": [
+        "https://www.profession.hu/cikk/tizbol-negy-ceg-letszambovitest-tervez-2027-re",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-27-nemetorszag-januar-2027-minimalber-minijob",
+      "day": "2026-12-28",
+      "published": "2026-12-27",
+      "source": "kununu News",
+      "url": "https://news.kununu.com/ab-januar-2027-was-sich-fuer-arbeitnehmende-veraendert/",
+      "region": "Németország",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "coins",
+      "title": "Januártól 14,60 euró a német minimálbér, a minijob határa 633 euróra nő",
+      "lead": "Németországban január 1-jétől 14,60 euró az órabér alsó határa. Teljes munkaidőben ez havonta nagyjából 120 euróval több bruttóban. A minijobban 633 euróig lehet keresni, a 2027-ben induló szakmunkástanulók pedig legalább 764 eurót kapnak az első évben.",
+      "hu": "Ha Németországban minimálbérért vagy minijobban dolgozol, januártól több pénz járhat neked. A februári bérpapíron nézd meg, hogy már az új órabérrel számoltak-e, és ha nem, kérdezz rá a bérszámfejtésen.",
+      "related": [
+        "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+        "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet"
+      ]
+    },
+    {
+      "id": "2026-12-26-ausztria-munkanelkuli-jarulek-uj-allas-2027",
+      "day": "2026-12-28",
+      "published": "2026-12-26",
+      "source": "Heute.at",
+      "url": "https://www.heute.at/s/weniger-geld-fuer-jene-die-bereits-wenig-verdienen-120302241",
+      "region": "Ausztria",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "file-text",
+      "title": "Új osztrák állás januártól: kisebb fizetésnél is több járulékot vonnak le",
+      "lead": "Ausztriában eddig a kis keresetűek alig vagy egyáltalán nem fizettek munkanélküli-biztosítási járulékot. Aki 2027-től kezd új munkahelyen, havi bruttó 2327 euróig 1 százalékot fizet, 2539 euró fölött a teljes 2,95 százalékot. Aki december 31-én már dolgozik, átmenetileg kevesebbet fizet.",
+      "hu": "Ha januárban Ausztriában kezdesz, például idénymunkát, ugyanannyi bruttóból kicsit kevesebb nettó maradhat. Az ajánlatnál kérdezz rá a várható nettóra, és az első bérpapíron ellenőrizd a levonásokat.",
+      "related": [
+        "https://www.profession.hu/cikk/szja-2025-mennyi-adot-fizetsz-a-fizetesed-utan-es-hogyan-befolyasolja-a-netto-beredet",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
+    {
+      "id": "2026-12-27-hollandia-kkv-berek-4-szazalek-munkaero-kolcsonzok",
+      "day": "2026-12-28",
+      "published": "2026-12-27",
+      "source": "NL Times (BNR, Van Spaendonck)",
+      "url": "https://nltimes.nl/2026/12/27/dutch-small-business-wages-rise-4-purchasing-power-improves",
+      "region": "Hollandia",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 3,
+      "icon": "trending-up",
+      "stat": {
+        "value": "3791 euró",
+        "label": "bruttó havi átlagbért kerestek a holland munkaerő-kölcsönzőkön keresztül dolgozók, itt nőttek a legjobban a fizetések"
+      },
+      "title": "Több mint 4 százalékkal nőttek a bérek a kisebb holland cégeknél, kölcsönzötteknél a legjobban",
+      "lead": "Egy holland bérszámfejtő több mint 1,2 millió bérpapírt elemzett. Egy kis- vagy középcégnél dolgozó átlagosan bruttó 3650 eurót keres havonta, több mint 4 százalékkal többet, mint egy éve. A gyártásban, a tejiparban és a távközlésben 6 százalék körüli volt az emelés.",
+      "hu": "Ha Hollandiában kölcsönzött dolgozóként vagy gyárban dolgozol, most jó viszonyítási pontot kapsz a béredhez. Vesd össze a saját fizetésedet ezekkel az átlagokkal, és a következő szerződésnél ezzel érvelj.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+      ]
+    },
+    {
+      "id": "2026-12-27-munka-utan-offline-eloleptetes-kutatas",
+      "day": "2026-12-28",
+      "published": "2026-12-27",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/27/lindsey-vonn-work-life-balance-research-unplugging-promotion/",
+      "region": "Globális",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "laptop",
+      "title": "Ha munka után kikapcsolsz, a vezetők kevésbé gondolnak rád előléptetésnél",
+      "lead": "Egy 16 vizsgálatból álló, mintegy 7800 résztvevős kutatásban a vezetők a munka után elérhető dolgozókat tartották elkötelezettebbnek. Előléptetésnél őket részesítették előnyben, azonos teljesítmény mellett is. A hátrány kisebbnek tűnt, ahol a cégnél szabály a hétvégi levelezés tilalma.",
+      "hu": "Ha esténként leteszed a telefont, az jót tesz neked, de jó, ha a vezetőd is tudja, mikor és miért vagy offline. Beszéljétek meg, mikor kell elérhetőnek lenned, és az eredményeidet mutasd meg rendszeresen.",
+      "related": [
+        "https://www.profession.hu/cikk/mindig-elerheto-vagy-igy-tunik-el-a-szabadidod",
+        "https://www.profession.hu/cikk/szeptemberi-karrier-glow-up-4-apro-valtoztatas-amitol-elorebb-juthatsz"
+      ]
+    },
+    {
+      "id": "2026-12-28-lengyel-minimalber-4950-zloty-2027",
+      "day": "2026-12-28",
+      "published": "2026-12-28",
+      "source": "Głos Szczeciński (gs24.pl)",
+      "url": "https://gs24.pl/placa-minimalna-od-stycznia-w-gore-tyle-dostaniesz-na-reke-w-2027-roku-26-12-2026/ar/c1p2-29553411",
+      "region": "Közép-Kelet-Európa",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 2,
+      "icon": "coins",
+      "stat": {
+        "value": "4950 zloty",
+        "label": "lesz januártól a bruttó havi minimálbér Lengyelországban, 144 zlotyval több, mint idén"
+      },
+      "title": "Lengyelországban januártól 4950 zloty a minimálbér, körülbelül 3 százalékkal több",
+      "lead": "A lengyel bruttó minimálbér január 1-jétől 4806 zlotyról 4950 zlotyra nő. Ez nagyjából 3 százalékos emelés, kézhez körülbelül 3704 zloty marad. Egyes megbízásos munkáknál az órabér alsó határa 32,30 zloty lesz.",
+      "hu": "Ha minimálbér közelében keresel, a szomszéd országok emelései jól mutatják, merre mozdulnak a bérek a régióban. Januárban nézd meg a bérpapírodon, mennyivel nőtt a bruttód és a nettód.",
+      "related": [
+        "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+      ]
+    },
+    {
+      "kind": "trend",
+      "id": "2026-12-16-trend-ai-anxiety-mi-szorongas",
+      "day": "2026-12-28",
+      "published": "2026-12-16",
+      "source": "Quartz (Modern Health-felmérés)",
+      "url": "https://qz.com/ai-anxiety-workers-existential-fears-job-loss-121626",
+      "region": "Globális",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "bot",
+      "term": "AI anxiety",
+      "term_hu": "mi-szorongás",
+      "title": "Azon aggódsz, mit hagy meg a munkádból a mesterséges intelligencia? Ez a mi-szorongás",
+      "what": "Nem csak az a kérdés, megmarad-e az állásod. Sokan azon is rágódnak, mennyit ér majd a tudásuk, ha a feladataik egy részét gép végzi.",
+      "data": "Egy felmérésben a terápiába vagy coachingra járó dolgozók 43 százaléka, vagyis majdnem minden második mondta, hogy ebben az MI miatti aggodalom is szerepet játszott. Szingapúrban tízből több mint hat, az Egyesült Királyságban körülbelül minden harmadik (Modern Health, 2000 teljes munkaidős dolgozó négy országból).",
+      "hu": "Ha te is szorongsz az MI miatt, a legjobb ellenszer a kis lépésekben szerzett tapasztalat. Próbálj ki egy MI-eszközt egy saját feladatodon, és beszéld meg a csapatoddal, ki mire használja már.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk"
+      ]
+    },
     {
       "id": "2026-12-26-nemet-ipar-142-ezer-allas-oktober",
       "day": "2026-12-27",
@@ -11,7 +172,6 @@
       "topic": "Munkaerőpiaci adatok",
       "hu_score": 3,
       "icon": "factory",
-      "featured": true,
       "title": "142 ezerrel kevesebben dolgoznak a német iparban egy év alatt, a járműgyártásban a legtöbben",
       "lead": "Októberben mintegy 5,28 millióan dolgoztak a legalább 50 fős német ipari cégeknél, 2,6 százalékkal kevesebben, mint egy éve. A legtöbb munkahely a járműgyártásban, a fémiparban és a gépgyártásban szűnt meg. A gépgyártók szövetsége jövőre már 3 százalékos termelésbővülést vár.",
       "hu": "Ha a járműiparban vagy a gépgyártásban dolgozol, most jó alkalom átnézni, mennyire keresett a tudásod más ágazatokban is. Frissítsd az önéletrajzod, és emeld ki benne a gépes, minőségügyi vagy karbantartási tapasztalatodat.",
