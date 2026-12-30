@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-29T08:14",
+  "updated": "2026-12-30T08:20",
   "articles": [
+    {
+      "id": "2026-12-28-ausztria-6300-allas-leepites-autoipar-harmad",
+      "day": "2026-12-30",
+      "published": "2026-12-28",
+      "source": "VOL.AT (APA, Momentum Institut)",
+      "url": "https://www.vol.at/jeder-dritte-jobabbau-2026-entfaellt-auf-die-autobranche/11703107",
+      "region": "Ausztria",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "car",
+      "featured": true,
+      "title": "Ausztriában idén 6300 állást érint leépítés, minden harmadikat az autóiparban",
+      "lead": "Egy osztrák gazdaságkutató intézet összesítése szerint 2026-ban nagyjából 6300 állást érintett leépítés, üzembezárás vagy csőd Ausztriában. Ennek körülbelül harmada, több mint 2100 állás, hat autóipari cégnél van. Az ipari cégek majdnem negyede a kevés megrendelést tartja a legnagyobb gondnak.",
+      "hu": "Ha Ausztriában autóipari cégnél vagy beszállítónál dolgozol, vagy oda készülsz, most különösen jól jön, ha több lábon állsz. Írd össze, milyen tudásod hasznos más iparágban is, és ezzel frissítsd az önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-29-uk-palyakezdo-allashirdetesek-80-szazalek-mi",
+      "day": "2026-12-30",
+      "published": "2026-12-29",
+      "source": "The Guardian (AOL)",
+      "url": "https://www.aol.co.uk/articles/uk-jobs-being-devoured-ai-100946000.html",
+      "region": "Egyesült Királyság",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "graduation",
+      "stat": {
+        "value": "180 ezer → 40 ezer",
+        "label": "ennyire esett négy év alatt a friss diplomásoknak szóló hirdetések száma egy nagy brit toborzócég oldalán"
+      },
+      "title": "180 ezerről 40 ezerre esett a pályakezdő hirdetések száma egy brit toborzócégnél",
+      "lead": "A legnagyobb brit toborzócég vezetője szerint az MI szinte felfalja az állásokat, és elsőként a belépő szintű helyeket érinti. Az oldalukon négy év alatt majdnem 80 százalékkal kevesebb hirdetés szól friss diplomásoknak. Leginkább a programozást és az adatrögzítést érinti a változás.",
+      "hu": "Ha most végzel vagy pályát váltanál, a kezdő helyekért egyre nagyobb lehet a verseny, és ez a trend máshol is erősödhet. Gyűjts gyakorlati tapasztalatot gyakornokságban vagy saját projektekben, és ezt tedd az önéletrajzod elejére.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-29-hollandia-kollektiv-szerzodes-mi-szabalyok",
+      "day": "2026-12-30",
+      "published": "2026-12-29",
+      "source": "NL Times (Het Financieele Dagblad)",
+      "url": "https://nltimes.nl/2026/12/29/first-time-major-dutch-employers-include-ai-rules-labor-agreements",
+      "region": "Hollandia",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "title": "Holland nagy cégeknél először kerültek MI-szabályok a kollektív szerződésbe",
+      "lead": "Hollandiában több nagy munkáltató most először vett fel külön MI-szabályokat a kollektív szerződésébe. Ezek a dolgozók képzéséről, továbbtanulásáról és a chatbotok használatáról szólnak. A szakszervezetek még több beleszólást szeretnének abba, mikor és hogyan jön az MI a munkahelyekre.",
+      "hu": "Ha a munkahelyeden egyre több MI-eszközt használtok, jó tudni, hogy Európában már a kollektív szerződésekbe is bekerül ez a téma. Kérdezd meg a vezetődet vagy a HR-t, van-e nálatok MI-használati szabály, és jár-e hozzá képzés.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-29-mi-leepites-utan-kollegak-feladatai-felmeres",
+      "day": "2026-12-30",
+      "published": "2026-12-29",
+      "source": "TechRadar (JobAssist-felmérés)",
+      "url": "https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs",
+      "region": "Globális",
+      "topic": "Munkahelyi élet",
+      "hu_score": 2,
+      "icon": "battery_low",
+      "stat": {
+        "value": "41 százalék",
+        "label": "a megkérdezett dolgozók közül ennyien vették át tartósan távozó kollégák feladatait négy országban"
+      },
+      "title": "Tízből négy dolgozó átvette távozó kollégák munkáját az MI-hez kötött leépítések után",
+      "lead": "Egy friss felmérés több mint 3000 dolgozót kérdezett meg az USA-ban, Nagy-Britanniában, Kanadában és Ausztráliában. A válaszadók 41 százaléka tartósan átvette távozó kollégák feladatait. Minden harmadik béremelés nélkül kapott plusz munkát, és ugyanennyien érzik, hogy nőtt a terhelésük.",
+      "hu": "Ha a csapatodban kevesebben lettetek, de a munka maradt, nem vagy egyedül ezzel a helyzettel. Írd össze, milyen új feladatokat vettél át, és ezzel készülj a következő bérbeszélgetésre a vezetőddel.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/kedvesseg-vagy-megfelelesi-kenyszer-a-people-pleaser-jelensegrol"
+      ]
+    },
+    {
+      "id": "2026-12-30-hollandia-heti-ot-nap-iroda-birosag",
+      "day": "2026-12-30",
+      "published": "2026-12-30",
+      "source": "NL Times (ANP, De Telegraaf)",
+      "url": "https://nltimes.nl/2026/12/30/dutch-petrol-station-chain-ok-faces-legal-challenge-five-day-office-rule",
+      "region": "Hollandia",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 2,
+      "icon": "coffee",
+      "title": "Hollandiában bíróság dönti el, kérhet-e egy cég heti öt irodai napot",
+      "lead": "Egy holland benzinkútlánc decembertől heti öt nap irodai jelenlétet kér azoktól, akik eddig részben otthonról dolgoztak. Kilenc dolgozó és az üzemi tanács is bírósághoz fordult, szerintük ehhez az üzemi tanács beleegyezése kellett volna. Az ügyet januárban tárgyalják, a cég addig nem nyilatkozik.",
+      "hu": "Ha nálatok is változnak a home office szabályai, ez az ügy jól mutatja, hogy sokszor a leírt megállapodásokon múlik, mi a teendő. Nézd meg, mit ír a munkaszerződésed vagy a belső szabályzat az otthoni munkáról, és ha nem világos, kérdezz rá a HR-nél.",
+      "related": [
+        "https://www.profession.hu/cikk/mennyibe-kerul-bejarni-dolgozni-segitunk-kiszamolni",
+        "https://www.profession.hu/cikk/home-office-allast-keresel-minden-tizedik-allashirdetes-kinalja-ezt-a-lehetoseget"
+      ]
+    },
     {
       "id": "2026-12-29-valos-berek-2027-europa-bizottsag-elorejelzes",
       "day": "2026-12-29",
@@ -11,7 +110,6 @@
       "topic": "Fizetés és juttatások",
       "hu_score": 3,
       "icon": "coins",
-      "featured": true,
       "title": "3,2 százalékkal többet érhet a fizetésed 2027-ben, ez az egyik legjobb arány az EU-ban",
       "lead": "Az Európai Bizottság előrejelzése szerint jövőre az EU-ban a béremelésből az áremelkedés után átlagosan csak 0,6 százalék marad meg. Magyarországon ennél jóval több: a fizetések 3,2 százalékkal érhetnek többet. Ausztriában nagyjából annyit ér majd a bér, mint idén.",
       "hu": "Ha 2027-ben bért tárgyalsz, jó tudni, hogy az előrejelzés szerint itthon a béremelés nagyobb része megmaradhat a zsebedben. Mielőtt leülsz a vezetőddel, nézd meg, mennyit fizetnek most a te munkakörödben, és ehhez mérd a kérésed.",
