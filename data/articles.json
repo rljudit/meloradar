@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-30T08:20",
+  "updated": "2026-12-31T08:19",
   "articles": [
+    {
+      "id": "2026-12-30-ausztria-hianyszakmak-2027-51-szakma",
+      "day": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "KOSMO",
+      "url": "https://www.kosmo.at/mangelberufe-2027-diese-51-sind-fuer-fachkraefte-wichtig/",
+      "region": "Ausztria",
+      "topic": "Munka külföldön",
+      "hu_score": 3,
+      "icon": "plane",
+      "featured": true,
+      "title": "Ausztriában 2027-ben 51 hiányszakma lesz, a szerelőktől az ápolókig",
+      "lead": "Január 1-jétől új hiányszakma-lista érvényes Ausztriában: országosan 51 szakma szerepel rajta, idén még 64 volt. A listán többek közt autószerelők, hegesztők, villanyszerelők, ácsok, orvosok és ápolók vannak. A meghirdetett állások 43 százalékához szakmunkás-végzettség kell.",
+      "hu": "Ha szakmunkás vagy az egészségügyben dolgozol, és Ausztriában néznél munkát, ez a lista jól mutatja, hol keresnek most is embert. Uniós állampolgárként nem kell hozzá külön engedély, de érdemes előre lefordíttatnod a bizonyítványod, és frissítened a német nyelvű önéletrajzod.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-12-30-uk-realberek-2027-resolution-foundation",
+      "day": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "Resolution Foundation",
+      "url": "https://www.resolutionfoundation.org/publications/new-year-outlook-2027/",
+      "region": "Egyesült Királyság",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 3,
+      "icon": "coins",
+      "stat": {
+        "value": "4 százalék",
+        "label": "ennyivel lesz magasabb 2027-ben a brit heti reálbér, mint húsz évvel korábban, 2007-ben"
+      },
+      "title": "Brit kutatás: a reálbér 2027-ben is csak 4 százalékkal lesz magasabb, mint 2007-ben",
+      "lead": "Egy brit gazdaságkutató intézet szerint a drágulással kiigazított heti fizetés 2027-ben is csak 4 százalékkal haladja meg a 2007-es szintet. Ennyire lassú húszéves bérnövekedés több mint száz éve nem volt. Közben békeidőben még soha nem dolgoztak ennyien, a fiatalok viszont nehezebben találnak munkát.",
+      "hu": "Ha az Egyesült Királyságban dolgozol vagy oda készülsz, a fizetésed papíron nőhet, de abból egyre kevesebbet vehetsz meg. Mielőtt elfogadsz egy ajánlatot, számold ki, mennyi marad a lakbér és a rezsi után, és erre építsd a bértárgyalást.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-30-usa-palyakezdo-felvetel-2027-nace",
+      "day": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "Fortune (NACE)",
+      "url": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/",
+      "region": "USA",
+      "topic": "Állások és toborzás",
+      "hu_score": 2,
+      "icon": "graduation",
+      "stat": {
+        "value": "1 százalék",
+        "label": "a megkérdezett amerikai cégek közül ennyien cserélnének kezdő állásokat MI-re 2027-ben, egy éve még 11 százalék"
+      },
+      "title": "Az amerikai cégek harmada több pályakezdőt venne fel 2027-ben, MI-re alig cserélnék őket",
+      "lead": "Egy amerikai egyetemi és munkáltatói szövetség 311 céget kérdezett meg arról, hány friss diplomást vesznek fel 2027-ben. A cégek 34 százaléka többet, 56 százaléka ugyanannyit tervez, és csak 1 százalék cserélne kezdő állást MI-re. Egy éve ez még 11 százalék volt.",
+      "hu": "Ha most végzel vagy kezdő állást keresel, ez biztató jel: sok cégnél nem az MI veszi el az első munkahelyed. A munkáltatók leginkább a kommunikációt, a kritikus gondolkodást és a profi hozzáállást keresik, ezért ezekre írj konkrét példát az önéletrajzodba.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-30-europa-berek-3-szazalek-mi-hirdetesek-indeed",
+      "day": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "WirtschaftsWoche (Indeed, ifo)",
+      "url": "https://www.wiwo.de/erfolg/jobsuche/jobsuche-bleibt-der-deutsche-arbeitsmarkt-auch-2027-so-verrueckt/100279741.html",
+      "region": "Európa",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "chart",
+      "title": "Európában valamivel 3 százalék fölött nőnek a bérek, de a drágulást nem mindig követik",
+      "lead": "Egy állásportál közgazdásza szerint Európában a bérek valamivel több mint 3 százalékkal nőnek, ez azonban nem tart teljesen lépést az árakkal. Németországban az álláshirdetések nagyjából 7 százaléka említi az MI-t, Írországban és Spanyolországban kétszer ennyi. A német cégek felvételi kedve decemberben másodszor romlott egymás után.",
+      "hu": "Ha Németországban vagy máshol Európában dolgozol, a béremelés jövőre is inkább csak a drágulást követheti. Gondold végig, mire használhatod az MI-t a saját munkádban, és ha már használod, írd bele az önéletrajzodba is.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+      ]
+    },
     {
       "id": "2026-12-28-ausztria-6300-allas-leepites-autoipar-harmad",
       "day": "2026-12-30",
@@ -11,7 +92,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "car",
-      "featured": true,
       "title": "Ausztriában idén 6300 állást érint leépítés, minden harmadikat az autóiparban",
       "lead": "Egy osztrák gazdaságkutató intézet összesítése szerint 2026-ban nagyjából 6300 állást érintett leépítés, üzembezárás vagy csőd Ausztriában. Ennek körülbelül harmada, több mint 2100 állás, hat autóipari cégnél van. Az ipari cégek majdnem negyede a kevés megrendelést tartja a legnagyobb gondnak.",
       "hu": "Ha Ausztriában autóipari cégnél vagy beszállítónál dolgozol, vagy oda készülsz, most különösen jól jön, ha több lábon állsz. Írd össze, milyen tudásod hasznos más iparágban is, és ezzel frissítsd az önéletrajzod.",
