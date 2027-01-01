@@ -1,6 +1,109 @@
 {
-  "updated": "2026-12-31T08:19",
+  "updated": "2027-01-01T08:27",
   "articles": [
+    {
+      "id": "2026-12-30-nemetorszag-uj-munkahely-kiprobalasa-hat-het",
+      "day": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "Der Tagesspiegel",
+      "url": "https://www.tagesspiegel.de/politik/mindestlohn-sozialabgaben-schnupper-arbeiten-das-andert-sich-2027-am-arbeitsmarkt-16459426.html",
+      "region": "Németország",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "briefcase",
+      "featured": true,
+      "title": "Németországban márciustól hat hétig kipróbálhatsz egy új munkahelyet felmondás nélkül",
+      "lead": "Március 1-jétől Németországban legfeljebb hat hétig kipróbálhatsz egy új munkahelyet úgy, hogy közben nem mondasz fel. Az új cég ez idő alatt megnézheti, beválsz-e, és kell-e még képzés. A próbához a mostani munkáltatód beleegyezése is kell, a fizetésed pedig közben tovább jár.",
+      "hu": "Ha Németországban dolgozol, és régóta gondolkodsz a váltáson, így kisebb kockázattal nézhetsz körül egy másik cégnél. Kérdezd meg a HR-t, hogyan kérheted a próbát, és írd össze előre, mire figyelnél a hat hét alatt.",
+      "related": [
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz",
+        "https://www.profession.hu/cikk/mi-valtozna-az-eletedben-ha-holnap-kapnal-egy-jobb-allasajanlatot"
+      ]
+    },
+    {
+      "id": "2026-12-30-nemetorszag-iab-barometer-2027-gyenge-kezdes",
+      "day": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "finanznachrichten.de (dpa-AFX)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489822-iab-barometer-wenig-hoffnung-auf-trendwende-am-arbeitsmarkt-016.htm",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "chart",
+      "stat": {
+        "value": "99,6 pont",
+        "label": "volt decemberben a német munkaerőpiaci előrejelző mutató, a 100 alatti érték borúsabb kilátást jelez"
+      },
+      "title": "Gyengén indul 2027 a német munkaerőpiacon, inkább nőhet a munka nélküliek száma",
+      "lead": "Egy német munkaerőpiaci kutatóintézet havi előrejelző mutatója decemberben 99,6 pontra csökkent, a 100 alatti érték gyengülést jelez. A munkanélküliségre vonatkozó rész esett a legjobban, vagyis a következő hónapokban inkább több lehet a munka nélkül lévő. Az európai mutató 99,9 ponton áll, ez nagyjából stagnálás.",
+      "hu": "Ha Németországban dolgozol, főleg az iparban, érdemes felkészülnöd arra, hogy a következő hónapokban nehezebb lehet váltani. Frissítsd az önéletrajzod, és állíts be állásértesítőt, hogy időben lásd a friss hirdetéseket.",
+      "related": [
+        "https://www.profession.hu/cikk/5-allaskeresesi-feladat-amit-egyetlen-hetvege-alatt-kipipalhatsz",
+        "https://www.profession.hu/cikk/igy-keress-allast-ha-csak-napi-15-perced-van-ra"
+      ]
+    },
+    {
+      "id": "2026-12-30-nemetorszag-diszkriminacio-negy-honap-mi-kivalasztas",
+      "day": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "anwalt.de",
+      "url": "https://www.anwalt.de/rechtstipps/agg-reform-2027-was-arbeitgeber-beim-ki-recruiting-jetzt-aendern-sollten-296169.html",
+      "region": "Németország",
+      "topic": "Jogaid és szabályok",
+      "hu_score": 3,
+      "icon": "scale",
+      "stat": {
+        "value": "4 hónap",
+        "label": "lesz Németországban a határidő jelezni a hátrányos megkülönböztetést egy elutasítás után, eddig 2 hónap volt"
+      },
+      "title": "Németországban négy hónapod lesz jelezni, ha hátrányosan kezeltek egy jelentkezésnél",
+      "lead": "A német parlament decemberben elfogadta az egyenlő bánásmódról szóló törvény módosítását, a szövetségi tanács várhatóan január végén tárgyalja. Elutasítás után két helyett négy hónapod lesz írásban jelezni, ha hátrányos megkülönböztetést sejtesz. A törvény kimondja azt is, hogy egy gépi, például MI-alapú szűrés is vezethet ilyen hátrányhoz.",
+      "hu": "Ha Németországba jelentkezel, jó tudni, hogy a gépi szűrésnél is ugyanazok a szabályok védenek, mint egy személyes interjún. Mentsd el az álláshirdetést és az elutasító levelet a dátummal együtt, hogy később is pontosan lásd, mi történt.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/allaskereses-talalgatas-nelkul-igy-keszulj-fel-a-jelentkezestol-az-interjuig"
+      ]
+    },
+    {
+      "id": "2026-12-30-uk-diplomas-vizum-18-honap-januar",
+      "day": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "MyJoyOnline",
+      "url": "https://www.myjoyonline.com/?p=10033258979",
+      "region": "Egyesült Királyság",
+      "topic": "Munka külföldön",
+      "hu_score": 2,
+      "icon": "plane",
+      "stat": {
+        "value": "18 hónap",
+        "label": "maradhat a diplomája után az Egyesült Királyságban, aki januártól kéri a diplomás vízumot, eddig 24 hónap járt"
+      },
+      "title": "Januártól 18 hónap a brit diplomás vízum: ennyi időd marad munkát találni a diploma után",
+      "lead": "Aki január 1-jétől kéri, már csak 18 hónapig maradhat az Egyesült Királyságban a diplomája után, eddig két év járt. A doktori fokozatot szerzőknek továbbra is három év jár. A vízum nem hosszabbítható, de közben át lehet váltani például szakmunkásvízumra, ha megvannak a feltételei.",
+      "hu": "Ha tanulói vízummal tanulsz Nagy-Britanniában, vagy oda készülsz egyetemre, fél évvel kevesebb időd lesz a diploma után elhelyezkedni. Már az utolsó évben kezdd el a jelentkezéseket, és nézd meg, mennyi ideig tart a felvételi folyamat a gyakornoki programoknál.",
+      "related": [
+        "https://www.profession.hu/cikk/miert-nem-vesznek-komolyan-palyakezdokent-5-gyakori-hiba",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2026-12-30-also-ausztria-ams-2027-szakmunkas-kepzes",
+      "day": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "AMS Niederösterreich",
+      "url": "https://www.ams.at/regionen/niederoesterreich/news/2026/12/ams-noe-2027--fachkraefte-qualifizieren-und-langzeitarbeitslosig",
+      "region": "Ausztria",
+      "topic": "Karrier és tanulás",
+      "hu_score": 3,
+      "icon": "graduation",
+      "title": "Alsó-Ausztriában 2027-ben 2830 álláskereső kezdhet támogatott szakmunkás-képzést",
+      "lead": "Az alsó-ausztriai munkaügyi központ szerint 2027-ben tovább nőhet a munka nélküliek száma, de lassabban, nagyjából 2,5 százalékkal. Jövőre körülbelül 2830 álláskereső kezdhet támogatással szakmunkás-képzést. A fő területek a környezetvédelem, a digitalizáció, az elektronika és a fémipar.",
+      "hu": "Ha Alsó-Ausztriában dolgozol vagy ott keresel munkát, a képzések listája jól mutatja, mely szakmákban lesz kereslet. Ha kint élsz és munka nélkül maradsz, kérdezz rá a munkaügyi központban, jogosult vagy-e támogatott szakmunkás-képzésre.",
+      "related": [
+        "https://www.profession.hu/cikk/sokan-uj-szakmara-vagyunk-megis-maradunk-miert-olyan-nehez-valtani",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
     {
       "id": "2026-12-30-ausztria-hianyszakmak-2027-51-szakma",
       "day": "2026-12-31",
@@ -11,7 +114,6 @@
       "topic": "Munka külföldön",
       "hu_score": 3,
       "icon": "plane",
-      "featured": true,
       "title": "Ausztriában 2027-ben 51 hiányszakma lesz, a szerelőktől az ápolókig",
       "lead": "Január 1-jétől új hiányszakma-lista érvényes Ausztriában: országosan 51 szakma szerepel rajta, idén még 64 volt. A listán többek közt autószerelők, hegesztők, villanyszerelők, ácsok, orvosok és ápolók vannak. A meghirdetett állások 43 százalékához szakmunkás-végzettség kell.",
       "hu": "Ha szakmunkás vagy az egészségügyben dolgozol, és Ausztriában néznél munkát, ez a lista jól mutatja, hol keresnek most is embert. Uniós állampolgárként nem kell hozzá külön engedély, de érdemes előre lefordíttatnod a bizonyítványod, és frissítened a német nyelvű önéletrajzod.",
