@@ -1,6 +1,109 @@
 {
-  "updated": "2027-01-01T08:27",
+  "updated": "2027-01-02T08:21",
   "articles": [
+    {
+      "id": "2027-01-02-nemet-autogyartas-2027-kevesebb-auto-tobb-elektromos",
+      "day": "2027-01-02",
+      "published": "2027-01-02",
+      "source": "Presseportal (VDA-előrejelzés, Neue Osnabrücker Zeitung)",
+      "url": "https://www.presseportal.de/pm/58964/6419138",
+      "region": "Németország",
+      "topic": "Munkaerőpiaci adatok",
+      "hu_score": 3,
+      "icon": "car",
+      "featured": true,
+      "title": "Kevesebb autó készül idén Németországban, de majdnem minden második elektromos lesz",
+      "lead": "A német autóipari szövetség előrejelzése szerint 2027-ben nagyjából 3,8 millió autó készül Németországban, 5 százalékkal kevesebb, mint 2026-ban. Közben rekordot dönthet az elektromos és hibrid autók gyártása: a hazai termelés 49 százaléka lehet ilyen. A szövetség szerint a kisebb modelleket egyre inkább külföldön gyártják, mert Németországban magasak a költségek.",
+      "hu": "Ha egy német autógyár beszállítójánál dolgozol, itthon vagy kint, a hangsúly egyre inkább az elektromos autók alkatrészeire kerülhet. Nézd meg, milyen e-autós vagy akkumulátoros képzést kínál a céged, és írd be az önéletrajzodba, ha már dolgoztál ilyen gyártáson.",
+      "related": [
+        "https://www.profession.hu/cikk/oneletrajz-1x1",
+        "https://www.profession.hu/cikk/sokan-uj-szakmara-vagyunk-megis-maradunk-miert-olyan-nehez-valtani"
+      ]
+    },
+    {
+      "id": "2027-01-01-ausztria-berek-2027-inflacio-realber",
+      "day": "2027-01-02",
+      "published": "2027-01-01",
+      "source": "KOSMO (OeNB, WIFO)",
+      "url": "https://www.kosmo.at/gehaltserhoehung-2027-mehr-gehalt-weniger-kaufkraft/",
+      "region": "Ausztria",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 3,
+      "icon": "coins",
+      "stat": {
+        "value": "−0,2 százalék",
+        "label": "lehet idén Ausztriában egy dolgozó nettó jövedelmének reálértéke az osztrák jegybank előrejelzése szerint"
+      },
+      "title": "Ausztriában idén 2,8 százalékkal nőhetnek a bérek, de az árak majdnem ugyanennyivel",
+      "lead": "Az osztrák jegybank szerint 2027-ben átlagosan 2,8 százalékkal nőnek a kollektív szerződéses bérek, az infláció pedig 2,7 százalék lehet. Így egy dolgozó nettó jövedelméből reálisan kicsit kevesebb juthat, mint tavaly. A kereskedelemben január 1-jétől 2,9 százalékkal nőtt a szerződés szerinti legkisebb fizetés.",
+      "hu": "Ha Ausztriában dolgozol, idén a béremelésed nagy részét elviheti a drágulás, főleg a lakhatás és az energia. Nézd meg a januári bérpapírodon, mennyivel nőtt a bruttó és a nettó, és ha keveset, készülj fel egy bértárgyalásra.",
+      "related": [
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel",
+        "https://www.profession.hu/cikk/lesz-fizetesemeles-2027-ben-ennyivel-szamolnak-a-magyar-cegek"
+      ]
+    },
+    {
+      "id": "2027-01-01-usa-betolthetetlen-allasok-szakmai-tudas-2027",
+      "day": "2027-01-02",
+      "published": "2027-01-01",
+      "source": "CPA Practice Advisor (Express Employment–Harris Poll-felmérés)",
+      "url": "https://www.cpapracticeadvisor.com/2027/01/01/2027-hiring-forecast-84-of-us-hiring-managers-remain-positive-despite-talent-shortages/197022/",
+      "region": "USA",
+      "topic": "Állások és toborzás",
+      "hu_score": 2,
+      "icon": "search",
+      "stat": {
+        "value": "44 százalék",
+        "label": "az amerikai felvételi döntéshozók közül ennyinél van olyan állás, amit nem tudnak betölteni"
+      },
+      "title": "Tízből négy amerikai cégnél van olyan állás, amire nem találnak megfelelő embert",
+      "lead": "Egy friss felmérésben az amerikai felvételi döntéshozók 84 százaléka derűlátó a 2027-es toborzással kapcsolatban. Közben 44 százalékuknak van olyan állása, amit nem tudnak betölteni. Ezeknél a cégeknél a leggyakoribb gond, hogy a jelentkezőkből hiányzik a szakmai tudás.",
+      "hu": "Ha most keresel munkát, jó hír, hogy sok helyen inkább a konkrét tudás hiányzik, nem az állás. Az önéletrajzodban a szoftvereket, gépeket, nyelveket és vizsgákat név szerint sorold fel, ne csak általánosan írj róluk.",
+      "related": [
+        "https://www.profession.hu/cikk/ehhez-keves-vagyok-biztos-igy-olvasd-az-allashirdetesek-elvarasait",
+        "https://www.profession.hu/cikk/oneletrajz-1x1"
+      ]
+    },
+    {
+      "id": "2027-01-01-mi-termelekenyseg-allasok-berek-anthropic-index",
+      "day": "2027-01-02",
+      "published": "2027-01-01",
+      "source": "CEO Economy (Anthropic Economic Index)",
+      "url": "https://ceoeconomy.com/article/anthropic-economic-index-december-2026-undercurrents-ai-productivity",
+      "region": "USA",
+      "topic": "MI és a munkád",
+      "hu_score": 2,
+      "icon": "bot",
+      "title": "Az MI már gyorsítja a munkát, de a munkahelyeken és a béreken még nem látszik a hatása",
+      "lead": "Az Anthropic nevű MI-fejlesztő cég decemberi elemzése szerint az MI-nek leginkább kitett amerikai ágazatokban évente 6 százalékponttal gyorsabban nőtt a termelékenység. A munkanélküliségben és a bérekben viszont még nincs látható különbség a kitett és a kevésbé kitett munkakörök között. A megkérdezett felhasználók szerint az MI már a feladataik 44 százalékát önállóan el tudná végezni.",
+      "hu": "Ha attól tartasz, hogy az MI elveszi a munkád, a mostani adatok szerint inkább a feladataid változnak, nem maga az állás. Írd össze, melyik heti feladatodat gyorsítja már MI, és ezt említsd meg a következő teljesítményértékelésen vagy interjún.",
+      "related": [
+        "https://www.profession.hu/cikk/ai-t-mar-hasznalunk-de-munkat-meg-mindig-inkabb-az-allasportalokon-keresunk",
+        "https://www.profession.hu/cikk/5-lepes-amivel-tudatosabb-karrierdonteseket-hozhatsz"
+      ]
+    },
+    {
+      "id": "2026-12-31-irorszag-minimalber-14-94-euro-januar",
+      "day": "2027-01-02",
+      "published": "2026-12-31",
+      "source": "News Minimalist (RTÉ)",
+      "url": "https://www.newsminimalist.com/articles/irelands-minimum-wage-rises-to-euro1494-but-unions-call-increase-bittersweet-7d708b55",
+      "region": "Írország",
+      "topic": "Fizetés és juttatások",
+      "hu_score": 2,
+      "icon": "coins",
+      "stat": {
+        "value": "14,94 euró",
+        "label": "az ír minimálbér óránként január 1-jétől, 79 centtel több, mint tavaly"
+      },
+      "title": "Írországban januártól 14,94 euró a minimálbér óránként, 240 ezer ember kap emelést",
+      "lead": "Január 1-jétől Írországban óránként 79 centtel, 14,94 euróra nőtt a minimálbér. Az emelés több mint 240 ezer alacsony keresetű dolgozót érint. A szakszervezetek magasabb emelést szerettek volna, a munkáltatói szervezetek pedig a költségek miatt aggódnak.",
+      "hu": "Ha Írországban dolgozol alacsony órabérért, vagy oda készülsz, januártól legalább ennyinek kell lennie a bruttó órabérednek. Nézd meg a januári bérpapírodon, hogy ez teljesül-e, és ha nem, kérdezz rá a bérszámfejtésen.",
+      "related": [
+        "https://www.profession.hu/cikk/jon-az-uj-minimalber-akkor-is-erinthet-ha-joval-tobbet-keresel",
+        "https://www.profession.hu/cikk/bertargyalas-nulla-tapasztalattal-igy-keszulj-fel"
+      ]
+    },
     {
       "id": "2026-12-30-nemetorszag-uj-munkahely-kiprobalasa-hat-het",
       "day": "2027-01-01",
@@ -11,7 +114,6 @@
       "topic": "Jogaid és szabályok",
       "hu_score": 3,
       "icon": "briefcase",
-      "featured": true,
       "title": "Németországban márciustól hat hétig kipróbálhatsz egy új munkahelyet felmondás nélkül",
       "lead": "Március 1-jétől Németországban legfeljebb hat hétig kipróbálhatsz egy új munkahelyet úgy, hogy közben nem mondasz fel. Az új cég ez idő alatt megnézheti, beválsz-e, és kell-e még képzés. A próbához a mostani munkáltatód beleegyezése is kell, a fizetésed pedig közben tovább jár.",
       "hu": "Ha Németországban dolgozol, és régóta gondolkodsz a váltáson, így kisebb kockázattal nézhetsz körül egy másik cégnél. Kérdezd meg a HR-t, hogyan kérheted a próbát, és írd össze előre, mire figyelnél a hat hét alatt.",

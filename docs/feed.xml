@@ -6,7 +6,47 @@
   <atom:link href="https://rljudit.github.io/meloradar/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tudjuk, hogy nem érsz rá olvasni. Csak a legfontosabb munkaerőpiaci hírek a világból, a te szemszögedből: röviden, és hogy neked miért lehet fontos. A Sajtóművek AI hírfigyelője.</description>
   <language>hu</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:35:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:35:00 +0100</lastBuildDate>
+  <item>
+    <title>Kevesebb autó készül idén Németországban, de majdnem minden második elektromos lesz</title>
+    <link>https://rljudit.github.io/meloradar/hir/2027-01-02-nemet-autogyartas-2027-kevesebb-auto-tobb-elektromos/</link>
+    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2027-01-02-nemet-autogyartas-2027-kevesebb-auto-tobb-elektromos/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 +0100</pubDate>
+    <category>Munkaerőpiaci adatok</category>
+    <description>A német autóipari szövetség előrejelzése szerint 2027-ben nagyjából 3,8 millió autó készül Németországban, 5 százalékkal kevesebb, mint 2026-ban. Közben rekordot dönthet az elektromos és hibrid autók gyártása: a hazai termelés 49 százaléka lehet ilyen. A szövetség szerint a kisebb modelleket egyre inkább külföldön gyártják, mert Németországban magasak a költségek. Neked miért lehet fontos ez? Ha egy német autógyár beszállítójánál dolgozol, itthon vagy kint, a hangsúly egyre inkább az elektromos autók alkatrészeire kerülhet. Nézd meg, milyen e-autós vagy akkumulátoros képzést kínál a céged, és írd be az önéletrajzodba, ha már dolgoztál ilyen gyártáson.</description>
+  </item>
+  <item>
+    <title>Ausztriában idén 2,8 százalékkal nőhetnek a bérek, de az árak majdnem ugyanennyivel</title>
+    <link>https://rljudit.github.io/meloradar/hir/2027-01-01-ausztria-berek-2027-inflacio-realber/</link>
+    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2027-01-01-ausztria-berek-2027-inflacio-realber/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 +0100</pubDate>
+    <category>Fizetés és juttatások</category>
+    <description>Az osztrák jegybank szerint 2027-ben átlagosan 2,8 százalékkal nőnek a kollektív szerződéses bérek, az infláció pedig 2,7 százalék lehet. Így egy dolgozó nettó jövedelméből reálisan kicsit kevesebb juthat, mint tavaly. A kereskedelemben január 1-jétől 2,9 százalékkal nőtt a szerződés szerinti legkisebb fizetés. Neked miért lehet fontos ez? Ha Ausztriában dolgozol, idén a béremelésed nagy részét elviheti a drágulás, főleg a lakhatás és az energia. Nézd meg a januári bérpapírodon, mennyivel nőtt a bruttó és a nettó, és ha keveset, készülj fel egy bértárgyalásra.</description>
+  </item>
+  <item>
+    <title>Tízből négy amerikai cégnél van olyan állás, amire nem találnak megfelelő embert</title>
+    <link>https://rljudit.github.io/meloradar/hir/2027-01-01-usa-betolthetetlen-allasok-szakmai-tudas-2027/</link>
+    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2027-01-01-usa-betolthetetlen-allasok-szakmai-tudas-2027/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 +0100</pubDate>
+    <category>Állások és toborzás</category>
+    <description>Egy friss felmérésben az amerikai felvételi döntéshozók 84 százaléka derűlátó a 2027-es toborzással kapcsolatban. Közben 44 százalékuknak van olyan állása, amit nem tudnak betölteni. Ezeknél a cégeknél a leggyakoribb gond, hogy a jelentkezőkből hiányzik a szakmai tudás. Neked miért lehet fontos ez? Ha most keresel munkát, jó hír, hogy sok helyen inkább a konkrét tudás hiányzik, nem az állás. Az önéletrajzodban a szoftvereket, gépeket, nyelveket és vizsgákat név szerint sorold fel, ne csak általánosan írj róluk.</description>
+  </item>
+  <item>
+    <title>Az MI már gyorsítja a munkát, de a munkahelyeken és a béreken még nem látszik a hatása</title>
+    <link>https://rljudit.github.io/meloradar/hir/2027-01-01-mi-termelekenyseg-allasok-berek-anthropic-index/</link>
+    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2027-01-01-mi-termelekenyseg-allasok-berek-anthropic-index/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 +0100</pubDate>
+    <category>MI és a munkád</category>
+    <description>Az Anthropic nevű MI-fejlesztő cég decemberi elemzése szerint az MI-nek leginkább kitett amerikai ágazatokban évente 6 százalékponttal gyorsabban nőtt a termelékenység. A munkanélküliségben és a bérekben viszont még nincs látható különbség a kitett és a kevésbé kitett munkakörök között. A megkérdezett felhasználók szerint az MI már a feladataik 44 százalékát önállóan el tudná végezni. Neked miért lehet fontos ez? Ha attól tartasz, hogy az MI elveszi a munkád, a mostani adatok szerint inkább a feladataid változnak, nem maga az állás. Írd össze, melyik heti feladatodat gyorsítja már MI, és ezt említsd meg a következő teljesítményértékelésen vagy interjún.</description>
+  </item>
+  <item>
+    <title>Írországban januártól 14,94 euró a minimálbér óránként, 240 ezer ember kap emelést</title>
+    <link>https://rljudit.github.io/meloradar/hir/2026-12-31-irorszag-minimalber-14-94-euro-januar/</link>
+    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-31-irorszag-minimalber-14-94-euro-januar/</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 +0100</pubDate>
+    <category>Fizetés és juttatások</category>
+    <description>Január 1-jétől Írországban óránként 79 centtel, 14,94 euróra nőtt a minimálbér. Az emelés több mint 240 ezer alacsony keresetű dolgozót érint. A szakszervezetek magasabb emelést szerettek volna, a munkáltatói szervezetek pedig a költségek miatt aggódnak. Neked miért lehet fontos ez? Ha Írországban dolgozol alacsony órabérért, vagy oda készülsz, januártól legalább ennyinek kell lennie a bruttó órabérednek. Nézd meg a januári bérpapírodon, hogy ez teljesül-e, és ha nem, kérdezz rá a bérszámfejtésen.</description>
+  </item>
   <item>
     <title>Németországban márciustól hat hétig kipróbálhatsz egy új munkahelyet felmondás nélkül</title>
     <link>https://rljudit.github.io/meloradar/hir/2026-12-30-nemetorszag-uj-munkahely-kiprobalasa-hat-het/</link>
@@ -446,46 +486,6 @@
     <pubDate>Tue, 22 Dec 2026 06:35:00 +0100</pubDate>
     <category>Állások és toborzás</category>
     <description>Egy lengyel munkaügyi szaklap összegyűjtötte, mely cégeknél szűnnek meg állások 2026-ban Lengyelországban. A listán 108 cég szerepel, a bányászattól a kiskereskedelemig. Bankoknál és szolgáltatóközpontokban is több száz, néhol ezernél több állás érintett, sok helyen több évre elosztva. Neked miért lehet fontos ez? Ha bankban, szolgáltatóközpontban vagy IT-cégnél dolgozol, a régióban zajló átszervezések itthon is érezhetők lehetnek. Nézd át, milyen készségeidre van kereslet más ágazatokban is, és ezekkel frissítsd az önéletrajzod.</description>
-  </item>
-  <item>
-    <title>Tízből kilenc cég megtartotta a négynapos hetet, miután legalább egy évig kipróbálta</title>
-    <link>https://rljudit.github.io/meloradar/hir/2026-12-20-negynapos-het-ceg-megtartotta/</link>
-    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-20-negynapos-het-ceg-megtartotta/</guid>
-    <pubDate>Mon, 21 Dec 2026 06:35:00 +0100</pubDate>
-    <category>Munkahelyi élet</category>
-    <description>Egy amerikai közgazdász kutatócsoportja olyan cégeket kérdezett meg, amelyek legalább egy éve négynapos héttel dolgoznak. Tízből kilencnél ma is ez a rend, bár a kutatásvezető szerint az arány kicsit túlzó lehet. Nagy-Britanniában 2026 januárjáig 253 munkáltató vezette be hivatalosan, egy évvel korábban még 200. Neked miért lehet fontos ez? Ha a rugalmasabb munkaidő fontosabb neked egy kisebb fizetésemelésnél, jó hír, hogy ahol kipróbálták, ott többnyire maradt is. Interjún kérdezz rá, milyen rugalmas munkaidős lehetőségek vannak, és bekerülhet-e ez a szerződésedbe.</description>
-  </item>
-  <item>
-    <title>Hollandia könnyítené a külföldi szakemberek felvételét az MI-ben és az energetikában</title>
-    <link>https://rljudit.github.io/meloradar/hir/2026-12-19-hollandia-kulfoldi-szakemberek-hianyszakmak/</link>
-    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-19-hollandia-kulfoldi-szakemberek-hianyszakmak/</guid>
-    <pubDate>Mon, 21 Dec 2026 06:35:00 +0100</pubDate>
-    <category>Munka külföldön</category>
-    <description>A holland kormány tervei szerint 2028-tól egy nagyjából hároméves kísérleti program könnyítené a szakemberek felvételét az EU-n kívülről. A digitalizáció és az MI, a biztonság, az energia- és klímatechnológia, valamint az élettudományok szakmáiról van szó. Más magasan képzett külföldieknél szigorodnának a feltételek, például a bérnek el kellene érnie a minimálbér 130 százalékát. Neked miért lehet fontos ez? Ha EU-s állampolgárként Hollandiában dolgoznál, neked nem kell munkavállalási engedély, de a lista jól mutatja, mely szakmákban keresnek ott embert. Ha ezek egyikében dolgozol, nézd meg a friss holland hirdetéseket, és készíts angol nyelvű önéletrajzot.</description>
-  </item>
-  <item>
-    <title>216 állás szűnik meg két Maros megyei autóipari beszállítónál az új év elején</title>
-    <link>https://rljudit.github.io/meloradar/hir/2026-12-19-maros-megye-autoipari-beszallitok-216-allas/</link>
-    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-19-maros-megye-autoipari-beszallitok-216-allas/</guid>
-    <pubDate>Mon, 21 Dec 2026 06:35:00 +0100</pubDate>
-    <category>Állások és toborzás</category>
-    <description>A Maros megyei munkaügyi hivatal két csoportos létszámleépítési bejelentést kapott autóipari textilbeszállítóktól. Az egyik cégnél mind a 178 állás megszűnik, a cég magas költségekkel és kevés megrendeléssel indokolja. A másiknál 174-ből 38 állás szűnik meg, mert a tulajdonosok külföldre viszik a tevékenységet. Neked miért lehet fontos ez? Ha autóipari beszállítónál dolgozol, ez is mutatja, hogy a gyengébb kereslet a régióban a kisebb gyárakat is elérheti. Nézd át, milyen készségeid vihetők át más ágazatba, és ezeket tedd az önéletrajzod elejére.</description>
-  </item>
-  <item>
-    <title>MI-vel írt önéletrajzok miatt visszatér a személyes interjú és az ajánlás</title>
-    <link>https://rljudit.github.io/meloradar/hir/2026-12-18-mi-jelentkezesek-szemelyes-interju-ajanlas/</link>
-    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-18-mi-jelentkezesek-szemelyes-interju-ajanlas/</guid>
-    <pubDate>Mon, 21 Dec 2026 06:35:00 +0100</pubDate>
-    <category>Állások és toborzás</category>
-    <description>Két MIT-kutató majdnem 10 ezer amerikai cég felvételi adatait elemezte, és több mint 50 felvételi vezetőt is megkérdezett. Háromból négy szerint az MI-vel írt önéletrajzok és kísérőlevelek miatt nehezebb jó embert választani. A cégek ezért inkább tesztekre, ajánlásra és személyes interjúra támaszkodnak, ez pedig főleg a pályakezdőknek nehezíti a bejutást. Neked miért lehet fontos ez? Ha most keresel munkát, egy MI-vel csiszolt, általános kísérőlevél könnyen elveszhet a többi között. Írj bele saját, számokkal alátámasztott példákat, kérdezd meg a szakmai ismerőseidet, és készülj fel egy személyes interjúra is.</description>
-  </item>
-  <item>
-    <title>Akár 5000 német Audi-dolgozó kaphat önkéntes távozási ajánlatot végkielégítéssel</title>
-    <link>https://rljudit.github.io/meloradar/hir/2026-12-18-audi-onkentes-tavozasi-program/</link>
-    <guid isPermaLink="true">https://rljudit.github.io/meloradar/hir/2026-12-18-audi-onkentes-tavozasi-program/</guid>
-    <pubDate>Mon, 21 Dec 2026 06:35:00 +0100</pubDate>
-    <category>Állások és toborzás</category>
-    <description>Az Audi és az üzemi tanács megállapodott egy első önkéntes távozási programról Ingolstadtban és Neckarsulmban. Akár 5000 dolgozó kaphat végkielégítéses ajánlatot a fejlesztésben, a gyártásban és a logisztikában. A részvétel önkéntes, a további költségcsökkentésről jövőre folytatódnak a tárgyalások. Neked miért lehet fontos ez? Ha autóipari cégnél vagy beszállítónál dolgozol, egy önkéntes program nem jelent automatikus elbocsátást, de érdemes felkészülni. Nézd meg, mennyi végkielégítés járna neked, és frissítsd az önéletrajzodat, hogy legyen B terved.</description>
   </item>
 </channel>
 </rss>
